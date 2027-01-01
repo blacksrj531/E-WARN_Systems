@@ -42,11 +42,11 @@ export const AllProductsPage = () => {
     });
 
   return (
-    <div className="pt-36 md:pt-40 min-h-screen bg-slate-50 flex flex-col md:flex-row max-w-[1400px] mx-auto px-4 md:px-8 gap-8 pb-20">
+    <div className="pt-24 md:pt-28 min-h-screen bg-slate-50 flex flex-col md:flex-row max-w-[1400px] mx-auto px-4 md:px-8 gap-8 pb-20">
       
       {/* Sidebar Sort & Filters (Amazon/Flipkart Style) */}
-      <aside className="w-full md:w-64 shrink-0 mt-8">
-        <div className="sticky top-32 flex flex-col gap-6">
+      <aside className="w-full md:w-64 shrink-0 mt-2">
+        <div className="sticky top-28 flex flex-col gap-6">
           {/* Sort Card */}
           <div className="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm">
             <div className="flex items-center gap-2 font-bold text-slate-900 mb-6 pb-4 border-b border-gray-100">
@@ -139,7 +139,7 @@ export const AllProductsPage = () => {
       </aside>
 
       {/* Main Grid */}
-      <main className="flex-1 mt-8">
+      <main className="flex-1 mt-2">
         <div className="mb-8 flex flex-col sm:flex-row justify-between items-start sm:items-end gap-4">
           <div>
             <h1 className="text-3xl font-black text-slate-900 tracking-tight">EWARN Inventory</h1>
