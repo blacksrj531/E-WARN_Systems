@@ -2958,9 +2958,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/2_c82f2596-6a5c-495d-bf56-d9da990b461c.png?v=1743773113",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/2_c82f2596-6a5c-495d-bf56-d9da990b461c.png?v=1743773113",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/1_100_RPM_BO_motor.jpg?v=1757420098",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/100RPM_12V_DC_Motor.png?v=1794982259",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/59_3cb44431-8856-4f14-b302-c9729d982334.jpg?v=1743774831"
     ],
     "description": "Electric motor powered by DC supply.",
     "specs": "Material ID: IOT-ACT-00014\nCategory: Actuators\nUnit: pcs"
@@ -2973,9 +2976,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/1_100_RPM_BO_motor.jpg?v=1757420098",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/1_100_RPM_BO_motor.jpg?v=1757420098",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/1_01107ab9-571c-4fc3-9c25-58705abfd57b.jpg?v=1743775340",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/1_dce14478-a14c-4b6c-91cc-a2d6b9d8cf72.jpg?v=1743774833",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/Untitleddesign_1.jpg?v=1743775846"
     ],
     "description": "DC motor with gearbox.",
     "specs": "Material ID: IOT-ACT-00015\nCategory: Actuators\nUnit: pcs"
@@ -2988,9 +2994,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/13_8cb60404-02da-4451-91b1-7f310b1510c8.jpg?v=1743774053",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/13_8cb60404-02da-4451-91b1-7f310b1510c8.jpg?v=1743774053",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/Untitleddesign_11.jpg?v=1673599922",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/1_454c7fc0-06ee-4b9b-8d32-9719c436d810.png?v=1743774939",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/26_e690193d-2b9a-47f6-bf05-7c774a78482d.jpg?v=1743774877"
     ],
     "description": "Motor with precise step movement.",
     "specs": "Material ID: EWS-SE-009\nCategory: Actuators\nUnit: pcs"
@@ -3003,9 +3012,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/zm.jpg?v=1743775178",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/zm.jpg?v=1743775178",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/voltage_sensor_module.jpg?v=1743775511",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/INA219_I2C_Voltage_Current_Power_Monitor_Sensor_Breakout_Board_-7Semi.png?v=1748503295",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/100.jpg?v=1743775321"
     ],
     "description": "AC voltage measurement sensor.",
     "specs": "Material ID: IOT-SEN-00043\nCategory: Sensors\nUnit: pcs"
@@ -3018,9 +3030,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/111111.jpg?v=1743775081",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/111111.jpg?v=1743775081",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/INA260_Voltage_Current_Power_Sensor_Breakout.webp?v=1745386044",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/INA219_I2C_Voltage_Current_Power_Monitor_Sensor_Breakout_Board_-7Semi.png?v=1748503295",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/7Semi_INA219_Triple-Channel_DC_Current_Monitoring_Sensor_Breakout.png?v=1764160439"
     ],
     "description": "Measures electrical current.",
     "specs": "Material ID: IOT-SEN-00044\nCategory: Sensors\nUnit: pcs"
@@ -3033,9 +3048,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/7_8eebde1e-4f58-4802-8f5e-9c3c40629044.png?v=1743775512",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/7_8eebde1e-4f58-4802-8f5e-9c3c40629044.png?v=1743775512",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/12_8558d21a-84da-4aa1-8eeb-e7756c6bc6c7.jpg?v=1743774349",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_TIFSS0154.webp?v=1798509897",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/new_products_24.png?v=1754390461"
     ],
     "description": "Detects fire or flames.",
     "specs": "Material ID: IOT-SEN-00045\nCategory: Sensors\nUnit: pcs"
@@ -3048,9 +3066,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_TIFSS0154.webp?v=1798509897",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_TIFSS0154.webp?v=1798509897",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/tcrt5000-dual-channel-line-tracking-sensor-module-400x400.jpg?v=1743774802",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/SMDArduinoUNO_IRProximitySensor.png?v=1743775004",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/22_c239ae21-c20e-44fc-8e11-7dac46e7abc9.png?v=1743775735"
     ],
     "description": "Detects objects using infrared light.",
     "specs": "Material ID: IOT-SEN-00046\nCategory: Sensors\nUnit: pcs"
@@ -3063,9 +3084,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/7_a1ae9967-6067-4a7e-9020-138db7fc0c0b.png?v=1743775508",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/7_a1ae9967-6067-4a7e-9020-138db7fc0c0b.png?v=1743775508",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/26_c90d4da7-4210-4c4a-8eab-71e265fe6c8d.png?v=1743773128",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/dc_3.jpg?v=1743775270",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/MP1584_Mini_LM2596_Step-Down.png?v=1793602757"
     ],
     "description": "Adjustable DC voltage regulator.",
     "specs": "Material ID: IOT-SEN-00047\nCategory: Sensors\nUnit: pcs"
@@ -3078,9 +3102,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/224.png?v=1743774893",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/224.png?v=1743774893",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/128_8db92269-5ded-4450-ac9f-c0cf25a536b3.png?v=1766557913",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/58_fba610bb-7399-45a9-b731-f9c1824c2ff2.png?v=1743773199",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1_ESP32_CP2104_Wireless_Development_Board_D1_LOLIN32_6d3b0f71-8dcb-484c-9191-bfa4a2704545.png?v=1752209264"
     ],
     "description": "Wi-Fi and Bluetooth microcontroller.",
     "specs": "Material ID: IOT-MCU-00014\nCategory: Microcontrollers\nUnit: pcs"
@@ -3093,9 +3120,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/MPU-6050_IMU_Module.webp?v=1797334381",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/MPU-6050_IMU_Module.webp?v=1797334381",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/GY-87_HW-290_10-DOF_Sensor_Module_MPU6050_Gyro_Accelerometer_HMC5883L_Compass_and_BMP180_Barometer.png?v=1795179424",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/149_e94fffc3-04c8-4f1e-9f39-86265d955a9a.png?v=1792563058",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Seeed_Studio_XIAO_ESP32-S3_Development_Board_Supports_Wi-Fi_Bluetooth_5.0.png?v=1758520634"
     ],
     "description": "6-axis motion sensing module.",
     "specs": "Material ID: IOT-SEN-00048\nCategory: Sensors\nUnit: pcs"
@@ -3108,9 +3138,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1_9dc4aeb9-81d7-48c8-bc8c-963a8e66f9ca.png?v=1752210615",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1_9dc4aeb9-81d7-48c8-bc8c-963a8e66f9ca.png?v=1752210615",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/51wy76q0icl_e36eddcd-6c05-4f3a-8279-bffebf1ed2aa.jpg?v=1743775624",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/20_765999b1-b08d-40bf-8beb-28f95aca53a3.png?v=1743773067",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/ESP-01_9eed0bff-093f-44cb-b8c1-43e256739baf.png?v=1743775609"
     ],
     "description": "Wi-Fi enabled microcontroller module.",
     "specs": "Material ID: IOT-MCU-00015\nCategory: Microcontrollers\nUnit: pcs"
@@ -3123,9 +3156,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_TIFSS0068.webp?v=1798110656",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_TIFSS0068.webp?v=1798110656",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/mq2-sensor_1.jpg?v=1743775101",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_TIFSS0067.webp?v=1798112602",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/Pulse_38.png?v=1743775093"
     ],
     "description": "Smoke and gas detection sensor.",
     "specs": "Material ID: IOT-SEN-00049\nCategory: Sensors\nUnit: pcs"
@@ -3138,9 +3174,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/Untitleddesign_7.jpg?v=1743775540",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/Untitleddesign_7.jpg?v=1743775540",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_TIFSS0068.webp?v=1798110656",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/ootdty-mq-4-font-b-methane-b-font-font-b-gas-b-font-font-b-sensor.jpg?v=1743775836",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/mq-6-bb__25821.1561069989.jpg?v=1743775541"
     ],
     "description": "Alcohol detection sensor.",
     "specs": "Material ID: IOT-SEN-00050\nCategory: Sensors\nUnit: pcs"
@@ -3153,9 +3192,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/102_adabc2ab-2023-4f74-889b-f53cbc000aeb.png?v=1752210600",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/102_adabc2ab-2023-4f74-889b-f53cbc000aeb.png?v=1752210600",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_TIFSS0068.webp?v=1798110656",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/98_327ebe31-60a3-401a-bd51-bbfccf8e6a89.png?v=1752210968",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/Untitleddesign_7.jpg?v=1743775540"
     ],
     "description": "Carbon monoxide detection sensor.",
     "specs": "Material ID: IOT-SEN-00051\nCategory: Sensors\nUnit: pcs"
@@ -3168,9 +3210,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/223.jpg?v=1743775356",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/223.jpg?v=1743775356",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/90_3a3ff8ba-8d29-40c1-b206-e0a81a1f12a2.png?v=1743775359",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/1_0a333c14-90a8-4f52-923a-dfcd13054cda.png?v=1743773627",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/new_products_24.png?v=1754390461"
     ],
     "description": "Detects touch input.",
     "specs": "Material ID: IOT-SEN-00052\nCategory: Sensors\nUnit: pcs"
@@ -3183,9 +3228,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/download_89.jpg?v=1743775547",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/download_89.jpg?v=1743775547",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/33_f0623be0-a39c-4d28-bddc-cd836cd49b5e.png?v=1743773168",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/PCB_Mounted_Active_Buzzer_Module.png?v=1774874574",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/9vbuzzer.jpg?v=1744008524"
     ],
     "description": "Ready-to-use sound alert module.",
     "specs": "Material ID: IOT-ACT-00017\nCategory: Actuators\nUnit: pcs"
@@ -3198,9 +3246,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/33_f0623be0-a39c-4d28-bddc-cd836cd49b5e.png?v=1743773168",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/33_f0623be0-a39c-4d28-bddc-cd836cd49b5e.png?v=1743773168",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/9vbuzzer.jpg?v=1744008524",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/download_89.jpg?v=1743775547",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/1_871d6a26-cd02-40d5-a05f-c07f2ccba3c0.jpg?v=1743773762"
     ],
     "description": "Basic sound generating component.",
     "specs": "Material ID: IOT-ACT-00018\nCategory: Actuators\nUnit: pcs"
@@ -3213,9 +3264,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_TIFSS0084.webp?v=1798459388",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_TIFSS0084.webp?v=1798459388",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1_a84452cd-aeec-448b-b695-3f0e5fddef08.png?v=1743774777",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Soil_Moisture_Sensor_Plant_Watering_Alarm_Alerter.png?v=1763638926",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/9_1be19a54-3c56-49ac-a2f8-f3798c6a33c6.png?v=1765440327"
     ],
     "description": "Measures soil moisture level.",
     "specs": "Material ID: IOT-SEN-00053\nCategory: Sensors\nUnit: pcs"
@@ -3228,9 +3282,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/318r6x5h6yl.jpg?v=1743774801",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/318r6x5h6yl.jpg?v=1743774801",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/18_d061be98-064d-4b22-8b22-abff5c6597d0.png?v=1767599046",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/56_4549b9e9-92de-4b4e-ace4-c06faa436b75.png?v=1767612554",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/31_c31776fb-ce52-457c-bbb7-67440426d08c.png?v=1767601327"
     ],
     "description": "Detects human motion.",
     "specs": "Material ID: IOT-SEN-00054\nCategory: Sensors\nUnit: pcs"
@@ -3243,9 +3300,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1_Channel_5V_Active_Low_Relay_Board.png?v=1793603652",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1_Channel_5V_Active_Low_Relay_Board.png?v=1793603652",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/48_28a4e98b-ffea-4a41-95c1-f9efce3ba29b.png?v=1743775516",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/5V30A1-ChannelRelayModule.png?v=1743773937",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1_6ef789cd-5c72-4a24-a5a1-42fe8f662478.png?v=1743775643"
     ],
     "description": "Relay module operating at 5V.",
     "specs": "Material ID: IOT-ACT-00019\nCategory: Actuators\nUnit: pcs"
@@ -3258,9 +3318,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_TIFMC0103.webp?v=1798533195",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_TIFMC0103.webp?v=1798533195",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/41lvtsqhvtl._sr600_315_piwhitestrip_bottomleft_0_35_sclzzzzzzz.jpg?v=1743775841",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/57_8737d57b-fde8-4317-a14d-b8dfb3b33b42.jpg?v=1743774872",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/71_1320287e-94ec-4e79-bf96-0ccc7f170ec6.png?v=1790849559"
     ],
     "description": "Dual DC motor driver module.",
     "specs": "Material ID: IOT-ACT-00020\nCategory: Actuators\nUnit: pcs"
@@ -3273,9 +3336,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_TIFSS0029.webp?v=1798520763",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_TIFSS0029.webp?v=1798520763",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/DHT11_Humidity_Temperature_Sensor_Module.png?v=1780048917",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/dht-11.jpg?v=1743775105",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/87_9d425c7c-de6d-4734-b534-7f0c695d10c2.png?v=1790853155"
     ],
     "description": "Temperature and humidity sensor.",
     "specs": "Material ID: IOT-SEN-00055\nCategory: Sensors\nUnit: pcs"
@@ -3288,9 +3354,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_TIFSS0171.webp?v=1798538159",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_TIFSS0171.webp?v=1798538159",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Waterproof_Ultrasonic_Sensor.png?v=1774252761",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/Ultrasonicsensor.png?v=1743773582",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/hc-sr04-ultrasonic-sensor-mounting-bracket-500x500.jpg?v=1743775013"
     ],
     "description": "Distance measurement sensor.",
     "specs": "Material ID: IOT-SEN-00056\nCategory: Sensors\nUnit: pcs"
@@ -3303,9 +3372,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1_31982c31-1cbc-4ecd-a9f5-9787a24e16ac.png?v=1752210593",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1_31982c31-1cbc-4ecd-a9f5-9787a24e16ac.png?v=1752210593",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/sandisk-sdsdhc-32gb-class-10-memory-card-1.jpg?v=1743774753",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_TIFPS0455.webp?v=1798530737",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/97_e30d20ed-ed21-4e9f-96a7-24b5cb7b0886.png?v=1743774586"
     ],
     "description": "Interface for SD card storage.",
     "specs": "Material ID: IOT-SEN-00057\nCategory: Sensors\nUnit: pcs"
@@ -3318,9 +3390,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1_Robocraze_TIFSS0055.webp?v=1798527937",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1_Robocraze_TIFSS0055.webp?v=1798527937",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/LM393_LDR_Sensor_d9a18258-c10d-4630-8061-7cdb5d78b4e1.png?v=1752209109",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/5mm_LDR_Light_Dependent_Resistor.png?v=1792154264",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_TIFSS0154.webp?v=1798509897"
     ],
     "description": "Light intensity sensing module.",
     "specs": "Material ID: IOT-SEN-00058\nCategory: Sensors\nUnit: pcs"
@@ -3333,9 +3408,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/4x4_keypad__05927.1561065343.jpg?v=1743775798",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/4x4_keypad__05927.1561065343.jpg?v=1743775798",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/4x4-16-key-button-matrix-module-arduino.jpg?v=1743775799",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/2_31.png?v=1743775018",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Arduino_16X2_LCD_Keypad_Shield.png?v=1785404836"
     ],
     "description": "16-key matrix keypad.",
     "specs": "Material ID: IOT-SEN-00059\nCategory: Sensors\nUnit: pcs"
@@ -3348,9 +3426,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_VL53LDK_Time-of-Flight_ToF_LIDAR_Laser_Distance_Sensor.png?v=1779434563",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_VL53LDK_Time-of-Flight_ToF_LIDAR_Laser_Distance_Sensor.png?v=1779434563",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1_b8f100d3-12dc-47b7-bae4-9ab1771ffbf8.png?v=1747139307",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Laser_Receiver_Module.png?v=1794894470",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/PONO_TSD10-10m_Single-Point_ToF_LiDAR_Distance_Measurement_Sensor_Module.png?v=1785303691"
     ],
     "description": "Compact LiDAR development unit.",
     "specs": "Material ID: IOT-SEN-00060\nCategory: Sensors\nUnit: pcs"
@@ -3363,9 +3444,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/DS3231_RTC_Module_Real_Time_Clock.png?v=1778822199",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/DS3231_RTC_Module_Real_Time_Clock.png?v=1778822199",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/DS3231_Real_Time_Clock_Module_9d1bc491-45a2-4dd4-adf0-30ecc390605c.png?v=1752208921",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/289_e841f7db-7170-4d9d-ac2e-6e066ef2b4c2.png?v=1767079014",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/71fx9hq4o4l._sl1001.jpg?v=1743774470"
     ],
     "description": "Real-time clock module.",
     "specs": "Material ID: IOT-SEN-00061\nCategory: Sensors\nUnit: pcs"
@@ -3378,9 +3462,10 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_VL53LDK_Time-of-Flight_ToF_LIDAR_Laser_Distance_Sensor.png?v=1779434563",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_VL53LDK_Time-of-Flight_ToF_LIDAR_Laser_Distance_Sensor.png?v=1779434563",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/tfmini-micro-lidar-distance-sensor-for-drones-uav-uas-robots-12m3.png?v=1743775261"
     ],
     "description": "Long-range laser distance sensor.",
     "specs": "Material ID: IOT-SEN-00062\nCategory: Sensors\nUnit: pcs"
@@ -3393,9 +3478,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_TIFCC0034.webp?v=1798117763",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_TIFCC0034.webp?v=1798117763",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/hm-10-bluetooth-module-india-800x800_1.jpg?v=1743774664",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/hm.jpg?v=1743775253",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/nrf51822-2.4ghz-wireless-communication-bluetooth-module-800x800.jpg?v=1743774281"
     ],
     "description": "Wireless Bluetooth communication module.",
     "specs": "Material ID: IOT-SEN-00063\nCategory: Sensors\nUnit: pcs"
@@ -3408,9 +3496,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Arduino_MEGA_2560_CH340_Board.png?v=1746436827",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Arduino_MEGA_2560_CH340_Board.png?v=1746436827",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Arduino_MEGA_2560_Atmel_R3_compatible_Board.png?v=1789017995",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/mega-wifi-r3-atmega2560nodemcu-esp8266-32mb-memory-usb-ttl-ch340g-compatible-for-arduino-mega-5.jpg?v=1743774622",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/arduino-mega-2560-atmega2560-4.jpg?v=1670580879"
     ],
     "description": "Microcontroller board with many I/O pins.",
     "specs": "Material ID: IOT-MCU-00016\nCategory: Microcontrollers\nUnit: pcs"
@@ -3423,9 +3514,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/robu-1-6.jpg?v=1743775089",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/robu-1-6.jpg?v=1743775089",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/17.png?v=1743775474",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/GY-87_HW-290_10-DOF_Sensor_Module_MPU6050_Gyro_Accelerometer_HMC5883L_Compass_and_BMP180_Barometer.png?v=1795179424",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/74_e79adc38-e82f-4ee6-8a93-dd7425bc2f22.png?v=1743774795"
     ],
     "description": "Pressure and altitude sensor.",
     "specs": "Material ID: IOT-SEN-00064\nCategory: Sensors\nUnit: pcs"
@@ -3438,9 +3532,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/ESP32_ESP8266_USB_Type_C_Programmer_with_USB_to_UART_Converter_-7Semi.png?v=1748511947",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/ESP32_ESP8266_USB_Type_C_Programmer_with_USB_to_UART_Converter_-7Semi.png?v=1748511947",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/61v1w_-ahil._sl1500.jpg?v=1743774884",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/ST-Link_V2_Debugger_Programmer_USB.png?v=1790662164",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/224.png?v=1743774893"
     ],
     "description": "Tool for programming ESP devices.",
     "specs": "Material ID: IOT-ACC-00024\nCategory: Accessories\nUnit: pcs"
@@ -3453,9 +3550,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/111111.jpg?v=1743775081",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/111111.jpg?v=1743775081",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/INA260_Voltage_Current_Power_Sensor_Breakout.webp?v=1745386044",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/19_a4dd5fff-7bb4-466f-ad2b-9dca6ce73f68.png?v=1762414290",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/7Semi_5A_Analog_INA169_DC_Current_Sensor_Breakout_Module.png?v=1766056047"
     ],
     "description": "Measures high electrical currents.",
     "specs": "Material ID: IOT-SEN-00065\nCategory: Sensors\nUnit: pcs"
@@ -3468,9 +3568,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_TIFSS0084.webp?v=1798459388",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_TIFSS0084.webp?v=1798459388",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1_a84452cd-aeec-448b-b695-3f0e5fddef08.png?v=1743774777",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Soil_Moisture_Sensor_Plant_Watering_Alarm_Alerter.png?v=1763638926",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/9_1be19a54-3c56-49ac-a2f8-f3798c6a33c6.png?v=1765440327"
     ],
     "description": "Soil moisture measurement sensor.",
     "specs": "Material ID: IOT-SEN-00066\nCategory: Sensors\nUnit: pcs"
@@ -3483,9 +3586,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/loadcell-900x900.jpg?v=1743775618",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/loadcell-900x900.jpg?v=1743775618",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/robu-1-14.jpg?v=1743774791",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/8_a2ed8850-73a9-4699-a406-12a8938f8ce3.png?v=1743775606",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/1_f1b14fe3-3905-4217-b2a7-2311fb62a2b5.jpg?v=1743774792"
     ],
     "description": "Measures weight up to 5 kg.",
     "specs": "Material ID: IOT-SEN-00067\nCategory: Sensors\nUnit: pcs"
@@ -3498,9 +3604,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/grab-em-color-sensor-tcs3200-module-original-imaefuyk9dzgmyuy.jpg?v=1743775722",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/grab-em-color-sensor-tcs3200-module-original-imaefuyk9dzgmyuy.jpg?v=1743775722",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/robu-5-1-768x768.jpg?v=1743775328",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/TCS34725_RGB_Color_Recognition_Light_Sensor_Module.png?v=1771998703",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/GY-31_TCS3200_Color_Sensor_Module_Without_Male_Header.png?v=1773815390"
     ],
     "description": "Detects color information.",
     "specs": "Material ID: IOT-SEN-00068\nCategory: Sensors\nUnit: pcs"
@@ -3513,9 +3622,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/51xhv5lsp5l._sl1024.jpg?v=1743774654",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/51xhv5lsp5l._sl1024.jpg?v=1743774654",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/1_87cc3fa0-d670-44f0-ac77-426128b2cb92.png?v=1743774728",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/7_a1ae9967-6067-4a7e-9020-138db7fc0c0b.png?v=1743775508",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/lm.jpg?v=1743775729"
     ],
     "description": "Cable for regulated power supply.",
     "specs": "Material ID: IOT-ACC-00025\nCategory: Accessories\nUnit: pcs"
@@ -3528,9 +3640,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_TIFSS0212.webp?v=1798516978",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_TIFSS0212.webp?v=1798516978",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Seeed_Studio_XIAO_ESP32-S3_Development_Board_Supports_Wi-Fi_Bluetooth_5.0.png?v=1758520634",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/MAX30102_3.3_to_5V_Pulse_Oximeter_Heart_Rate_Sensor_Module_Black.png?v=1789022373",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/SmartElex_MAX30101_Photodetector_Breakout_Board.png?v=1762773207"
     ],
     "description": "Heart rate and SpO2 sensor.",
     "specs": "Material ID: IOT-SEN-00069\nCategory: Sensors\nUnit: pcs"
@@ -3543,9 +3658,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/JHD-204A-Green-Yellow-Roboticsdna.jpg?v=1743773287",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/JHD-204A-Green-Yellow-Roboticsdna.jpg?v=1743773287",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/3_fa2029ac-ff10-4cfd-bb83-f7aaeae0889d.png?v=1743773956",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/lcd40x2.jpg?v=1743775833",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/97_e30d20ed-ed21-4e9f-96a7-24b5cb7b0886.png?v=1743774586"
     ],
     "description": "20x4 character LCD display.",
     "specs": "Material ID: IOT-ACT-00021\nCategory: Actuators\nUnit: pcs"
@@ -3558,9 +3676,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/16x2_LCD_Blue.jpg?v=1754979517",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/16x2_LCD_Blue.jpg?v=1754979517",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/2_16x2_LCD_Module_Green.png?v=1743775802",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/162.png?v=1743774055",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/08.png?v=1743774059"
     ],
     "description": "16x2 character LCD display.",
     "specs": "Material ID: IOT-ACT-00022\nCategory: Actuators\nUnit: pcs"
@@ -3573,9 +3694,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1_9dc4aeb9-81d7-48c8-bc8c-963a8e66f9ca.png?v=1752210615",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1_9dc4aeb9-81d7-48c8-bc8c-963a8e66f9ca.png?v=1752210615",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/51wy76q0icl_e36eddcd-6c05-4f3a-8279-bffebf1ed2aa.jpg?v=1743775624",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/71_d96c8ecc-1e4f-44ed-a637-3a0f63bb6ddf.png?v=1767617368",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/esp_12f.jpg?v=1743775510"
     ],
     "description": "Wi-Fi communication IC.",
     "specs": "Material ID: IOT-MCU-00017\nCategory: Microcontrollers\nUnit: pcs"
@@ -3588,9 +3712,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1_43a632f2-acf7-4509-af9c-8a624634865a.png?v=1743772754",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1_43a632f2-acf7-4509-af9c-8a624634865a.png?v=1743772754",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1_9585b691-3e91-4951-928d-6827aa561e8a.png?v=1752210047",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/ENC28J60_Ethernet_LAN_Module.png?v=1743772901",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1_40e7608a-3f1a-49c3-9adb-34f79f56b257.png?v=1747130082"
     ],
     "description": "Enables wired network connectivity.",
     "specs": "Material ID: IOT-ACC-00026\nCategory: Accessories\nUnit: pcs"
@@ -3603,9 +3730,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/478.webp?v=1798446004",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/478.webp?v=1798446004",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/9_4ca06813-e249-4d2b-b42e-289e9548c18c.png?v=1743773070",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Radiolink_TS100_V2.0_Mini_GPS_Module.png?v=1772431398",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/WhatsApp_Image_2022-02-22_at_2.53.30_PM-removebg-preview_1a584e4e-b0ac-424c-b534-38ed15d01b9b.png?v=1743775255"
     ],
     "description": "Provides location and navigation data.",
     "specs": "Material ID: IOT-SEN-00070\nCategory: Sensors\nUnit: pcs"
@@ -3618,9 +3748,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/download_42__1.jpg?v=1670581514",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/download_42__1.jpg?v=1670581514",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/2_aadbe563-9aed-4448-a158-e2f4b93d5ca6.png?v=1670581327",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/CP2102USBtoTTLConverter.png?v=1670581362",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/4_Waveshare_USB_TO_RS232_485_TTL_Industrial_Interface_Converter.png?v=1765273212"
     ],
     "description": "Converts RS232 signals to TTL levels.",
     "specs": "Material ID: IOT-ACC-00027\nCategory: Accessories\nUnit: pcs"
@@ -3633,9 +3766,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Products_82_7adcfa0c-1ad2-4b96-ba44-a20e7d5a8733.png?v=1752210648",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Products_82_7adcfa0c-1ad2-4b96-ba44-a20e7d5a8733.png?v=1752210648",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/Num_3.png?v=1743774603",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/TIFCC0304.png?v=1766730299",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/B-Type_RFID_Reader_Module_for_Android_Smartphones.png?v=1791280073"
     ],
     "description": "Reads and identifies RFID tags.",
     "specs": "Material ID: IOT-SEN-00071\nCategory: Sensors\nUnit: pcs"
@@ -3648,9 +3784,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹2,038",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/5_Original_Arduino_UNO_EK_R4_Minima_2279a31b-7547-4177-8976-dd95feb86ded.png?v=1752208518",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/5_Original_Arduino_UNO_EK_R4_Minima_2279a31b-7547-4177-8976-dd95feb86ded.png?v=1752208518",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Original_Arduino_UNO_EK_R4_WiFi.webp?v=1744349587",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1_5e1706e1-7da4-457e-acd1-df00e8cb89ce.png?v=1752210871",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_TIFC00096.webp?v=1798438472"
     ],
     "description": "A 32-bit microcontroller board for IoT and embedded applications.",
     "specs": "Material ID: IOT-MCU-00018\nCategory: Microcontrollers\nUnit: pcs"
@@ -3663,9 +3802,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 0,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/73007766_1_image-640x640.jpg?v=1743775589",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/73007766_1_image-640x640.jpg?v=1743775589",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/363_c4f116b7-9438-4bfb-837e-4a16f211e499.png?v=1767163355",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/97_e30d20ed-ed21-4e9f-96a7-24b5cb7b0886.png?v=1743774586",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/73007766_1_image-640x640_2eaea4b6-310d-4e5b-8cab-4bdb6f2f7c29.jpg?v=1743773495"
     ],
     "description": "A color display with touch input for interactive device control and data visualization.",
     "specs": "Material ID: IOT-DIS-00001\nCategory: Displays\nUnit: pcs"
@@ -3678,9 +3820,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 2,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/eigyzz1368503922802.jpg?v=1743775617",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/eigyzz1368503922802.jpg?v=1743775617",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/82.png?v=1743775561",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/2.4GHz_Wireless_PCB_Antenna_with_IPEX_U.FL_Connector_-Robocraze.png?v=1783577071",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/1_c58c6c6e-a86d-4569-92a3-215e6b136d87.png?v=1743775683"
     ],
     "description": "A 2.4 GHz wireless communication module for short-range data transmission.",
     "specs": "Material ID: IOT-SEN-00072\nCategory: Sensors\nUnit: pcs"
@@ -3693,9 +3838,10 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 2,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/Untitleddesign-2022-05-04T115432.902.png?v=1743775213",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/Untitleddesign-2022-05-04T115432.902.png?v=1743775213",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/16_92bcb229-1688-4b16-9416-6e2f63e3e329.png?v=1792586777"
     ],
     "description": "A compact module for receiving stereo FM radio signals.",
     "specs": "Material ID: IOT-SEN-00073\nCategory: Sensors\nUnit: pcs"
@@ -3708,9 +3854,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 2,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/224.png?v=1743774893",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/224.png?v=1743774893",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/128_8db92269-5ded-4450-ac9f-c0cf25a536b3.png?v=1766557913",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/51wy76q0icl_e36eddcd-6c05-4f3a-8279-bffebf1ed2aa.jpg?v=1743775624",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Seeed_Studio_XIAO_ESP32-C6_Development_Board_Supports_Wi-Fi_6_Bluetooth_5.0_Zigbee_Thread.png?v=1758522501"
     ],
     "description": "A low-power microcontroller with Wi-Fi 6 and Bluetooth 5.2 connectivity for IoT applications.",
     "specs": "Material ID: IOT-MCU-00019\nCategory: Microcontrollers\nUnit: pcs"
@@ -3723,9 +3872,9 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 1,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Untitled_design_bcfeaea1-7cb6-4587-b22b-9e1fb000e46c.png?v=1752208932",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Untitled_design_bcfeaea1-7cb6-4587-b22b-9e1fb000e46c.png?v=1752208932"
     ],
     "description": "A high-capacity solid-state drive for fast and reliable data storage.",
     "specs": "Material ID: IOT-DEV-00010\nCategory: Devices\nUnit: pcs"
@@ -3738,9 +3887,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 1,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/5f122ad4b6036dcd8869810c427780c02dcb2648_original.jpg?v=1743774340",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/5f122ad4b6036dcd8869810c427780c02dcb2648_original.jpg?v=1743774340",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/PRODUCT_9_5f8a2742-3b80-4b96-a3d7-860df36dfd88.png?v=1752209868",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1_2b650944-ebdb-451f-81cc-d9991b5cce79.png?v=1743769442",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/LiteWing_ESP32-S3_Programmable_Ready_to_Fly_Drone_Development_Board_with_Battery.png?v=1770707976"
     ],
     "description": "Compact, foldable drone with an HD camera for easy aerial photography.",
     "specs": "Material ID: IOT-DEV-00011\nCategory: Devices\nUnit: pcs"
@@ -3753,9 +3905,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 1,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/8_dc334785-7234-4cf8-b440-e2bb930d4efc.png?v=1743775480",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/8_dc334785-7234-4cf8-b440-e2bb930d4efc.png?v=1743775480",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/S500_Original_Carbon_Fiber_Quadcopter_Frame_with_Multi-Rotor_PCB_and_High_Landing_Gear_for_FPV_RS4815.png?v=1759215394",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/F450_F550_Quadcopter_High_Landing_Gear_Durable_ABS_Plastic_with_200mm_Ground_Clearance.png?v=1743774121",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/8_3ac75295-e403-4aaf-901a-21164d9a0c9a.png?v=1743775430"
     ],
     "description": "Lightweight and durable frame for DIY drone builds.",
     "specs": "Material ID: IOT-DEV-00012\nCategory: Devices\nUnit: pcs"
@@ -3768,9 +3923,11 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 1,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/NosePlierNP-01-Robocraze_2.png?v=1743773860",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/NosePlierNP-01-Robocraze_2.png?v=1743773860",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Smooth_Nose_Plier_NP-99.png?v=1792394057",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/MultitecMT-535NosePlier-Robocraze.png?v=1743773869"
     ],
     "description": "The Taparia 1408 Mini Plier is a precision tool for gripping, bending, and cutting small wires.",
     "specs": "Material ID: IOT-TOO-00016\nCategory: Tools\nUnit: pcs"
@@ -3783,9 +3940,9 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 12,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/ESP32_WROOM_CHIP.png?v=1788348894",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/ESP32_WROOM_CHIP.png?v=1788348894"
     ],
     "description": "ESP32-WROOM-32U is a Wi-Fi and Bluetooth-enabled microcontroller module with an external antenna connector.",
     "specs": "Material ID: IOT-MCU-00020\nCategory: Microcontrollers\nUnit: pcs"
@@ -3798,9 +3955,9 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 20,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/61o0feehnol._sy355.jpg?v=1743775560",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/61o0feehnol._sy355.jpg?v=1743775560"
     ],
     "description": "AMS1117-3.3V is a voltage regulator that provides a stable 3.3V output from a higher input voltage.",
     "specs": "Material ID: IOT-DEV-00013\nCategory: Devices\nUnit: pcs"
@@ -3813,9 +3970,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 12,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/USB_Type-C_Connector_Breakout_Female.webp?v=1745222458",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/USB_Type-C_Connector_Breakout_Female.webp?v=1745222458",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/USB_Type_C_PCB_Male_Breakout_4_Pin_-7Semi.png?v=1748434115",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/7Semi_USB_Type-A_Female_Connector_Breakout_Board.png?v=1767761395",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/USB_Type_C_Vertical_Female_Breakout_-7Semi.png?v=1748434869"
     ],
     "description": "Type-C SMD USB Connector is a compact, surface-mount USB connector for power supply and data transfer.",
     "specs": "Material ID: IOT-ACC-00028\nCategory: Accessories\nUnit: pcs"
@@ -3828,9 +3988,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 12,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/ch.jpg?v=1743775330",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/ch.jpg?v=1743775330",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/13_ba4f3705-59b2-435f-afff-80b98b10f1ef.png?v=1743773069",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/172_c466e86b-cf70-4c16-9fff-b2829407b2e4.png?v=1767789068",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/173_6981edce-ec03-40e5-ab26-daa253aeac13.png?v=1766988749"
     ],
     "description": "CH340G SOIC16 is a USB-to-Serial communication converter IC.",
     "specs": "Material ID: IOT-DEV-00014\nCategory: Devices\nUnit: pcs"
@@ -3843,9 +4006,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 12,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1_1de33a80-747b-4ba4-b84b-4706b7a2e777.png?v=1753182500",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1_1de33a80-747b-4ba4-b84b-4706b7a2e777.png?v=1753182500",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/10x-diy-prototype-paper-pcb-universal-experiment-matrix-circuit-board-5x7cm-cfeg-11651.jpg?v=1743775629",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/40x1FemaleBergStrip.png?v=1743775782",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/802.11bgnwirelessLAN_Bluetooth4.1_BLE_._77_dd672f41-ec9b-4f50-861b-7be227a8978c.png?v=1743775780"
     ],
     "description": "SMA Jack is a PCB-mounted RF connector for antenna connections.",
     "specs": "Material ID: IOT-ACC-00029\nCategory: Accessories\nUnit: pcs"
@@ -3858,9 +4024,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 100,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Tactile_Push_Button_Switch_Assortment_Kit_180PC_10_Value_6x6mm_4_Pin.png?v=1762913321",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Tactile_Push_Button_Switch_Assortment_Kit_180PC_10_Value_6x6mm_4_Pin.png?v=1762913321",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/1_61a13ee6-0ac7-4eaa-b49e-3d75ebbc847d.png?v=1743773742",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Tact_Switch_TK-045C_4.5x4.5mm.png?v=1774868566",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/KW11_2-Pin_Tact_Switch_SPST_PCB_Mount_Push_Button.png?v=1795067539"
     ],
     "description": "Tact Switch is a compact 4-pin SMD push-button switch for circuit control.",
     "specs": "Material ID: IOT-ACC-00030\nCategory: Accessories\nUnit: pcs"
@@ -3873,9 +4042,10 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 12,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_TIFSS0259.webp?v=1798522992",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_TIFSS0259.webp?v=1798522992",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Condenser_Microphone_High-sensitivity_condenser_microphone_for_clear_voice_recording.png?v=1792748350"
     ],
     "description": "INMP441 is a digital MEMS microphone with an I2S audio output.",
     "specs": "Material ID: IOT-DEV-00015\nCategory: Devices\nUnit: pcs"
@@ -3888,9 +4058,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 12,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/7Semi_MCP4725_12bit_Digital_to_Analog_I2C_Breakout_Module.png?v=1767678487",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/7Semi_MCP4725_12bit_Digital_to_Analog_I2C_Breakout_Module.png?v=1767678487",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/150_7b399e87-0710-4deb-9d9b-cc056eeed0b0.png?v=1767779510",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1_ef735d70-a96d-44d3-8e12-5194a8b0f4de.png?v=1747141552",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/413n_mefxbl.jpg?v=1744280854"
     ],
     "description": "CJMCU MCP4725 is a 12-bit I2C digital-to-analog converter module.",
     "specs": "Material ID: IOT-DEV-00016\nCategory: Devices\nUnit: pcs"
@@ -3903,9 +4076,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 40,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/7Semi_Bright_LED_Module_for_Arduino_ESP32_Projects_-_Robocraze.png?v=1785306665",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/7Semi_Bright_LED_Module_for_Arduino_ESP32_Projects_-_Robocraze.png?v=1785306665",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/sku_9077_1_1.jpg?v=1743775759",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/untitled_design_26__1.jpg?v=1743775112",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/untitled_design_26__2.jpg?v=1743775113"
     ],
     "description": "White LED is a 3.35V surface-mount indicator for visual status indication.",
     "specs": "Material ID: IOT-ACC-00031\nCategory: Accessories\nUnit: pcs"
@@ -3918,9 +4094,9 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 30,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0300/6424/6919/products/5.1k-ohm-resistor_d98aa628-fb80-4712-939c-332f847ddc7c.jpg?v=1654840729",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0300/6424/6919/products/5.1k-ohm-resistor_d98aa628-fb80-4712-939c-332f847ddc7c.jpg?v=1654840729"
     ],
     "description": "5.1kΩ resistor with ±1% tolerance and 125mW power rating.",
     "specs": "Material ID: IOT-ACC-00032\nCategory: Accessories\nUnit: pcs"
@@ -3933,9 +4109,9 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 50,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/330_ohms10.jpg?v=1743774514",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/330_ohms10.jpg?v=1743774514"
     ],
     "description": "330Ω resistor with ±1% tolerance and 250mW power rating.",
     "specs": "Material ID: IOT-ACC-00033\nCategory: Accessories\nUnit: pcs"
@@ -3948,9 +4124,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 50,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/10k_ressitor_10.jpg?v=1743774521",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/10k_ressitor_10.jpg?v=1743774521",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/1m_ohm10.jpg?v=1743774511",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/22k_ohm_Metal_Film_Resistor_-_pack_of_10.png?v=1785133236",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/100_3.jpg?v=1743775194"
     ],
     "description": "10kΩ resistor with ±1% tolerance and 0.125W power rating.",
     "specs": "Material ID: IOT-ACC-00034\nCategory: Accessories\nUnit: pcs"
@@ -3963,9 +4142,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 50,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1_9c907714-0a39-4b07-ab1f-9c4a75738828.png?v=1743772751",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1_9c907714-0a39-4b07-ab1f-9c4a75738828.png?v=1743772751",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/1_37e8c8c3-63c5-43b2-b221-4c3947615549.png?v=1743773608",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/220_F_25V_Electrolytic_Capacitor_Pack_of_5_ba8fb8c8-ebc5-4380-867e-1bcb06576730.png?v=1752209786",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1000uF_25V_Electrolytic_Capacitor_Through_Hole_DIP_-Basic_Components_-Robocraze.png?v=1780914710"
     ],
     "description": "10µF, 25V SMD capacitor in an 0805 package.",
     "specs": "Material ID: IOT-ACC-00035\nCategory: Accessories\nUnit: pcs"
@@ -3978,9 +4160,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 1,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/900M-T-1.2D_Soldering_Iron_Tip.png?v=1775109695",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/900M-T-1.2D_Soldering_Iron_Tip.png?v=1775109695",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/900M-T-2C_Soldering_bit.png?v=1775040760",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/900M-T-0.8D_Soldering_Bit.png?v=1775108767",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/900M-T-3.2D_Soldering_Tip.png?v=1775112289"
     ],
     "description": "Set of 3 soldering iron tips (I, B, K) for precision soldering.",
     "specs": "Material ID: IOT-ACC-00036\nCategory: Accessories\nUnit: pcs"
@@ -3993,9 +4178,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 2,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/1_70f6e8e8-b696-419c-8ced-b226f3326a59.png?v=1743773542",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/1_70f6e8e8-b696-419c-8ced-b226f3326a59.png?v=1743773542",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Robocraze_TIFPS0455.webp?v=1798530737",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1_d3869c1c-4444-4895-b75b-526a16abe6a8.png?v=1752208633",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/TP4056_1A_Li-Ion_Battery_Charging_Protection_Module_Micro_USB.png?v=1783333826"
     ],
     "description": "Fire- and water-resistant storage bag for safe LiPo battery storage and protection.",
     "specs": "Material ID: IOT-ACC-00037\nCategory: Accessories\nUnit: pcs"
@@ -4008,9 +4196,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 1,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/NeuroFLY_11.1V_2200mAh_3S_18650_Li-Ion_Battery_Pack_2C_3S1P_with_DC_Jack_4-Pin_JST_Connector.png?v=1791357722",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/NeuroFLY_11.1V_2200mAh_3S_18650_Li-Ion_Battery_Pack_2C_3S1P_with_DC_Jack_4-Pin_JST_Connector.png?v=1791357722",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/NeuroFLY_11.1V_2200mAh_3S1P_3C_18650_Li-ion_Battery_Pack.png?v=1793361077",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/NeuroFLY_11.1V_2500mAh_3S1P_10C_NMC_Li-Ion_Battery_Pack_18650_with_4-Pin_JST_Female_DC_Jack_Amass_Connector.png?v=1794900285",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/NeuroFLY_11.1V_4400mAh_3S2P_18650_Li-Ion_Battery_Pack_with_Amass_Nylon_T_Connector.png?v=1793365026"
     ],
     "description": "11.1V 8000mAh 3S LiPo battery pack with a 30C discharge rate.",
     "specs": "Material ID: IOT-POW-00011\nCategory: Power\nUnit: pcs"
@@ -4023,9 +4214,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 20,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/ezgif.com-gif-maker_60__1.jpg?v=1743774481",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/ezgif.com-gif-maker_60__1.jpg?v=1743774481",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/download_82938124-64e2-4a15-855b-8ddb0ce396b4.jpg?v=1743774339",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/5_04c59928-61f3-448c-b1b3-acab90ce0c26.png?v=1743773913",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/5_b243fd19-59e2-4ec8-9ed7-6c1187c1b004.png?v=1743773915"
     ],
     "description": "3-pin JST-XH 2.54mm connector with cable for secure electrical connections.",
     "specs": "Material ID: IOT-ACC-00038\nCategory: Accessories\nUnit: pcs"
@@ -4038,9 +4232,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 10,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/ezgif.com-gif-maker_60__1.jpg?v=1743774481",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/ezgif.com-gif-maker_60__1.jpg?v=1743774481",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/download_82938124-64e2-4a15-855b-8ddb0ce396b4.jpg?v=1743774339",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/40x1FemaleBergStrip.png?v=1743775782",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/Pre-Crimped_Cables_6_colors_15cm_b02c3a2a-e164-4cab-b918-c5aee45f293b.webp?v=1752208380"
     ],
     "description": "5-pin JST-XH 2.54mm connector with cable for secure electrical connections.",
     "specs": "Material ID: IOT-ACC-00039\nCategory: Accessories\nUnit: pcs"
@@ -4053,9 +4250,9 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 5,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/ULN2003_7-Channel_Darlington_Transistor_Array_IC_DIP-16_Package.png?v=1792585243",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/ULN2003_7-Channel_Darlington_Transistor_Array_IC_DIP-16_Package.png?v=1792585243"
     ],
     "description": "ULN2003AN is a 7-channel Darlington transistor array for driving high-current loads up to 500mA.",
     "specs": "Material ID: IOT-DEV-00017\nCategory: Devices\nUnit: pcs"
@@ -4068,9 +4265,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 1,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/33_f0623be0-a39c-4d28-bddc-cd836cd49b5e.png?v=1743773168",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/33_f0623be0-a39c-4d28-bddc-cd836cd49b5e.png?v=1743773168",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/download_89.jpg?v=1743775547",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/9vbuzzer.jpg?v=1744008524",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/1_871d6a26-cd02-40d5-a05f-c07f2ccba3c0.jpg?v=1743773762"
     ],
     "description": "5V passive buzzer for generating sound signals and alerts.",
     "specs": "Material ID: IOT-DEV-00018\nCategory: Devices\nUnit: pcs"
@@ -4083,9 +4283,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 30,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/4f76cc11-47d5-42ad-9afe-97aa473d07ad-1000x1000.jpg?v=1743774648",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/4f76cc11-47d5-42ad-9afe-97aa473d07ad-1000x1000.jpg?v=1743774648",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/40x1FemaleBergStrip.png?v=1743775782",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/3_15761855-3923-46bb-b4d2-a2e4964ca745.png?v=1743773965",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/40x2FemaleBergStrip.png?v=1743775784"
     ],
     "description": "3-pin XY302 screw terminal block for secure wire connections with 3.5mm pitch.",
     "specs": "Material ID: IOT-ACC-00040\nCategory: Accessories\nUnit: pcs"
@@ -4098,9 +4301,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 30,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/bc558-pnp-epitaxial-silicon-transistor-1-800x8001.jpg?v=1743775778",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/bc558-pnp-epitaxial-silicon-transistor-1-800x8001.jpg?v=1743775778",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/BC107_NPN_General_Purpose_Transistor_Metal_can_package.png?v=1755692762",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/bc547-npn-silicon-transistor-1-800x8005.jpg?v=1743775791",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/BC548_NPN_Transistor_Pack_of_5_5c943013-9647-4245-ab81-5ac35ae38bac.png?v=1752210973"
     ],
     "description": "BC547 is a general-purpose NPN transistor for switching and amplification applications.",
     "specs": "Material ID: IOT-DEV-00019\nCategory: Devices\nUnit: pcs"
@@ -4113,9 +4319,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 30,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1_42b82dcf-7ea1-437f-baad-72db3dc49f12.png?v=1743772752",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/1_42b82dcf-7ea1-437f-baad-72db3dc49f12.png?v=1743772752",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/10mm_Green_LED_3_fd10bbce-1152-4901-9119-d6094ce407fa.png?v=1752208821",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/37_116c9668-c686-4a3b-aeb2-e046eae461c2.png?v=1743773184",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/5V_LED_Traffic_Light_Module.png?v=1762931309"
     ],
     "description": "5mm green DIP LED for visual indication and status signaling.",
     "specs": "Material ID: IOT-ACC-00041\nCategory: Accessories\nUnit: pcs"
@@ -4128,9 +4337,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 10,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/B100K_3-Pin_Linear_Potentiometer_with_Metal_Shaft.png?v=1786001601",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/B100K_3-Pin_Linear_Potentiometer_with_Metal_Shaft.png?v=1786001601",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/Potentiometer1M.png?v=1743773792",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/Potentiometer1M_e7467a9b-49ae-4592-b36c-92d2146095a7.png?v=1743773784",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/100ohm_3296W_Trimpot_Pack_of_5.png?v=1782979821"
     ],
     "description": "RM065-102 is a 1kΩ adjustable potentiometer for variable resistance control.",
     "specs": "Material ID: IOT-ACC-00042\nCategory: Accessories\nUnit: pcs"
@@ -4143,9 +4355,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 10,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/B100K_3-Pin_Linear_Potentiometer_with_Metal_Shaft.png?v=1786001601",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/B100K_3-Pin_Linear_Potentiometer_with_Metal_Shaft.png?v=1786001601",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/100k_Dual-Gang_6-Pin_Rotary_Carbon_Potentiometer_0.2W_15mm.png?v=1787814263",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/10K_Ohm_Linear_Slide_Potentiometer.png?v=1789984369",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/Potentiometer1M_2c6c9a32-7500-4f0a-8ed5-733a8b95d5cf.png?v=1743773790"
     ],
     "description": "RM065-103 is a 10kΩ adjustable potentiometer for variable resistance control.",
     "specs": "Material ID: IOT-ACC-00043\nCategory: Accessories\nUnit: pcs"
@@ -4158,9 +4373,11 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹374",
     "badge": "",
     "stock": 10,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/1_2.png?v=1743775793",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/1_2.png?v=1743775793",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/tpa3116-2-1-channel-dc-12v-24v-2-50w-100w-xh-m139-digital-original-imaf9d4zmkkwmbpj.jpg?v=1743774725",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/lm324.jpg?v=1743775794"
     ],
     "description": "LM358P is a dual operational amplifier used for signal amplification and processing.",
     "specs": "Material ID: IOT-DEV-00020\nCategory: Devices\nUnit: pcs"
@@ -4173,9 +4390,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹874",
     "badge": "",
     "stock": 5,
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    "image": "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/ESP32S_CAM_WiFi_Development_Board_with_RHYX-M21-45_Camera_Module.png?v=1787817202",
     "images": [
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/ESP32S_CAM_WiFi_Development_Board_with_RHYX-M21-45_Camera_Module.png?v=1787817202",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/224.png?v=1743774893",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/products/24.png?v=1743775477",
+      "https://cdn.shopify.com/s/files/1/0559/1970/6265/files/128_8db92269-5ded-4450-ac9f-c0cf25a536b3.png?v=1766557913"
     ],
     "description": "ESP32-CAM Wi-Fi and Bluetooth camera development module.",
     "specs": "Material ID: N/A\nCategory: Microcontrollers\nUnit: pcs"
