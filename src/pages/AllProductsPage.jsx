@@ -197,11 +197,8 @@ export const AllProductsPage = () => {
                 className="flex items-center justify-between p-3 rounded-xl border border-gray-100 bg-slate-50/70 hover:bg-emerald-50/60 hover:border-emerald-300 transition-all group"
               >
                 <div className="flex items-center gap-3">
-                  <div className="w-9 h-9 rounded-lg bg-emerald-600 flex items-center justify-center shrink-0 shadow-sm">
-                    <svg viewBox="0 0 24 24" className="w-5 h-5 fill-none">
-                      <path d="M12 3l7 3v5c0 4.5-3 8.4-7 10-4-1.6-7-5.5-7-10V6l7-3z" stroke="#FFFFFF" strokeWidth="1.8" strokeLinejoin="round" />
-                      <path d="M9 12l2 2 4-4" stroke="#FFFFFF" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                    </svg>
+                  <div className="w-9 h-9 rounded-lg bg-white border border-gray-200 flex items-center justify-center shrink-0 shadow-sm p-1 overflow-hidden">
+                    <img src="/gem-logo.png" alt="GeM Portal" className="w-full h-full object-contain" />
                   </div>
                   <div>
                     <div className="text-sm font-bold text-slate-900 group-hover:text-emerald-700 transition-colors">GeM Portal</div>
