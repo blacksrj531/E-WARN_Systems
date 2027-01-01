@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { PRODUCTS } from '../data/products';
-import { Filter, ShoppingBag, ArrowUpDown } from 'lucide-react';
+import { Filter, ShoppingBag, ArrowUpDown, ExternalLink } from 'lucide-react';
 import { useCart } from '../context/CartContext';
 
 export const AllProductsPage = () => {
@@ -133,6 +133,83 @@ export const AllProductsPage = () => {
                   </label>
                 ))}
               </div>
+            </div>
+          </div>
+
+          {/* Also Available On Card */}
+          <div className="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm">
+            <div className="flex items-center gap-2 font-bold text-slate-900 mb-5 pb-4 border-b border-gray-100">
+              <ExternalLink className="w-5 h-5" /> Also Available On
+            </div>
+
+            <div className="flex flex-col gap-3">
+              {/* Amazon */}
+              <a
+                href="https://www.amazon.in/s?k=EWARN+IoT+Kit"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-between p-3 rounded-xl border border-gray-100 bg-slate-50/70 hover:bg-amber-50/60 hover:border-amber-300 transition-all group"
+              >
+                <div className="flex items-center gap-3">
+                  <div className="w-9 h-9 rounded-lg bg-slate-900 flex items-center justify-center shrink-0 shadow-sm">
+                    <svg viewBox="0 0 24 24" className="w-5 h-5 fill-none">
+                      <text x="5" y="15" fill="#FFFFFF" fontSize="14" fontWeight="900" fontFamily="Arial, sans-serif">a</text>
+                      <path d="M4 18.5c4.5 2.5 11.5 2.5 15.5-.5" stroke="#FF9900" strokeWidth="2" strokeLinecap="round" />
+                      <path d="M18.2 16.8l1.6 1-.4 1.8" stroke="#FF9900" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+                    </svg>
+                  </div>
+                  <div>
+                    <div className="text-sm font-bold text-slate-900 group-hover:text-amber-700 transition-colors">Amazon</div>
+                    <div className="text-[11px] text-gray-500">Official Storefront</div>
+                  </div>
+                </div>
+                <ExternalLink className="w-4 h-4 text-gray-400 group-hover:text-amber-600 transition-colors" />
+              </a>
+
+              {/* Flipkart */}
+              <a
+                href="https://www.flipkart.com/search?q=EWARN+IoT+Kit"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-between p-3 rounded-xl border border-gray-100 bg-slate-50/70 hover:bg-blue-50/60 hover:border-blue-300 transition-all group"
+              >
+                <div className="flex items-center gap-3">
+                  <div className="w-9 h-9 rounded-lg bg-[#2874F0] flex items-center justify-center shrink-0 shadow-sm">
+                    <svg viewBox="0 0 24 24" className="w-5 h-5 fill-none">
+                      <path d="M6 7h12l-1 12H7L6 7z" fill="#FFE500" />
+                      <path d="M9 7V5.5a3 3 0 0 1 6 0V7" stroke="#FFFFFF" strokeWidth="1.8" strokeLinecap="round" />
+                      <text x="9.5" y="16" fill="#2874F0" fontSize="9" fontWeight="900" fontStyle="italic" fontFamily="Arial, sans-serif">f</text>
+                    </svg>
+                  </div>
+                  <div>
+                    <div className="text-sm font-bold text-slate-900 group-hover:text-blue-700 transition-colors">Flipkart</div>
+                    <div className="text-[11px] text-gray-500">Assured Delivery</div>
+                  </div>
+                </div>
+                <ExternalLink className="w-4 h-4 text-gray-400 group-hover:text-blue-600 transition-colors" />
+              </a>
+
+              {/* GeM Portal */}
+              <a
+                href="https://gem.gov.in/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-between p-3 rounded-xl border border-gray-100 bg-slate-50/70 hover:bg-emerald-50/60 hover:border-emerald-300 transition-all group"
+              >
+                <div className="flex items-center gap-3">
+                  <div className="w-9 h-9 rounded-lg bg-emerald-600 flex items-center justify-center shrink-0 shadow-sm">
+                    <svg viewBox="0 0 24 24" className="w-5 h-5 fill-none">
+                      <path d="M12 3l7 3v5c0 4.5-3 8.4-7 10-4-1.6-7-5.5-7-10V6l7-3z" stroke="#FFFFFF" strokeWidth="1.8" strokeLinejoin="round" />
+                      <path d="M9 12l2 2 4-4" stroke="#FFFFFF" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                    </svg>
+                  </div>
+                  <div>
+                    <div className="text-sm font-bold text-slate-900 group-hover:text-emerald-700 transition-colors">GeM Portal</div>
+                    <div className="text-[11px] text-gray-500">Govt. e-Marketplace</div>
+                  </div>
+                </div>
+                <ExternalLink className="w-4 h-4 text-gray-400 group-hover:text-emerald-600 transition-colors" />
+              </a>
             </div>
           </div>
         </div>
