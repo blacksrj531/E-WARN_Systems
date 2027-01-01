@@ -145,7 +145,7 @@ export const AllProductsPage = () => {
             <div className="flex flex-col gap-3">
               {/* Amazon */}
               <a
-                href="https://www.amazon.in/s?k=EWARN+IoT+Kit"
+                href="https://www.amazon.in/dp/B0DM1TWSRS"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-between p-3 rounded-xl border border-gray-100 bg-slate-50/70 hover:bg-amber-50/60 hover:border-amber-300 transition-all group"
@@ -168,7 +168,7 @@ export const AllProductsPage = () => {
 
               {/* Flipkart */}
               <a
-                href="https://www.flipkart.com/search?q=EWARN+IoT+Kit"
+                href="https://www.flipkart.com/search?q=iot+kit"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-between p-3 rounded-xl border border-gray-100 bg-slate-50/70 hover:bg-blue-50/60 hover:border-blue-300 transition-all group"
@@ -191,7 +191,7 @@ export const AllProductsPage = () => {
 
               {/* GeM Portal */}
               <a
-                href="https://gem.gov.in/"
+                href="https://mkp.gem.gov.in/internet-things-iot-lab-kit-gold-kit/all-one-iot-kit/p-5116877-17826926180-cat.html#variant_id=5116877-17826926180"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-between p-3 rounded-xl border border-gray-100 bg-slate-50/70 hover:bg-emerald-50/60 hover:border-emerald-300 transition-all group"
