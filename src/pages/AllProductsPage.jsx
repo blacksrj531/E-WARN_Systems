@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { PRODUCTS } from '../data/products';
-import { Filter, ShoppingBag } from 'lucide-react';
+import { Filter, ShoppingBag, ArrowUpDown } from 'lucide-react';
 import { useCart } from '../context/CartContext';
 
 export const AllProductsPage = () => {
@@ -18,41 +18,121 @@ export const AllProductsPage = () => {
     return JSON.parse(localStorage.getItem('ewarn_products')) || PRODUCTS;
   });
 
+  const parsePrice = (priceStr) => parseInt((priceStr || '').replace(/[^\d]/g, '') || '0', 10);
+  const allPrices = liveProducts.map(p => parsePrice(p.price)).filter(n => !isNaN(n));
+  const minProductPrice = allPrices.length ? Math.min(...allPrices) : 0;
+  const maxProductPrice = allPrices.length ? Math.max(...allPrices) : 25000;
+
+  const [sortBy, setSortBy] = useState('default');
+  const [maxPrice, setMaxPrice] = useState(maxProductPrice);
+
   const categories = ['All', ...new Set(liveProducts.map(p => p.category))];
 
-  const filtered = liveProducts.filter(p => {
-    const matchesSearch = p.name.toLowerCase().includes(searchTerm.toLowerCase());
-    const matchesCat = selectedCategory === 'All' || p.category === selectedCategory;
-    return matchesSearch && matchesCat;
-  });
+  const filtered = liveProducts
+    .filter(p => {
+      const matchesSearch = p.name.toLowerCase().includes(searchTerm.toLowerCase());
+      const matchesCat = selectedCategory === 'All' || p.category === selectedCategory;
+      const matchesPrice = parsePrice(p.price) <= maxPrice;
+      return matchesSearch && matchesCat && matchesPrice;
+    })
+    .sort((a, b) => {
+      if (sortBy === 'low-to-high') return parsePrice(a.price) - parsePrice(b.price);
+      if (sortBy === 'high-to-low') return parsePrice(b.price) - parsePrice(a.price);
+      return 0;
+    });
 
   return (
     <div className="pt-36 md:pt-40 min-h-screen bg-slate-50 flex flex-col md:flex-row max-w-[1400px] mx-auto px-4 md:px-8 gap-8 pb-20">
       
-      {/* Sidebar Filters (Amazon/Flipkart Style) */}
+      {/* Sidebar Sort & Filters (Amazon/Flipkart Style) */}
       <aside className="w-full md:w-64 shrink-0 mt-8">
-        <div className="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm sticky top-32">
-          <div className="flex items-center gap-2 font-bold text-slate-900 mb-6 pb-4 border-b border-gray-100">
-            <Filter className="w-5 h-5" /> Filters
+        <div className="sticky top-32 flex flex-col gap-6">
+          {/* Sort Card */}
+          <div className="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm">
+            <div className="flex items-center gap-2 font-bold text-slate-900 mb-6 pb-4 border-b border-gray-100">
+              <ArrowUpDown className="w-5 h-5" /> Sort
+            </div>
+
+            <div className="mb-6">
+              <label className="text-xs font-bold text-gray-400 uppercase tracking-wider mb-4 block">Sort Order</label>
+              <div className="flex flex-col gap-3">
+                {[
+                  { id: 'default', label: 'Featured' },
+                  { id: 'low-to-high', label: 'Price: Low to High' },
+                  { id: 'high-to-low', label: 'Price: High to Low' },
+                ].map(option => (
+                  <label key={option.id} className="flex items-center gap-3 cursor-pointer group">
+                    <input
+                      type="radio"
+                      name="sortBy"
+                      checked={sortBy === option.id}
+                      onChange={() => setSortBy(option.id)}
+                      className="w-4 h-4 text-cyan-600 focus:ring-cyan-500 border-gray-300"
+                    />
+                    <span className={`text-sm transition-colors ${sortBy === option.id ? 'font-bold text-slate-900' : 'text-gray-600 group-hover:text-cyan-600'}`}>
+                      {option.label}
+                    </span>
+                  </label>
+                ))}
+              </div>
+            </div>
+
+            <div className="pt-4 border-t border-gray-100">
+              <div className="flex items-center justify-between mb-3">
+                <label className="text-xs font-bold text-gray-400 uppercase tracking-wider">Max Price</label>
+                {maxPrice < maxProductPrice && (
+                  <button
+                    type="button"
+                    onClick={() => setMaxPrice(maxProductPrice)}
+                    className="text-xs font-bold text-cyan-600 hover:text-cyan-700"
+                  >
+                    Reset
+                  </button>
+                )}
+              </div>
+              <div className="text-sm font-black text-slate-900 mb-2">
+                Up to ₹{maxPrice.toLocaleString('en-IN')}
+              </div>
+              <input
+                type="range"
+                min={minProductPrice}
+                max={maxProductPrice}
+                step={50}
+                value={maxPrice}
+                onChange={(e) => setMaxPrice(Number(e.target.value))}
+                className="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-cyan-600"
+              />
+              <div className="flex justify-between text-[11px] font-medium text-gray-400 mt-1.5">
+                <span>₹{minProductPrice.toLocaleString('en-IN')}</span>
+                <span>₹{maxProductPrice.toLocaleString('en-IN')}</span>
+              </div>
+            </div>
           </div>
-          
-          <div className="mb-6">
-            <label className="text-xs font-bold text-gray-400 uppercase tracking-wider mb-4 block">Categories</label>
-            <div className="flex flex-col gap-3">
-              {categories.map(cat => (
-                <label key={cat} className="flex items-center gap-3 cursor-pointer group">
-                  <input 
-                    type="radio" 
-                    name="category" 
-                    checked={selectedCategory === cat} 
-                    onChange={() => setSelectedCategory(cat)}
-                    className="w-4 h-4 text-cyan-600 focus:ring-cyan-500 border-gray-300" 
-                  />
-                  <span className={`text-sm transition-colors ${selectedCategory === cat ? 'font-bold text-slate-900' : 'text-gray-600 group-hover:text-cyan-600'}`}>
-                    {cat}
-                  </span>
-                </label>
-              ))}
+
+          {/* Filters Card */}
+          <div className="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm">
+            <div className="flex items-center gap-2 font-bold text-slate-900 mb-6 pb-4 border-b border-gray-100">
+              <Filter className="w-5 h-5" /> Filters
+            </div>
+            
+            <div className="mb-2">
+              <label className="text-xs font-bold text-gray-400 uppercase tracking-wider mb-4 block">Categories</label>
+              <div className="flex flex-col gap-3">
+                {categories.map(cat => (
+                  <label key={cat} className="flex items-center gap-3 cursor-pointer group">
+                    <input 
+                      type="radio" 
+                      name="category" 
+                      checked={selectedCategory === cat} 
+                      onChange={() => setSelectedCategory(cat)}
+                      className="w-4 h-4 text-cyan-600 focus:ring-cyan-500 border-gray-300" 
+                    />
+                    <span className={`text-sm transition-colors ${selectedCategory === cat ? 'font-bold text-slate-900' : 'text-gray-600 group-hover:text-cyan-600'}`}>
+                      {cat}
+                    </span>
+                  </label>
+                ))}
+              </div>
             </div>
           </div>
         </div>
