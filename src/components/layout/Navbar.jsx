@@ -64,7 +64,7 @@ export const Navbar = () => {
           <img 
             src="/logo.png" 
             alt="eWarn Logo" 
-            className="h-10 md:h-12 w-auto object-contain group-hover:scale-105 transition-transform duration-300 bg-white rounded" 
+            className="h-8 sm:h-10 md:h-12 w-auto object-contain group-hover:scale-105 transition-transform duration-300 bg-white rounded" 
           />
         </Link>
 
@@ -77,7 +77,7 @@ export const Navbar = () => {
         </div>
 
         {/* Icons & CTA Buttons */}
-        <div className="flex items-center gap-2 sm:gap-3 md:gap-4 flex-shrink-0">
+        <div className="flex items-center gap-1.5 sm:gap-3 md:gap-4 flex-shrink-0">
           
           {/* Currency & Language Selectors (Desktop only) */}
           <div className="hidden lg:flex items-center gap-1.5">

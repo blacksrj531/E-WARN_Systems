@@ -30,3 +30,9 @@ a, button, input, [role="button"] {
 body {
   top: 0px !important;
 }
+
+/* Prevent horizontal overflow on smartwatch & ultra-narrow screens */
+html, body {
+  overflow-x: hidden;
+  max-width: 100vw;
+}
