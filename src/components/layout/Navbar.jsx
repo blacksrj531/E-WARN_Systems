@@ -79,8 +79,8 @@ export const Navbar = () => {
         {/* Icons & CTA Buttons */}
         <div className="flex items-center gap-2 sm:gap-3 md:gap-4 flex-shrink-0">
           
-          {/* Currency & Language Selectors */}
-          <div className="hidden sm:flex items-center gap-1.5">
+          {/* Currency & Language Selectors (Desktop only) */}
+          <div className="hidden lg:flex items-center gap-1.5">
             <select
               aria-label="Select Currency"
               value={currencyCode}
@@ -243,6 +243,33 @@ export const Navbar = () => {
                   </>
                 )}
               </div>
+              {/* Currency & Language in Hamburger Menu */}
+              <div className="pt-3 border-t border-gray-200/20 grid grid-cols-2 gap-2">
+                <select
+                  aria-label="Select Currency"
+                  value={currencyCode}
+                  onChange={(e) => setCurrencyCode(e.target.value)}
+                  className={`w-full text-xs font-bold rounded-lg px-2.5 py-2.5 border outline-none cursor-pointer ${isScrolled ? 'bg-slate-50 border-gray-200 text-slate-700' : 'bg-white/10 border-white/20 text-white'}`}
+                >
+                  {CURRENCIES.map(c => (
+                    <option key={c.code} value={c.code} className="text-slate-900 bg-white">
+                      {c.symbol} {c.code}
+                    </option>
+                  ))}
+                </select>
+                <select
+                  aria-label="Select Language"
+                  value={languageCode}
+                  onChange={(e) => setLanguageCode(e.target.value)}
+                  className={`w-full text-xs font-bold rounded-lg px-2.5 py-2.5 border outline-none cursor-pointer ${isScrolled ? 'bg-slate-50 border-gray-200 text-slate-700' : 'bg-white/10 border-white/20 text-white'}`}
+                >
+                  {LANGUAGES.map(l => (
+                    <option key={l.code} value={l.code} className="text-slate-900 bg-white">
+                      {l.native}
+                    </option>
+                  ))}
+                </select>
+              </div>
             </div>
           </motion.div>
         )}
@@ -321,6 +348,33 @@ export const Navbar = () => {
                   </div>
                 </div>
               )}
+              {/* Currency & Language in Hamburger Menu */}
+              <div className="pt-3 border-t border-gray-200/20 grid grid-cols-2 gap-2">
+                <select
+                  aria-label="Select Currency"
+                  value={currencyCode}
+                  onChange={(e) => setCurrencyCode(e.target.value)}
+                  className={`w-full text-xs font-bold rounded-lg px-2.5 py-2.5 border outline-none cursor-pointer ${isScrolled ? 'bg-slate-50 border-gray-200 text-slate-700' : 'bg-white/10 border-white/20 text-white'}`}
+                >
+                  {CURRENCIES.map(c => (
+                    <option key={c.code} value={c.code} className="text-slate-900 bg-white">
+                      {c.symbol} {c.code}
+                    </option>
+                  ))}
+                </select>
+                <select
+                  aria-label="Select Language"
+                  value={languageCode}
+                  onChange={(e) => setLanguageCode(e.target.value)}
+                  className={`w-full text-xs font-bold rounded-lg px-2.5 py-2.5 border outline-none cursor-pointer ${isScrolled ? 'bg-slate-50 border-gray-200 text-slate-700' : 'bg-white/10 border-white/20 text-white'}`}
+                >
+                  {LANGUAGES.map(l => (
+                    <option key={l.code} value={l.code} className="text-slate-900 bg-white">
+                      {l.native}
+                    </option>
+                  ))}
+                </select>
+              </div>
             </div>
           </motion.div>
         </motion.div>
