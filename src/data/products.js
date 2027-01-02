@@ -83,9 +83,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹599",
     "badge": "",
     "stock": 45,
-    "image": "https://components101.com/sites/default/files/components/5V-4-Channel-Relay-Module.jpg",
+    "image": "/products/006-channel-relay-module/1.jpg",
     "images": [
-      "https://components101.com/sites/default/files/components/5V-4-Channel-Relay-Module.jpg"
+      "/products/006-channel-relay-module/1.jpg",
+      "/products/006-channel-relay-module/2.jpg",
+      "/products/006-channel-relay-module/3.jpg",
+      "/products/006-channel-relay-module/4.jpg"
     ],
     "description": "4-Channel Relay Module designed for safe, optocoupler-isolated switching of high-power AC and DC loads with microcontrollers such as Arduino, ESP32, and Raspberry Pi. Features screw terminals, status LEDs, and a JD-VCC power isolation jumper to keep logic lines protected from inductive back-EMF.",
     "specs": "Coil Voltage: 5 V DC (12 V and 24 V versions exist)\nRelays: SRD-05VDC-SL-C or similar, one per channel\nContact Rating: 10 A at 250 VAC or 30 VDC\nContacts: COM, NO, NC per channel, via screw terminals\nTrigger Logic: Usually active LOW. Some modules are active HIGH\nTrigger Current: About 15–20 mA per channel\nIsolation: Optocoupler, with a JD-VCC jumper to separate relay power from logic power\nIndicators: One LED per channel, plus a power LED\nDesign Note: Some boards need 5 V logic to trigger reliably. Check this when using an ESP32."
