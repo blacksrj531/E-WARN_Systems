@@ -74,7 +74,7 @@ export const AllProductsPage = () => {
                   transition={{ duration: 0.2 }}
                   className="overflow-hidden"
                 >
-                  <div className="px-6 pb-6 pt-4 border-t border-gray-100">
+                  <div className="px-6 pb-6 pt-4 border-t border-gray-100 max-h-72 overflow-y-auto overscroll-contain">
                     <div className="mb-6">
                       <label className="text-xs font-bold text-gray-400 uppercase tracking-wider mb-4 block">Sort Order</label>
                       <div className="flex flex-col gap-3">
@@ -157,7 +157,7 @@ export const AllProductsPage = () => {
                   transition={{ duration: 0.2 }}
                   className="overflow-hidden"
                 >
-                  <div className="px-6 pb-6 pt-4 border-t border-gray-100">
+                  <div className="px-6 pb-6 pt-4 border-t border-gray-100 max-h-72 overflow-y-auto overscroll-contain">
                     <label className="text-xs font-bold text-gray-400 uppercase tracking-wider mb-4 block">Categories</label>
                     <div className="flex flex-col gap-3">
                       {categories.map(cat => (
@@ -203,7 +203,7 @@ export const AllProductsPage = () => {
                   transition={{ duration: 0.2 }}
                   className="overflow-hidden"
                 >
-                  <div className="px-6 pb-6 pt-4 border-t border-gray-100 flex flex-col gap-3">
+                  <div className="px-6 pb-6 pt-4 border-t border-gray-100 max-h-72 overflow-y-auto overscroll-contain flex flex-col gap-3">
                     {/* Amazon */}
                     <a
                       href="https://www.amazon.in/dp/B0DM1TWSRS"
