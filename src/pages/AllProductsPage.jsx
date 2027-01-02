@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
-import { motion } from 'framer-motion';
+import { motion, AnimatePresence } from 'framer-motion';
 import { PRODUCTS } from '../data/products';
-import { Filter, ShoppingBag, ArrowUpDown, ExternalLink } from 'lucide-react';
+import { Filter, ShoppingBag, ArrowUpDown, ExternalLink, ChevronDown } from 'lucide-react';
 import { useCart } from '../context/CartContext';
 
 export const AllProductsPage = () => {
@@ -25,6 +25,11 @@ export const AllProductsPage = () => {
 
   const [sortBy, setSortBy] = useState('default');
   const [maxPrice, setMaxPrice] = useState(maxProductPrice);
+  const [openCard, setOpenCard] = useState(null); // null | 'sort' | 'filters' | 'marketplaces'
+
+  const toggleCard = (card) => {
+    setOpenCard(prev => (prev === card ? null : card));
+  };
 
   const categories = ['All', ...new Set(liveProducts.map(p => p.category))];
 
@@ -48,166 +53,225 @@ export const AllProductsPage = () => {
       <aside className="w-full md:w-64 shrink-0 mt-2">
         <div className="sticky top-28 flex flex-col gap-6">
           {/* Sort Card */}
-          <div className="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm">
-            <div className="flex items-center gap-2 font-bold text-slate-900 mb-6 pb-4 border-b border-gray-100">
-              <ArrowUpDown className="w-5 h-5" /> Sort
-            </div>
+          <div className="bg-white rounded-2xl border border-gray-200 shadow-sm overflow-hidden">
+            <button
+              type="button"
+              onClick={() => toggleCard('sort')}
+              className="w-full p-5 flex items-center justify-between font-bold text-slate-900 hover:bg-slate-50/70 transition-colors"
+            >
+              <span className="flex items-center gap-2">
+                <ArrowUpDown className="w-5 h-5" /> Sort
+              </span>
+              <ChevronDown className={`w-4 h-4 text-gray-400 transition-transform duration-200 ${openCard === 'sort' ? 'rotate-180 text-cyan-600' : ''}`} />
+            </button>
 
-            <div className="mb-6">
-              <label className="text-xs font-bold text-gray-400 uppercase tracking-wider mb-4 block">Sort Order</label>
-              <div className="flex flex-col gap-3">
-                {[
-                  { id: 'default', label: 'Featured' },
-                  { id: 'low-to-high', label: 'Price: Low to High' },
-                  { id: 'high-to-low', label: 'Price: High to Low' },
-                ].map(option => (
-                  <label key={option.id} className="flex items-center gap-3 cursor-pointer group">
-                    <input
-                      type="radio"
-                      name="sortBy"
-                      checked={sortBy === option.id}
-                      onChange={() => setSortBy(option.id)}
-                      className="w-4 h-4 text-cyan-600 focus:ring-cyan-500 border-gray-300"
-                    />
-                    <span className={`text-sm transition-colors ${sortBy === option.id ? 'font-bold text-slate-900' : 'text-gray-600 group-hover:text-cyan-600'}`}>
-                      {option.label}
-                    </span>
-                  </label>
-                ))}
-              </div>
-            </div>
+            <AnimatePresence initial={false}>
+              {openCard === 'sort' && (
+                <motion.div
+                  initial={{ height: 0, opacity: 0 }}
+                  animate={{ height: 'auto', opacity: 1 }}
+                  exit={{ height: 0, opacity: 0 }}
+                  transition={{ duration: 0.2 }}
+                  className="overflow-hidden"
+                >
+                  <div className="px-6 pb-6 pt-4 border-t border-gray-100">
+                    <div className="mb-6">
+                      <label className="text-xs font-bold text-gray-400 uppercase tracking-wider mb-4 block">Sort Order</label>
+                      <div className="flex flex-col gap-3">
+                        {[
+                          { id: 'default', label: 'Featured' },
+                          { id: 'low-to-high', label: 'Price: Low to High' },
+                          { id: 'high-to-low', label: 'Price: High to Low' },
+                        ].map(option => (
+                          <label key={option.id} className="flex items-center gap-3 cursor-pointer group">
+                            <input
+                              type="radio"
+                              name="sortBy"
+                              checked={sortBy === option.id}
+                              onChange={() => setSortBy(option.id)}
+                              className="w-4 h-4 text-cyan-600 focus:ring-cyan-500 border-gray-300"
+                            />
+                            <span className={`text-sm transition-colors ${sortBy === option.id ? 'font-bold text-slate-900' : 'text-gray-600 group-hover:text-cyan-600'}`}>
+                              {option.label}
+                            </span>
+                          </label>
+                        ))}
+                      </div>
+                    </div>
 
-            <div className="pt-4 border-t border-gray-100">
-              <div className="flex items-center justify-between mb-3">
-                <label className="text-xs font-bold text-gray-400 uppercase tracking-wider">Max Price</label>
-                {maxPrice < maxProductPrice && (
-                  <button
-                    type="button"
-                    onClick={() => setMaxPrice(maxProductPrice)}
-                    className="text-xs font-bold text-cyan-600 hover:text-cyan-700"
-                  >
-                    Reset
-                  </button>
-                )}
-              </div>
-              <div className="text-sm font-black text-slate-900 mb-2">
-                Up to ₹{maxPrice.toLocaleString('en-IN')}
-              </div>
-              <input
-                type="range"
-                min={minProductPrice}
-                max={maxProductPrice}
-                step={50}
-                value={maxPrice}
-                onChange={(e) => setMaxPrice(Number(e.target.value))}
-                className="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-cyan-600"
-              />
-              <div className="flex justify-between text-[11px] font-medium text-gray-400 mt-1.5">
-                <span>₹{minProductPrice.toLocaleString('en-IN')}</span>
-                <span>₹{maxProductPrice.toLocaleString('en-IN')}</span>
-              </div>
-            </div>
+                    <div className="pt-4 border-t border-gray-100">
+                      <div className="flex items-center justify-between mb-3">
+                        <label className="text-xs font-bold text-gray-400 uppercase tracking-wider">Max Price</label>
+                        {maxPrice < maxProductPrice && (
+                          <button
+                            type="button"
+                            onClick={() => setMaxPrice(maxProductPrice)}
+                            className="text-xs font-bold text-cyan-600 hover:text-cyan-700"
+                          >
+                            Reset
+                          </button>
+                        )}
+                      </div>
+                      <div className="text-sm font-black text-slate-900 mb-2">
+                        Up to ₹{maxPrice.toLocaleString('en-IN')}
+                      </div>
+                      <input
+                        type="range"
+                        min={minProductPrice}
+                        max={maxProductPrice}
+                        step={50}
+                        value={maxPrice}
+                        onChange={(e) => setMaxPrice(Number(e.target.value))}
+                        className="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-cyan-600"
+                      />
+                      <div className="flex justify-between text-[11px] font-medium text-gray-400 mt-1.5">
+                        <span>₹{minProductPrice.toLocaleString('en-IN')}</span>
+                        <span>₹{maxProductPrice.toLocaleString('en-IN')}</span>
+                      </div>
+                    </div>
+                  </div>
+                </motion.div>
+              )}
+            </AnimatePresence>
           </div>
 
           {/* Filters Card */}
-          <div className="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm">
-            <div className="flex items-center gap-2 font-bold text-slate-900 mb-6 pb-4 border-b border-gray-100">
-              <Filter className="w-5 h-5" /> Filters
-            </div>
+          <div className="bg-white rounded-2xl border border-gray-200 shadow-sm overflow-hidden">
+            <button
+              type="button"
+              onClick={() => toggleCard('filters')}
+              className="w-full p-5 flex items-center justify-between font-bold text-slate-900 hover:bg-slate-50/70 transition-colors"
+            >
+              <span className="flex items-center gap-2">
+                <Filter className="w-5 h-5" /> Filters
+              </span>
+              <ChevronDown className={`w-4 h-4 text-gray-400 transition-transform duration-200 ${openCard === 'filters' ? 'rotate-180 text-cyan-600' : ''}`} />
+            </button>
             
-            <div className="mb-2">
-              <label className="text-xs font-bold text-gray-400 uppercase tracking-wider mb-4 block">Categories</label>
-              <div className="flex flex-col gap-3">
-                {categories.map(cat => (
-                  <label key={cat} className="flex items-center gap-3 cursor-pointer group">
-                    <input 
-                      type="radio" 
-                      name="category" 
-                      checked={selectedCategory === cat} 
-                      onChange={() => setSelectedCategory(cat)}
-                      className="w-4 h-4 text-cyan-600 focus:ring-cyan-500 border-gray-300" 
-                    />
-                    <span className={`text-sm transition-colors ${selectedCategory === cat ? 'font-bold text-slate-900' : 'text-gray-600 group-hover:text-cyan-600'}`}>
-                      {cat}
-                    </span>
-                  </label>
-                ))}
-              </div>
-            </div>
+            <AnimatePresence initial={false}>
+              {openCard === 'filters' && (
+                <motion.div
+                  initial={{ height: 0, opacity: 0 }}
+                  animate={{ height: 'auto', opacity: 1 }}
+                  exit={{ height: 0, opacity: 0 }}
+                  transition={{ duration: 0.2 }}
+                  className="overflow-hidden"
+                >
+                  <div className="px-6 pb-6 pt-4 border-t border-gray-100">
+                    <label className="text-xs font-bold text-gray-400 uppercase tracking-wider mb-4 block">Categories</label>
+                    <div className="flex flex-col gap-3">
+                      {categories.map(cat => (
+                        <label key={cat} className="flex items-center gap-3 cursor-pointer group">
+                          <input 
+                            type="radio" 
+                            name="category" 
+                            checked={selectedCategory === cat} 
+                            onChange={() => setSelectedCategory(cat)}
+                            className="w-4 h-4 text-cyan-600 focus:ring-cyan-500 border-gray-300" 
+                          />
+                          <span className={`text-sm transition-colors ${selectedCategory === cat ? 'font-bold text-slate-900' : 'text-gray-600 group-hover:text-cyan-600'}`}>
+                            {cat}
+                          </span>
+                        </label>
+                      ))}
+                    </div>
+                  </div>
+                </motion.div>
+              )}
+            </AnimatePresence>
           </div>
 
           {/* Also Available On Card */}
-          <div className="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm">
-            <div className="flex items-center gap-2 font-bold text-slate-900 mb-5 pb-4 border-b border-gray-100">
-              <ExternalLink className="w-5 h-5" /> Also Available On
-            </div>
+          <div className="bg-white rounded-2xl border border-gray-200 shadow-sm overflow-hidden">
+            <button
+              type="button"
+              onClick={() => toggleCard('marketplaces')}
+              className="w-full p-5 flex items-center justify-between font-bold text-slate-900 hover:bg-slate-50/70 transition-colors"
+            >
+              <span className="flex items-center gap-2">
+                <ExternalLink className="w-5 h-5" /> Also Available On
+              </span>
+              <ChevronDown className={`w-4 h-4 text-gray-400 transition-transform duration-200 ${openCard === 'marketplaces' ? 'rotate-180 text-cyan-600' : ''}`} />
+            </button>
 
-            <div className="flex flex-col gap-3">
-              {/* Amazon */}
-              <a
-                href="https://www.amazon.in/dp/B0DM1TWSRS"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center justify-between p-3 rounded-xl border border-gray-100 bg-slate-50/70 hover:bg-amber-50/60 hover:border-amber-300 transition-all group"
-              >
-                <div className="flex items-center gap-3">
-                  <div className="w-9 h-9 rounded-lg bg-slate-900 flex items-center justify-center shrink-0 shadow-sm">
-                    <svg viewBox="0 0 24 24" className="w-5 h-5 fill-none">
-                      <text x="5" y="15" fill="#FFFFFF" fontSize="14" fontWeight="900" fontFamily="Arial, sans-serif">a</text>
-                      <path d="M4 18.5c4.5 2.5 11.5 2.5 15.5-.5" stroke="#FF9900" strokeWidth="2" strokeLinecap="round" />
-                      <path d="M18.2 16.8l1.6 1-.4 1.8" stroke="#FF9900" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
-                    </svg>
-                  </div>
-                  <div>
-                    <div className="text-sm font-bold text-slate-900 group-hover:text-amber-700 transition-colors">Amazon</div>
-                    <div className="text-[11px] text-gray-500">Official Storefront</div>
-                  </div>
-                </div>
-                <ExternalLink className="w-4 h-4 text-gray-400 group-hover:text-amber-600 transition-colors" />
-              </a>
+            <AnimatePresence initial={false}>
+              {openCard === 'marketplaces' && (
+                <motion.div
+                  initial={{ height: 0, opacity: 0 }}
+                  animate={{ height: 'auto', opacity: 1 }}
+                  exit={{ height: 0, opacity: 0 }}
+                  transition={{ duration: 0.2 }}
+                  className="overflow-hidden"
+                >
+                  <div className="px-6 pb-6 pt-4 border-t border-gray-100 flex flex-col gap-3">
+                    {/* Amazon */}
+                    <a
+                      href="https://www.amazon.in/dp/B0DM1TWSRS"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center justify-between p-3 rounded-xl border border-gray-100 bg-slate-50/70 hover:bg-amber-50/60 hover:border-amber-300 transition-all group"
+                    >
+                      <div className="flex items-center gap-3">
+                        <div className="w-9 h-9 rounded-lg bg-slate-900 flex items-center justify-center shrink-0 shadow-sm">
+                          <svg viewBox="0 0 24 24" className="w-5 h-5 fill-none">
+                            <text x="5" y="15" fill="#FFFFFF" fontSize="14" fontWeight="900" fontFamily="Arial, sans-serif">a</text>
+                            <path d="M4 18.5c4.5 2.5 11.5 2.5 15.5-.5" stroke="#FF9900" strokeWidth="2" strokeLinecap="round" />
+                            <path d="M18.2 16.8l1.6 1-.4 1.8" stroke="#FF9900" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+                          </svg>
+                        </div>
+                        <div>
+                          <div className="text-sm font-bold text-slate-900 group-hover:text-amber-700 transition-colors">Amazon</div>
+                          <div className="text-[11px] text-gray-500">Official Storefront</div>
+                        </div>
+                      </div>
+                      <ExternalLink className="w-4 h-4 text-gray-400 group-hover:text-amber-600 transition-colors" />
+                    </a>
 
-              {/* Flipkart */}
-              <a
-                href="https://www.flipkart.com/search?q=iot+kit"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center justify-between p-3 rounded-xl border border-gray-100 bg-slate-50/70 hover:bg-blue-50/60 hover:border-blue-300 transition-all group"
-              >
-                <div className="flex items-center gap-3">
-                  <div className="w-9 h-9 rounded-lg bg-[#2874F0] flex items-center justify-center shrink-0 shadow-sm">
-                    <svg viewBox="0 0 24 24" className="w-5 h-5 fill-none">
-                      <path d="M6 7h12l-1 12H7L6 7z" fill="#FFE500" />
-                      <path d="M9 7V5.5a3 3 0 0 1 6 0V7" stroke="#FFFFFF" strokeWidth="1.8" strokeLinecap="round" />
-                      <text x="9.5" y="16" fill="#2874F0" fontSize="9" fontWeight="900" fontStyle="italic" fontFamily="Arial, sans-serif">f</text>
-                    </svg>
-                  </div>
-                  <div>
-                    <div className="text-sm font-bold text-slate-900 group-hover:text-blue-700 transition-colors">Flipkart</div>
-                    <div className="text-[11px] text-gray-500">Assured Delivery</div>
-                  </div>
-                </div>
-                <ExternalLink className="w-4 h-4 text-gray-400 group-hover:text-blue-600 transition-colors" />
-              </a>
+                    {/* Flipkart */}
+                    <a
+                      href="https://www.flipkart.com/search?q=iot+kit"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center justify-between p-3 rounded-xl border border-gray-100 bg-slate-50/70 hover:bg-blue-50/60 hover:border-blue-300 transition-all group"
+                    >
+                      <div className="flex items-center gap-3">
+                        <div className="w-9 h-9 rounded-lg bg-[#2874F0] flex items-center justify-center shrink-0 shadow-sm">
+                          <svg viewBox="0 0 24 24" className="w-5 h-5 fill-none">
+                            <path d="M6 7h12l-1 12H7L6 7z" fill="#FFE500" />
+                            <path d="M9 7V5.5a3 3 0 0 1 6 0V7" stroke="#FFFFFF" strokeWidth="1.8" strokeLinecap="round" />
+                            <text x="9.5" y="16" fill="#2874F0" fontSize="9" fontWeight="900" fontStyle="italic" fontFamily="Arial, sans-serif">f</text>
+                          </svg>
+                        </div>
+                        <div>
+                          <div className="text-sm font-bold text-slate-900 group-hover:text-blue-700 transition-colors">Flipkart</div>
+                          <div className="text-[11px] text-gray-500">Assured Delivery</div>
+                        </div>
+                      </div>
+                      <ExternalLink className="w-4 h-4 text-gray-400 group-hover:text-blue-600 transition-colors" />
+                    </a>
 
-              {/* GeM Portal */}
-              <a
-                href="https://mkp.gem.gov.in/internet-things-iot-lab-kit-gold-kit/all-one-iot-kit/p-5116877-17826926180-cat.html#variant_id=5116877-17826926180"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center justify-between p-3 rounded-xl border border-gray-100 bg-slate-50/70 hover:bg-emerald-50/60 hover:border-emerald-300 transition-all group"
-              >
-                <div className="flex items-center gap-3">
-                  <div className="w-9 h-9 rounded-lg bg-white border border-gray-200 flex items-center justify-center shrink-0 shadow-sm p-1 overflow-hidden">
-                    <img src="/gem-logo.png" alt="GeM Portal" className="w-full h-full object-contain" />
+                    {/* GeM Portal */}
+                    <a
+                      href="https://mkp.gem.gov.in/internet-things-iot-lab-kit-gold-kit/all-one-iot-kit/p-5116877-17826926180-cat.html#variant_id=5116877-17826926180"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center justify-between p-3 rounded-xl border border-gray-100 bg-slate-50/70 hover:bg-emerald-50/60 hover:border-emerald-300 transition-all group"
+                    >
+                      <div className="flex items-center gap-3">
+                        <div className="w-9 h-9 rounded-lg bg-white border border-gray-200 flex items-center justify-center shrink-0 shadow-sm p-1 overflow-hidden">
+                          <img src="/gem-logo.png" alt="GeM Portal" className="w-full h-full object-contain" />
+                        </div>
+                        <div>
+                          <div className="text-sm font-bold text-slate-900 group-hover:text-emerald-700 transition-colors">GeM Portal</div>
+                          <div className="text-[11px] text-gray-500">Govt. e-Marketplace</div>
+                        </div>
+                      </div>
+                      <ExternalLink className="w-4 h-4 text-gray-400 group-hover:text-emerald-600 transition-colors" />
+                    </a>
                   </div>
-                  <div>
-                    <div className="text-sm font-bold text-slate-900 group-hover:text-emerald-700 transition-colors">GeM Portal</div>
-                    <div className="text-[11px] text-gray-500">Govt. e-Marketplace</div>
-                  </div>
-                </div>
-                <ExternalLink className="w-4 h-4 text-gray-400 group-hover:text-emerald-600 transition-colors" />
-              </a>
-            </div>
+                </motion.div>
+              )}
+            </AnimatePresence>
           </div>
         </div>
       </aside>
