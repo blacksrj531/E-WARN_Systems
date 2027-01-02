@@ -6,6 +6,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useAuth } from '../context/AuthContext';
 import { useCart } from '../context/CartContext';
 import { useWishlist } from '../context/WishlistContext';
+import { useLocale } from '../context/LocaleContext';
 
 export const ProductDetailsPage = () => {
   const { id } = useParams();
@@ -18,6 +19,7 @@ export const ProductDetailsPage = () => {
   const { isAuthenticated } = useAuth();
   const { addToCart } = useCart();
   const { toggleWishlist, wishlistItems } = useWishlist();
+  const { formatPrice, t } = useLocale();
   const isInWishlist = wishlistItems.some(item => item.id === product?.id);
 
   const [isBursting, setIsBursting] = useState(false);
@@ -220,11 +222,11 @@ export const ProductDetailsPage = () => {
             <div className={`mb-8 pb-8 border-b border-gray-100 ${product.stock === 0 ? 'opacity-50 grayscale' : ''}`}>
               <div className="flex items-center gap-4 mb-2">
                 {discountPercent > 0 && <span className="text-3xl font-black text-red-500">-{discountPercent}%</span>}
-                <span className="text-4xl font-black text-slate-900">{product.price}</span>
+                <span className="text-4xl font-black text-slate-900">{formatPrice(product.price)}</span>
               </div>
               <div className="flex flex-col gap-1 text-sm">
                 <div className="text-slate-500 font-bold">
-                  M.R.P: <span className="line-through decoration-slate-400">{formattedMrp}</span>
+                  M.R.P: <span className="line-through decoration-slate-400">{formatPrice(formattedMrp)}</span>
                 </div>
                 <div className="text-xs text-slate-400 font-bold tracking-wide uppercase">Inclusive of all taxes</div>
               </div>
@@ -288,7 +290,7 @@ export const ProductDetailsPage = () => {
                 disabled={product.stock === 0}
                 className={`w-full py-4 rounded-xl font-black transition-colors flex items-center justify-center gap-3 ${product.stock === 0 ? 'bg-gray-200 text-gray-500 cursor-not-allowed opacity-50 grayscale' : 'bg-cyan-500 hover:bg-cyan-400 text-slate-950 shadow-[0_8px_30px_rgba(34,211,238,0.2)] hover:shadow-[0_8px_40px_rgba(34,211,238,0.4)] hover:-translate-y-1'}`}
               >
-                <ShoppingBag className="w-6 h-6" /> {product.stock === 0 ? 'OUT OF STOCK' : 'ADD TO CART'}
+                <ShoppingBag className="w-6 h-6" /> {product.stock === 0 ? t('outOfStock') : 'ADD TO CART'}
               </button>
             </div>
 
@@ -429,7 +431,7 @@ export const ProductDetailsPage = () => {
                 {/* Action / Total Box */}
                 <div className="w-full lg:w-80 bg-slate-50 p-6 rounded-3xl border border-gray-100 flex flex-col gap-4 shrink-0">
                   <div className="text-sm font-bold text-slate-600">
-                    Total price: <span className="text-2xl font-black text-slate-900 ml-1">{formattedTotal}</span>
+                    Total price: <span className="text-2xl font-black text-slate-900 ml-1">{formatPrice(totalPrice)}</span>
                   </div>
                   <button 
                     disabled={checkedItems.length === 0}
@@ -463,7 +465,7 @@ export const ProductDetailsPage = () => {
                       {item.id === product.id ? <strong className="text-slate-900">This item: </strong> : ''}
                       {item.name}
                     </span>
-                    <span className="font-bold text-slate-900 ml-2">{item.price}</span>
+                    <span className="font-bold text-slate-900 ml-2">{formatPrice(item.price)}</span>
                   </label>
                 ))}
               </div>

@@ -4,10 +4,12 @@ import { CreditCard, CheckCircle, Loader2, XCircle, ShieldCheck } from 'lucide-r
 import { useCart } from '../context/CartContext';
 import { useAuth } from '../context/AuthContext';
 import { useNavigate } from 'react-router-dom';
+import { useLocale } from '../context/LocaleContext';
 
 export const PaymentPage = () => {
   const { cartItems, clearCart } = useCart();
   const { user } = useAuth();
+  const { formatPrice } = useLocale();
   const navigate = useNavigate();
   
   const [isProcessing, setIsProcessing] = useState(false);
@@ -124,7 +126,7 @@ export const PaymentPage = () => {
             >
               <h1 className="text-3xl font-black text-slate-900 mb-4">Secure Checkout</h1>
               <p className="text-slate-500 mb-8 max-w-md mx-auto">
-                Please review your order details and proceed with the payment of <span className="font-bold text-slate-900">₹{totalFinalPrice.toLocaleString('en-IN')}</span>.
+                Please review your order details and proceed with the payment of <span className="font-bold text-slate-900">{formatPrice(totalFinalPrice)}</span>.
               </p>
               
               <div className="bg-slate-50 rounded-xl p-6 border border-gray-100 text-left max-w-sm mx-auto mb-8">
@@ -141,7 +143,7 @@ export const PaymentPage = () => {
                   )}
                   <div className="border-t border-gray-200 mt-2 pt-3 flex justify-between font-bold text-slate-900">
                     <span>Total Amount</span>
-                    <span>₹{totalFinalPrice.toLocaleString('en-IN')}</span>
+                    <span>{formatPrice(totalFinalPrice)}</span>
                   </div>
                 </div>
               </div>
@@ -237,7 +239,7 @@ export const PaymentPage = () => {
                       }`}
                     >
                       {isProcessing ? <Loader2 className="w-5 h-5 animate-spin" /> : <ShieldCheck className="w-5 h-5" />}
-                      {isProcessing ? 'PROCESSING...' : `CONFIRM ₹${totalFinalPrice.toLocaleString('en-IN')}`}
+                      {isProcessing ? 'PROCESSING...' : `CONFIRM ${formatPrice(totalFinalPrice)}`}
                     </button>
                   </div>
                 </motion.div>
