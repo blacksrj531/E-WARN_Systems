@@ -59,7 +59,7 @@ export const ServicesPage = () => {
         </motion.div>
 
         {/* Expanding Cards Container */}
-        <div className="flex flex-col lg:flex-row h-[75vh] min-h-[500px] lg:h-[600px] gap-4 w-full max-w-6xl mx-auto">
+        <div className="flex flex-col lg:flex-row h-auto lg:h-[600px] gap-4 w-full max-w-6xl mx-auto">
           {services.map((service, index) => {
             const isActive = activeIndex === index;
             const Icon = service.icon;
@@ -72,8 +72,8 @@ export const ServicesPage = () => {
                 initial={{ borderRadius: '1.5rem' }}
                 className={`relative overflow-hidden cursor-pointer group flex-shrink-0 origin-center transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] ${
                   isActive 
-                    ? 'flex-[5] lg:flex-[3] shadow-2xl shadow-cyan-900/20 z-10' 
-                    : 'flex-[1] shadow-md hover:shadow-xl opacity-80 hover:opacity-100 z-0'
+                    ? 'min-h-[380px] lg:min-h-0 flex-[5] lg:flex-[3] shadow-2xl shadow-cyan-900/20 z-10' 
+                    : 'min-h-[84px] lg:min-h-0 flex-[1] shadow-md hover:shadow-xl opacity-80 hover:opacity-100 z-0'
                 }`}
                 style={{
                   borderRadius: isActive ? '2rem' : '1.5rem'

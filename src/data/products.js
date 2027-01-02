@@ -194,9 +194,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹349",
     "badge": "",
     "stock": 40,
-    "image": "https://components101.com/sites/default/files/components/HC-SR501-PIR-Sensor.jpg",
+    "image": "/products/013-pir-motion-sensor-hc-sr501/1.jpg",
     "images": [
-      "https://components101.com/sites/default/files/components/HC-SR501-PIR-Sensor.jpg"
+      "/products/013-pir-motion-sensor-hc-sr501/1.jpg",
+      "/products/013-pir-motion-sensor-hc-sr501/2.jpg",
+      "/products/013-pir-motion-sensor-hc-sr501/3.jpg",
+      "/products/013-pir-motion-sensor-hc-sr501/4.jpg"
     ],
     "description": "Pyroelectric infrared human body motion detector module based on the BISS0001 IC and a wide-angle segmented Fresnel lens. Features dual potentiometers for sensitivity and delay adjustments, along with a hardware jumper to toggle between single and repeatable trigger modes.",
     "specs": "Supply Voltage: 4.5–20 V DC\nQuiescent Current: Under 60 µA\nOutput Voltage: 3.3 V HIGH when motion is detected\nDetection Range: 3–7 m, adjustable\nDetection Angle: Under 120°\nDelay Time: 0.3 s to about 200 s, adjustable\nBlock Time: About 2.5 s\nTrigger Modes: Single or repeatable, set with a jumper\nOperating Temperature: −15 to 70 °C\nWarm-up Note: Needs 30–60 s of warm-up after power-on."

@@ -46,7 +46,7 @@ export const Navbar = () => {
   return (
     <>
     <motion.div 
-      initial={{ y: -100 }}
+      initial={false}
       animate={{ y: 0 }}
       transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
       className={`fixed w-full z-50 transition-all duration-500 ${isScrolled ? 'top-0 px-0' : 'top-4 md:top-6 px-4 md:px-6'}`}
