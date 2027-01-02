@@ -51,7 +51,7 @@ export const AllProductsPage = () => {
       
       {/* Sidebar Sort & Filters (Amazon/Flipkart Style) */}
       <aside className="w-full md:w-64 shrink-0 mt-2">
-        <div className="sticky top-28 flex flex-col gap-6">
+        <div className="md:sticky md:top-28 md:max-h-[calc(100vh-8rem)] md:overflow-y-auto md:pr-1 overscroll-contain flex flex-col gap-6">
           {/* Sort Card */}
           <div className="bg-white rounded-2xl border border-gray-200 shadow-sm overflow-hidden">
             <button
