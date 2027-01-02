@@ -6,6 +6,7 @@ import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useAuth } from '../../context/AuthContext';
 import { useCart } from '../../context/CartContext';
 import { useWishlist } from '../../context/WishlistContext';
+import { useLocale, CURRENCIES, LANGUAGES } from '../../context/LocaleContext';
 
 import { PRODUCTS } from '../../data/products';
 
@@ -19,6 +20,7 @@ export const Navbar = () => {
   const { isAuthenticated, logout, user } = useAuth();
   const { cartItems, setIsCartOpen } = useCart();
   const { wishlistItems } = useWishlist();
+  const { currencyCode, setCurrencyCode, languageCode, setLanguageCode } = useLocale();
   const location = useLocation();
   const navigate = useNavigate();
   const isHomePage = location.pathname === '/';
@@ -75,7 +77,36 @@ export const Navbar = () => {
         </div>
 
         {/* Icons & CTA Buttons */}
-        <div className="flex items-center gap-3 md:gap-5 flex-shrink-0">
+        <div className="flex items-center gap-2 sm:gap-3 md:gap-4 flex-shrink-0">
+          
+          {/* Currency & Language Selectors */}
+          <div className="hidden sm:flex items-center gap-1.5">
+            <select
+              aria-label="Select Currency"
+              value={currencyCode}
+              onChange={(e) => setCurrencyCode(e.target.value)}
+              className={`text-xs font-bold rounded-lg px-2 py-1.5 border outline-none cursor-pointer transition-colors ${isScrolled ? 'bg-slate-50 border-gray-200 text-slate-700 hover:border-cyan-400' : 'bg-white/10 border-white/20 text-white hover:bg-white/20'}`}
+            >
+              {CURRENCIES.map(c => (
+                <option key={c.code} value={c.code} className="text-slate-900 bg-white">
+                  {c.symbol} {c.code}
+                </option>
+              ))}
+            </select>
+
+            <select
+              aria-label="Select Language"
+              value={languageCode}
+              onChange={(e) => setLanguageCode(e.target.value)}
+              className={`text-xs font-bold rounded-lg px-2 py-1.5 border outline-none cursor-pointer transition-colors ${isScrolled ? 'bg-slate-50 border-gray-200 text-slate-700 hover:border-cyan-400' : 'bg-white/10 border-white/20 text-white hover:bg-white/20'}`}
+            >
+              {LANGUAGES.map(l => (
+                <option key={l.code} value={l.code} className="text-slate-900 bg-white">
+                  {l.native}
+                </option>
+              ))}
+            </select>
+          </div>
           
           {/* Conditionally Visible: Search */}
           <AnimatePresence mode="popLayout">

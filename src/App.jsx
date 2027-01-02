@@ -3,6 +3,7 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { AuthProvider } from './context/AuthContext';
 import { CartProvider } from './context/CartContext';
 import { WishlistProvider } from './context/WishlistContext';
+import { LocaleProvider } from './context/LocaleContext';
 import { Navbar } from './components/layout/Navbar';
 import { CrosshairCursor } from './components/animations/CrosshairCursor';
 import { FlyToCart } from './components/animations/FlyToCart';
@@ -48,9 +49,10 @@ function App() {
   }, []);
 
   return (
-    <AuthProvider>
-      <CartProvider>
-        <WishlistProvider>
+    <LocaleProvider>
+      <AuthProvider>
+        <CartProvider>
+          <WishlistProvider>
           <Router>
             <ScrollToTop />
             <div className="min-h-screen bg-white">
@@ -87,6 +89,7 @@ function App() {
         </WishlistProvider>
       </CartProvider>
     </AuthProvider>
+    </LocaleProvider>
   );
 }
 
