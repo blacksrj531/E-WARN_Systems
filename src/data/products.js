@@ -285,8 +285,8 @@ export const INITIAL_PRODUCTS = [
       "/products/019-iot-kit-esp-32-pcb/3.jpg",
       "/products/019-iot-kit-esp-32-pcb/4.jpg"
     ],
-    "description": "IoT Kit ESP-32 PCB",
-    "specs": "Material ID: IOT-PCB-00001\nCategory: PCB\nUnit: pcs"
+    "description": "IoT Kit ESP-32 PCB. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: PCB\n• Material ID: IOT-PCB-00001\n• Category: PCB\n• Unit: pcs"
   },
   {
     "id": 20,
@@ -303,8 +303,8 @@ export const INITIAL_PRODUCTS = [
       "/products/020-pcb-for-lora-module/3.png",
       "/products/020-pcb-for-lora-module/4.png"
     ],
-    "description": "LoRa transceiver for long-range, low-power",
-    "specs": "Material ID: IOT-PCB-00002\nCategory: PCB\nUnit: pcs"
+    "description": "Long-range, low-power LoRa wireless transceiver module operating in license-free sub-GHz ISM bands for multi-kilometer IoT telemetry.",
+    "specs": "[RF Specifications]\n• Modulation: LoRa Spread Spectrum\n• Interface: SPI\n• Operating Voltage: 3.3 V DC\n• Frequency Band: 433 / 868 / 915 MHz (865–867 MHz India)\n\n[Inventory Reference]\n• Material ID: IOT-PCB-00002"
   },
   {
     "id": 21,
@@ -321,8 +321,8 @@ export const INITIAL_PRODUCTS = [
       "/products/021-led-halogin-light/3.jpg",
       "/products/021-led-halogin-light/4.jpg"
     ],
-    "description": "LED Halogin Light",
-    "specs": "Material ID: IOT-OTH-00001\nCategory: Other\nUnit: pcs"
+    "description": "LED Halogin Light. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Other\n• Material ID: IOT-OTH-00001\n• Category: Other\n• Unit: pcs"
   },
   {
     "id": 22,
@@ -337,8 +337,8 @@ export const INITIAL_PRODUCTS = [
       "/products/022-hp-catridge/1.jpg",
       "/products/022-hp-catridge/2.jpg"
     ],
-    "description": "Catridge for HP Printing Machine",
-    "specs": "Material ID: IOT-OTH-00002\nCategory: Other\nUnit: pcs"
+    "description": "Catridge for HP Printing Machine. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Other\n• Material ID: IOT-OTH-00002\n• Category: Other\n• Unit: pcs"
   },
   {
     "id": 23,
@@ -352,8 +352,8 @@ export const INITIAL_PRODUCTS = [
     "images": [
       "/products/023-canon-catridge/1.jpg"
     ],
-    "description": "Catridge for Canon Printing Machine",
-    "specs": "Material ID: IOT-OTH-00003\nCategory: Other\nUnit: pcs"
+    "description": "Catridge for Canon Printing Machine. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Other\n• Material ID: IOT-OTH-00003\n• Category: Other\n• Unit: pcs"
   },
   {
     "id": 24,
@@ -370,8 +370,8 @@ export const INITIAL_PRODUCTS = [
       "/products/024-line-following-car/3.png",
       "/products/024-line-following-car/4.jpg"
     ],
-    "description": "Line Following Car is an autonomous robotic vehicle",
-    "specs": "Material ID: IOT-KIT-00001\nCategory: IoT Kits\nUnit: pcs"
+    "description": "Line Following Car is an autonomous robotic vehicle. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: IoT Kits\n• Material ID: IOT-KIT-00001\n• Category: IoT Kits\n• Unit: pcs"
   },
   {
     "id": 25,
@@ -388,8 +388,8 @@ export const INITIAL_PRODUCTS = [
       "/products/025-water-sprinkling-robot/3.jpg",
       "/products/025-water-sprinkling-robot/4.jpg"
     ],
-    "description": "Water Sprinkling Robot is an automated robotic system",
-    "specs": "Material ID: IOT-KIT-00002\nCategory: IoT Kits\nUnit: pcs"
+    "description": "Water Sprinkling Robot is an automated robotic system. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: IoT Kits\n• Material ID: IOT-KIT-00002\n• Category: IoT Kits\n• Unit: pcs"
   },
   {
     "id": 26,
@@ -406,8 +406,8 @@ export const INITIAL_PRODUCTS = [
       "/products/026-anemometer-sensor/3.jpg",
       "/products/026-anemometer-sensor/4.jpg"
     ],
-    "description": "Anemometer Sensor is a device used to measure wind speed and airflow in weather monitoring",
-    "specs": "Material ID: EWS-SE-013\nCategory: Sensors\nUnit: pcs"
+    "description": "Industrial 3-cup wind speed anemometer sensor engineered for weather stations, renewable energy monitoring, and environmental telemetry.",
+    "specs": "[Sensor Specifications]\n• Measurement: Wind speed (m/s, km/h)\n• Construction: Weather-resistant ABS / Aluminum cups\n• Output: Analog voltage / Pulse / RS485 (model dependent)\n• Supply Voltage: 5 V – 24 V DC\n\n[Inventory Reference]\n• Material ID: EWS-SE-013"
   },
   {
     "id": 27,
@@ -424,8 +424,8 @@ export const INITIAL_PRODUCTS = [
       "/products/027-bread-board/3.png",
       "/products/027-bread-board/4.jpg"
     ],
-    "description": "Bread Board is a reusable platform used for building and testing electronic circuits",
-    "specs": "Material ID: IOT-ACC-00001\nCategory: Accessories\nUnit: pcs"
+    "description": "Bread Board is a reusable platform used for building and testing electronic circuits. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00001\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 28,
@@ -442,8 +442,8 @@ export const INITIAL_PRODUCTS = [
       "/products/028-crossbow-box/3.jpg",
       "/products/028-crossbow-box/4.png"
     ],
-    "description": "Crossbow Box is a protective enclosure used to house and secure electrical or electronic components",
-    "specs": "Material ID: IOT-DEV-00001\nCategory: Devices\nUnit: pcs"
+    "description": "Crossbow Box is a protective enclosure used to house and secure electrical or electronic components. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Devices\n• Material ID: IOT-DEV-00001\n• Category: Devices\n• Unit: pcs"
   },
   {
     "id": 29,
@@ -460,8 +460,8 @@ export const INITIAL_PRODUCTS = [
       "/products/029-vahaankabach-module/3.jpg",
       "/products/029-vahaankabach-module/4.jpg"
     ],
-    "description": "Vahaankabach Module is an electronic safety and monitoring module designed for vehicle protection, tracking, and smart transportation applications.",
-    "specs": "Material ID: IOT-KIT-00003\nCategory: IoT Kits\nUnit: pcs"
+    "description": "Vahaankabach Module is an electronic safety and monitoring module designed for vehicle protection, tracking, and smart transportation applications.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: IoT Kits\n• Material ID: IOT-KIT-00003\n• Category: IoT Kits\n• Unit: pcs"
   },
   {
     "id": 30,
@@ -478,8 +478,8 @@ export const INITIAL_PRODUCTS = [
       "/products/030-d-link-cable-tester/3.jpg",
       "/products/030-d-link-cable-tester/4.jpg"
     ],
-    "description": "D-Link Cable Tester is a device used to check the connectivity, continuity, and faults in network",
-    "specs": "Material ID: IOT-OTH-00004\nCategory: Other\nUnit: pcs"
+    "description": "D-Link Cable Tester is a device used to check the connectivity, continuity, and faults in network. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Other\n• Material ID: IOT-OTH-00004\n• Category: Other\n• Unit: pcs"
   },
   {
     "id": 31,
@@ -494,8 +494,8 @@ export const INITIAL_PRODUCTS = [
       "/products/031-benchmark-fiber-opticslink-forx500/1.jpg",
       "/products/031-benchmark-fiber-opticslink-forx500/2.jpg"
     ],
-    "description": "Benchmark Fiber Optics Link (FORX500) is a fiber optic communication device used for high-speed and reliable data transmission over optical fiber networks.",
-    "specs": "Material ID: IOT-DEV-00002\nCategory: Devices\nUnit: pcs"
+    "description": "Benchmark Fiber Optics Link (FORX500) is a fiber optic communication device used for high-speed and reliable data transmission over optical fiber networks.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Devices\n• Material ID: IOT-DEV-00002\n• Category: Devices\n• Unit: pcs"
   },
   {
     "id": 32,
@@ -510,8 +510,8 @@ export const INITIAL_PRODUCTS = [
       "/products/032-benchmark-fiber-opticslink-forx500mini/1.jpg",
       "/products/032-benchmark-fiber-opticslink-forx500mini/2.jpg"
     ],
-    "description": "Benchmark Fiber Optics Link (FORX500 Mini) is a compact fiber optic communication device designed for fast and secure data transmission in networking applications",
-    "specs": "Material ID: IOT-DEV-00003\nCategory: Devices\nUnit: pcs"
+    "description": "Benchmark Fiber Optics Link (FORX500 Mini) is a compact fiber optic communication device designed for fast and secure data transmission in networking applications. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Devices\n• Material ID: IOT-DEV-00003\n• Category: Devices\n• Unit: pcs"
   },
   {
     "id": 33,
@@ -526,8 +526,8 @@ export const INITIAL_PRODUCTS = [
       "/products/033-benchmark-fiber-opticslink-forx300/1.jpg",
       "/products/033-benchmark-fiber-opticslink-forx300/2.jpg"
     ],
-    "description": "Benchmark Fiber Optics Link (FORX300) is a fiber optic transmission device used to provide stable and high-speed communication over optical fiber networks",
-    "specs": "Material ID: IOT-DEV-00004\nCategory: Devices\nUnit: pcs"
+    "description": "Benchmark Fiber Optics Link (FORX300) is a fiber optic transmission device used to provide stable and high-speed communication over optical fiber networks. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Devices\n• Material ID: IOT-DEV-00004\n• Category: Devices\n• Unit: pcs"
   },
   {
     "id": 34,
@@ -542,8 +542,8 @@ export const INITIAL_PRODUCTS = [
       "/products/034-benchmark-fiber-opticslink-forx300-mini/1.jpg",
       "/products/034-benchmark-fiber-opticslink-forx300-mini/2.jpg"
     ],
-    "description": "Benchmark Fiber Optics Link (FORX300) is a fiber optic transmission device used to provide stable and high-speed communication over optical fiber networks",
-    "specs": "Material ID: IOT-DEV-00005\nCategory: Devices\nUnit: pcs"
+    "description": "Benchmark Fiber Optics Link (FORX300) is a fiber optic transmission device used to provide stable and high-speed communication over optical fiber networks. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Devices\n• Material ID: IOT-DEV-00005\n• Category: Devices\n• Unit: pcs"
   },
   {
     "id": 35,
@@ -558,8 +558,8 @@ export const INITIAL_PRODUCTS = [
       "/products/035-benchmark-fiber-opticslink-forx200/1.jpg",
       "/products/035-benchmark-fiber-opticslink-forx200/2.jpg"
     ],
-    "description": "Benchmark Fiber Optics Link (FORX200) is a fiber optic transmission device used to provide stable and high-speed communication over optical fiber networks",
-    "specs": "Material ID: IOT-DEV-00006\nCategory: Devices\nUnit: pcs"
+    "description": "Benchmark Fiber Optics Link (FORX200) is a fiber optic transmission device used to provide stable and high-speed communication over optical fiber networks. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Devices\n• Material ID: IOT-DEV-00006\n• Category: Devices\n• Unit: pcs"
   },
   {
     "id": 36,
@@ -576,8 +576,8 @@ export const INITIAL_PRODUCTS = [
       "/products/036-benchmark-power-supply-psd-15/3.jpg",
       "/products/036-benchmark-power-supply-psd-15/4.jpg"
     ],
-    "description": "Benchmark Power Supply (PSD-15) is a regulated laboratory DC power supply",
-    "specs": "Material ID: IOT-DEV-00007\nCategory: Devices\nUnit: pcs"
+    "description": "Benchmark Power Supply (PSD-15) is a regulated laboratory DC power supply. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Devices\n• Material ID: IOT-DEV-00007\n• Category: Devices\n• Unit: pcs"
   },
   {
     "id": 37,
@@ -594,8 +594,8 @@ export const INITIAL_PRODUCTS = [
       "/products/037-benchmark-power-supply-lan-tps/3.jpg",
       "/products/037-benchmark-power-supply-lan-tps/4.jpg"
     ],
-    "description": "Benchmark Power Supply (LAN-TPS) is a laboratory training power supply",
-    "specs": "Material ID: IOT-DEV-00008\nCategory: Devices\nUnit: pcs"
+    "description": "Benchmark Power Supply (LAN-TPS) is a laboratory training power supply. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Devices\n• Material ID: IOT-DEV-00008\n• Category: Devices\n• Unit: pcs"
   },
   {
     "id": 38,
@@ -612,8 +612,8 @@ export const INITIAL_PRODUCTS = [
       "/products/038-waterpump-rollergold/3.png",
       "/products/038-waterpump-rollergold/4.jpg"
     ],
-    "description": "Water Pump (RollerGold) is an electric water pump used to transfer or circulate water efficiently in domestic",
-    "specs": "Material ID: IOT-ACT-00001\nCategory: Actuators\nUnit: pcs"
+    "description": "Water Pump (RollerGold) is an electric water pump used to transfer or circulate water efficiently in domestic. Built for robotics, automated control systems, and embedded hardware actuation projects.",
+    "specs": "[Actuator Specifications]\n• Category: Actuators\n• Application: Robotics, Automation & Control\n• Material ID: IOT-ACT-00001\n• Category: Actuators\n• Unit: pcs"
   },
   {
     "id": 39,
@@ -630,8 +630,8 @@ export const INITIAL_PRODUCTS = [
       "/products/039-waterpump-lexpure/3.png",
       "/products/039-waterpump-lexpure/4.jpg"
     ],
-    "description": "Water Pump (Lexpure) is an electric water pump designed for efficient water transfer",
-    "specs": "Material ID: IOT-ACT-00002\nCategory: Actuators\nUnit: pcs"
+    "description": "Water Pump (Lexpure) is an electric water pump designed for efficient water transfer. Built for robotics, automated control systems, and embedded hardware actuation projects.",
+    "specs": "[Actuator Specifications]\n• Category: Actuators\n• Application: Robotics, Automation & Control\n• Material ID: IOT-ACT-00002\n• Category: Actuators\n• Unit: pcs"
   },
   {
     "id": 40,
@@ -648,8 +648,8 @@ export const INITIAL_PRODUCTS = [
       "/products/040-3d-printer-accessories/3.png",
       "/products/040-3d-printer-accessories/4.png"
     ],
-    "description": "3D Printer with Accessories is a digital fabrication device with supporting accessories",
-    "specs": "Material ID: IOT-EQU-00001\nCategory: Equipment\nUnit: pcs"
+    "description": "3D Printer with Accessories is a digital fabrication device with supporting accessories. Essential workbench tool for electronics assembly, PCB prototyping, testing, and hardware maintenance.",
+    "specs": "[Workbench Specifications]\n• Category: Equipment\n• Material ID: IOT-EQU-00001\n• Category: Equipment\n• Unit: pcs"
   },
   {
     "id": 41,
@@ -666,8 +666,8 @@ export const INITIAL_PRODUCTS = [
       "/products/041-soldering-station/3.jpg",
       "/products/041-soldering-station/4.png"
     ],
-    "description": "Soldering Station is an electronic workstation used for precise soldering",
-    "specs": "Material ID: IOT-EQU-00002\nCategory: Equipment\nUnit: pcs"
+    "description": "Soldering Station is an electronic workstation used for precise soldering. Essential workbench tool for electronics assembly, PCB prototyping, testing, and hardware maintenance.",
+    "specs": "[Workbench Specifications]\n• Category: Equipment\n• Material ID: IOT-EQU-00002\n• Category: Equipment\n• Unit: pcs"
   },
   {
     "id": 42,
@@ -684,8 +684,8 @@ export const INITIAL_PRODUCTS = [
       "/products/042-printer-canon/3.jpg",
       "/products/042-printer-canon/4.jpg"
     ],
-    "description": "Canon Printer is a printing device used to produce high-quality documents and images for home, office",
-    "specs": "Material ID: IOT-EQU-00003\nCategory: Equipment\nUnit: pcs"
+    "description": "Canon Printer is a printing device used to produce high-quality documents and images for home, office. Essential workbench tool for electronics assembly, PCB prototyping, testing, and hardware maintenance.",
+    "specs": "[Workbench Specifications]\n• Category: Equipment\n• Material ID: IOT-EQU-00003\n• Category: Equipment\n• Unit: pcs"
   },
   {
     "id": 43,
@@ -702,8 +702,8 @@ export const INITIAL_PRODUCTS = [
       "/products/043-old-printer/3.jpg",
       "/products/043-old-printer/4.jpg"
     ],
-    "description": "Printer is a printing device used to produce high-quality documents and images for home, office",
-    "specs": "Material ID: IOT-EQU-00004\nCategory: Equipment\nUnit: pcs"
+    "description": "Printer is a printing device used to produce high-quality documents and images for home, office. Essential workbench tool for electronics assembly, PCB prototyping, testing, and hardware maintenance.",
+    "specs": "[Workbench Specifications]\n• Category: Equipment\n• Material ID: IOT-EQU-00004\n• Category: Equipment\n• Unit: pcs"
   },
   {
     "id": 44,
@@ -720,8 +720,8 @@ export const INITIAL_PRODUCTS = [
       "/products/044-battery-holder/3.png",
       "/products/044-battery-holder/4.png"
     ],
-    "description": "Battery Holder is an electronic accessory used to securely hold and connect batteries within electrical and electronic circuits",
-    "specs": "Material ID: IOT-POW-00001\nCategory: Power\nUnit: pcs"
+    "description": "Battery Holder is an electronic accessory used to securely hold and connect batteries within electrical and electronic circuits. Designed to deliver stable, reliable power for embedded systems, robotics, and portable IoT deployments.",
+    "specs": "[Power Specifications]\n• Category: Power\n• Material ID: IOT-POW-00001\n• Category: Power\n• Unit: pcs"
   },
   {
     "id": 45,
@@ -738,8 +738,8 @@ export const INITIAL_PRODUCTS = [
       "/products/045-rfid-tag-card/3.png",
       "/products/045-rfid-tag-card/4.jpg"
     ],
-    "description": "RFID Tag Card is a contactless identification card that uses radio frequency technology for access control",
-    "specs": "Material ID: EWS-SE-008\nCategory: Sensors\nUnit: pcs"
+    "description": "13.56 MHz contactless RFID reader/writer or smart tag for access control, attendance systems, and asset tracking.",
+    "specs": "[RFID Specifications]\n• Frequency: 13.56 MHz (ISO/IEC 14443 A)\n• Interface: SPI / I2C / UART (for reader)\n• Read Range: ~2 – 5 cm\n\n[Inventory Reference]\n• Material ID: EWS-SE-008"
   },
   {
     "id": 46,
@@ -756,8 +756,8 @@ export const INITIAL_PRODUCTS = [
       "/products/046-neo-6m-gps/3.jpg",
       "/products/046-neo-6m-gps/4.jpg"
     ],
-    "description": "NEO-6M GPS Module is a satellite navigation module used to provide accurate location, speed",
-    "specs": "Material ID: IOT-SEN-00003\nCategory: Sensors\nUnit: pcs"
+    "description": "The NEO-6M GPS Module is a high-sensitivity satellite navigation receiver featuring a ceramic patch antenna and EEPROM for configuration storage, delivering accurate latitude, longitude, altitude, and UTC time.",
+    "specs": "[GPS Specifications]\n• Receiver: u-blox NEO-6M, 50 channels\n• Supply Voltage: 3.3 V – 5 V DC\n• Interface: UART (Default Baud Rate: 9600 bps)\n• Update Rate: 1 Hz (up to 5 Hz)\n• Position Accuracy: ~2.5 m CEP\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00003"
   },
   {
     "id": 47,
@@ -774,8 +774,8 @@ export const INITIAL_PRODUCTS = [
       "/products/047-joystick-module/3.jpg",
       "/products/047-joystick-module/4.jpg"
     ],
-    "description": "Joystick Module is an input control module used to detect directional movement and user interaction",
-    "specs": "Material ID: IOT-SEN-00004\nCategory: Sensors\nUnit: pcs"
+    "description": "Joystick Module is an input control module used to detect directional movement and user interaction. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00004\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 48,
@@ -792,8 +792,8 @@ export const INITIAL_PRODUCTS = [
       "/products/048-lm2596-module/3.jpg",
       "/products/048-lm2596-module/4.jpg"
     ],
-    "description": "LM2596 Module is a DC-to-DC buck converter module used to efficiently step down voltage for powering electronic circuits",
-    "specs": "Material ID: IOT-SEN-00005\nCategory: Sensors\nUnit: pcs"
+    "description": "The LM2596 DC-DC Buck Converter is a high-efficiency step-down voltage regulator module capable of driving up to 3 A loads with an onboard multi-turn potentiometer for precise output adjustment.",
+    "specs": "[Power Specifications]\n• Input Voltage: 4.5 V – 40 V DC\n• Output Voltage: 1.25 V – 37 V DC (Adjustable)\n• Max Output Current: 3 A (heatsink recommended above 2 A)\n• Switching Frequency: 150 kHz | Efficiency: up to 92%\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00005"
   },
   {
     "id": 49,
@@ -810,8 +810,8 @@ export const INITIAL_PRODUCTS = [
       "/products/049-5v-relay-module/3.png",
       "/products/049-5v-relay-module/4.jpg"
     ],
-    "description": "5V Relay Module is an electronic switching module that allows low-voltage microcontrollers to safely control high-voltage",
-    "specs": "Material ID: IOT-ACT-00003\nCategory: Actuators\nUnit: pcs"
+    "description": "Optocoupler-isolated 5 V relay switching module designed to safely control high-voltage AC or DC appliances from 3.3 V/5 V microcontrollers.",
+    "specs": "[Relay Specifications]\n• Coil Voltage: 5 V DC\n• Contact Rating: 10 A @ 250 VAC / 30 VDC\n• Terminals: COM, NO, NC screw terminals\n• Isolation: Optocoupler with status LED\n\n[Inventory Reference]\n• Material ID: IOT-ACT-00003"
   },
   {
     "id": 50,
@@ -828,8 +828,8 @@ export const INITIAL_PRODUCTS = [
       "/products/050-vibration-sensor/3.jpg",
       "/products/050-vibration-sensor/4.jpg"
     ],
-    "description": "Vibration Sensor is a sensor module used to detect vibrations, shocks, or movements in electronic",
-    "specs": "Material ID: IOT-SEN-00006\nCategory: Sensors\nUnit: pcs"
+    "description": "Vibration Sensor is a sensor module used to detect vibrations, shocks, or movements in electronic. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00006\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 51,
@@ -846,8 +846,8 @@ export const INITIAL_PRODUCTS = [
       "/products/051-tds-sensor/3.jpg",
       "/products/051-tds-sensor/4.jpg"
     ],
-    "description": "TDS Sensor is a water quality sensor used to measure the total dissolved solids in water for purity",
-    "specs": "Material ID: EWS-SE-011\nCategory: Sensors\nUnit: pcs"
+    "description": "TDS Sensor is a water quality sensor used to measure the total dissolved solids in water for purity. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: EWS-SE-011\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 52,
@@ -864,8 +864,8 @@ export const INITIAL_PRODUCTS = [
       "/products/052-pir-sensor/3.jpg",
       "/products/052-pir-sensor/4.jpg"
     ],
-    "description": "PIR Sensor is a motion detection sensor used to detect human",
-    "specs": "Material ID: EWS-SE-018\nCategory: Sensors\nUnit: pcs"
+    "description": "PIR Sensor is a motion detection sensor used to detect human. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: EWS-SE-018\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 53,
@@ -882,8 +882,8 @@ export const INITIAL_PRODUCTS = [
       "/products/053-soil-sensor/3.jpg",
       "/products/053-soil-sensor/4.jpg"
     ],
-    "description": "Soil Moisture Sensor is a sensor module used to measure the moisture level in soil",
-    "specs": "Material ID: IOT-SEN-00009\nCategory: Sensors\nUnit: pcs"
+    "description": "Soil Moisture Sensor is a sensor module used to measure the moisture level in soil. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00009\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 54,
@@ -900,8 +900,8 @@ export const INITIAL_PRODUCTS = [
       "/products/054-mq2/3.jpg",
       "/products/054-mq2/4.png"
     ],
-    "description": "MQ-2 Gas Sensor is a gas detection sensor module used to detect smoke",
-    "specs": "Material ID: IOT-SEN-00010\nCategory: Sensors\nUnit: pcs"
+    "description": "MQ-2 Gas Sensor is a gas detection sensor module used to detect smoke. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00010\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 55,
@@ -918,8 +918,8 @@ export const INITIAL_PRODUCTS = [
       "/products/055-oled-display/3.jpg",
       "/products/055-oled-display/4.jpg"
     ],
-    "description": "OLED Display Module is a compact electronic display module used to show text, graphics",
-    "specs": "Material ID: IOT-SEN-00011\nCategory: Sensors\nUnit: pcs"
+    "description": "Compact 0.96-inch monochrome OLED graphic display module (128×64 pixels) based on the SSD1306 driver, offering crisp self-luminous contrast without a backlight.",
+    "specs": "[Display Specifications]\n• Resolution: 128 × 64 pixels\n• Driver IC: SSD1306\n• Interface: I2C (GND, VCC, SCL, SDA)\n• Supply Voltage: 3.3 V – 5 V DC\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00011"
   },
   {
     "id": 56,
@@ -936,8 +936,8 @@ export const INITIAL_PRODUCTS = [
       "/products/056-green-pcb/3.png",
       "/products/056-green-pcb/4.png"
     ],
-    "description": "Green PCB is a printed circuit board with a green solder mask used to mechanically support",
-    "specs": "Material ID: IOT-PCB-00003\nCategory: PCB\nUnit: pcs"
+    "description": "Green PCB is a printed circuit board with a green solder mask used to mechanically support. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: PCB\n• Material ID: IOT-PCB-00003\n• Category: PCB\n• Unit: pcs"
   },
   {
     "id": 57,
@@ -954,8 +954,8 @@ export const INITIAL_PRODUCTS = [
       "/products/057-hc-sr04-ultrasonic/3.jpg",
       "/products/057-hc-sr04-ultrasonic/4.png"
     ],
-    "description": "HC-SR04 Ultrasonic Sensor is an ultrasonic sensor module used to measure distance and detect objects",
-    "specs": "Material ID: IOT-SEN-00012\nCategory: Sensors\nUnit: pcs"
+    "description": "HC-SR04 Ultrasonic Sensor is an ultrasonic sensor module used to measure distance and detect objects. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00012\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 58,
@@ -972,8 +972,8 @@ export const INITIAL_PRODUCTS = [
       "/products/058-bmp180-sensor/3.jpg",
       "/products/058-bmp180-sensor/4.png"
     ],
-    "description": "BMP180 Sensor is a digital sensor module used to measure atmospheric pressure, altitude, and temperature in weather",
-    "specs": "Material ID: IOT-SEN-00013\nCategory: Sensors\nUnit: pcs"
+    "description": "The BMP180 is a high-precision, ultra-low-power digital barometric pressure and temperature sensor for weather stations, altitude tracking, and indoor navigation.",
+    "specs": "[Sensor Specifications]\n• Supply Voltage: 1.8 V – 3.6 V (5 V tolerant on breakout)\n• Pressure Range: 300 – 1100 hPa (+9000 m to -500 m)\n• Interface: I2C (Address 0x77)\n• Accuracy: ±0.12 hPa (~1 m altitude)\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00013"
   },
   {
     "id": 59,
@@ -990,8 +990,8 @@ export const INITIAL_PRODUCTS = [
       "/products/059-bh1750-sensor/3.jpg",
       "/products/059-bh1750-sensor/4.jpg"
     ],
-    "description": "BH1750 Sensor is a digital light intensity sensor used to measure ambient light levels in automation, monitoring",
-    "specs": "Material ID: IOT-SEN-00014\nCategory: Sensors\nUnit: pcs"
+    "description": "The BH1750 is a calibrated digital ambient light sensor IC with an I2C interface that outputs direct illuminance values in Lux without requiring complex calculations.",
+    "specs": "[Optical Specifications]\n• Supply Voltage: 3.3 V – 5 V DC\n• Measurement Range: 1 – 65535 lx\n• Interface: I2C (Address 0x23 / 0x5C)\n• Spectral Response: Close to human eye sensitivity\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00014"
   },
   {
     "id": 60,
@@ -1008,8 +1008,8 @@ export const INITIAL_PRODUCTS = [
       "/products/060-water-temp-sensor/3.jpg",
       "/products/060-water-temp-sensor/4.jpg"
     ],
-    "description": "Water Temperature Sensor is a sensor device used to measure the temperature of water",
-    "specs": "Material ID: IOT-SEN-00015\nCategory: Sensors\nUnit: pcs"
+    "description": "Water Temperature Sensor is a sensor device used to measure the temperature of water. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00015\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 61,
@@ -1026,8 +1026,8 @@ export const INITIAL_PRODUCTS = [
       "/products/061-falme-sensor/3.jpg",
       "/products/061-falme-sensor/4.jpg"
     ],
-    "description": "Flame Sensor is a fire detection sensor module used to detect flames",
-    "specs": "Material ID: IOT-SEN-00016\nCategory: Sensors\nUnit: pcs"
+    "description": "Flame Sensor is a fire detection sensor module used to detect flames. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00016\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 62,
@@ -1044,8 +1044,8 @@ export const INITIAL_PRODUCTS = [
       "/products/062-mpu6050/3.jpg",
       "/products/062-mpu6050/4.jpg"
     ],
-    "description": "MPU6050 Sensor Module is a motion tracking sensor module that combines a 3-axis accelerometer",
-    "specs": "Material ID: IOT-SEN-00017\nCategory: Sensors\nUnit: pcs"
+    "description": "The MPU-6050 is a 6-axis MotionTracking device combining a 3-axis gyroscope and a 3-axis accelerometer on a single silicon die with an onboard Digital Motion Processor (DMP).",
+    "specs": "[IMU Specifications]\n• Supply Voltage: 3.3 V – 5 V (onboard regulator)\n• Interface: I2C (Default address 0x68)\n• Gyroscope Range: ±250, ±500, ±1000, ±2000 °/s\n• Accelerometer Range: ±2g, ±4g, ±8g, ±16g\n• Resolution: 16-bit ADC per axis\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00017"
   },
   {
     "id": 63,
@@ -1060,8 +1060,8 @@ export const INITIAL_PRODUCTS = [
       "/products/063-ads1115/1.png",
       "/products/063-ads1115/2.jpg"
     ],
-    "description": "ADS1115 ADC Module is a high-precision analog-to-digital converter module used to convert analog sensor signals into digital data",
-    "specs": "Material ID: IOT-SEN-00018\nCategory: Sensors\nUnit: pcs"
+    "description": "The ADS1115 is an ultra-small, low-power, 16-bit precision Analog-to-Digital Converter (ADC) with an internal voltage reference, programmable gain amplifier (PGA), and I2C interface.",
+    "specs": "[ADC Specifications]\n• Resolution: 16-bit\n• Channels: 4 single-ended or 2 differential inputs\n• Supply Voltage: 2.0 V – 5.5 V DC\n• Sample Rate: 8 to 860 SPS\n• Interface: I2C (4 selectable addresses)\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00018"
   },
   {
     "id": 64,
@@ -1078,8 +1078,8 @@ export const INITIAL_PRODUCTS = [
       "/products/064-ttp223-touch-screen/3.png",
       "/products/064-ttp223-touch-screen/4.jpg"
     ],
-    "description": "TTP223 Touch Sensor Module is a capacitive touch sensor module",
-    "specs": "Material ID: IOT-SEN-00019\nCategory: Sensors\nUnit: pcs"
+    "description": "Capacitive touch sensor switch module based on the TTP223 IC, providing a reliable solid-state replacement for mechanical push buttons.",
+    "specs": "[Sensor Specifications]\n• Supply Voltage: 2.0 V – 5.5 V DC\n• Output: Digital HIGH/LOW toggle or momentary\n• Response Time: ~60 ms (fast mode)\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00019"
   },
   {
     "id": 65,
@@ -1096,8 +1096,8 @@ export const INITIAL_PRODUCTS = [
       "/products/065-ir-sensor/3.png",
       "/products/065-ir-sensor/4.jpg"
     ],
-    "description": "IR Sensor Module is an infrared sensor module used to detect obstacles",
-    "specs": "Material ID: IOT-SEN-00020\nCategory: Sensors\nUnit: pcs"
+    "description": "IR Sensor Module is an infrared sensor module used to detect obstacles. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00020\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 66,
@@ -1114,8 +1114,8 @@ export const INITIAL_PRODUCTS = [
       "/products/066-female-header/3.jpg",
       "/products/066-female-header/4.jpg"
     ],
-    "description": "Female Header Connector is an electronic connector component",
-    "specs": "Material ID: IOT-ACC-00002\nCategory: Accessories\nUnit: pcs"
+    "description": "Female Header Connector is an electronic connector component. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00002\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 67,
@@ -1132,8 +1132,8 @@ export const INITIAL_PRODUCTS = [
       "/products/067-mq135/3.png",
       "/products/067-mq135/4.png"
     ],
-    "description": "MQ-135 Gas Sensor is an air quality sensor module",
-    "specs": "Material ID: IOT-SEN-00021\nCategory: Sensors\nUnit: pcs"
+    "description": "MQ-135 Gas Sensor is an air quality sensor module. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00021\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 68,
@@ -1150,8 +1150,8 @@ export const INITIAL_PRODUCTS = [
       "/products/068-male-to-female-header/3.jpg",
       "/products/068-male-to-female-header/4.jpg"
     ],
-    "description": "Male to Female Header Connector is an electronic connector cable",
-    "specs": "Material ID: IOT-ACC-00003\nCategory: Accessories\nUnit: pcs"
+    "description": "Male to Female Header Connector is an electronic connector cable. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00003\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 69,
@@ -1168,8 +1168,8 @@ export const INITIAL_PRODUCTS = [
       "/products/069-programming-cable-for-esp32/3.jpg",
       "/products/069-programming-cable-for-esp32/4.jpg"
     ],
-    "description": "ESP32 Programming Cable is a USB programming cable used to upload code",
-    "specs": "Material ID: IOT-ACC-00004\nCategory: Accessories\nUnit: pcs"
+    "description": "ESP32 Programming Cable is a USB programming cable used to upload code. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00004\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 70,
@@ -1186,8 +1186,8 @@ export const INITIAL_PRODUCTS = [
       "/products/070-wire-stripper/3.jpg",
       "/products/070-wire-stripper/4.jpg"
     ],
-    "description": "Wire Stripper is a hand tool used to remove insulation",
-    "specs": "Material ID: IOT-TOO-00001\nCategory: Tools\nUnit: pcs"
+    "description": "Wire Stripper is a hand tool used to remove insulation. Essential workbench tool for electronics assembly, PCB prototyping, testing, and hardware maintenance.",
+    "specs": "[Workbench Specifications]\n• Category: Tools\n• Material ID: IOT-TOO-00001\n• Category: Tools\n• Unit: pcs"
   },
   {
     "id": 71,
@@ -1204,8 +1204,8 @@ export const INITIAL_PRODUCTS = [
       "/products/071-dht11-sensor/3.jpg",
       "/products/071-dht11-sensor/4.jpg"
     ],
-    "description": "DHT11 Sensor is a digital sensor module used to measure temperature and humidity",
-    "specs": "Material ID: EWS-SE-004\nCategory: Sensors\nUnit: pcs"
+    "description": "DHT11 Sensor is a digital sensor module used to measure temperature and humidity. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: EWS-SE-004\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 72,
@@ -1222,8 +1222,8 @@ export const INITIAL_PRODUCTS = [
       "/products/072-lithium-ion-battery/3.jpg",
       "/products/072-lithium-ion-battery/4.jpg"
     ],
-    "description": "Lithium-Ion Battery is a rechargeable battery",
-    "specs": "Material ID: IOT-POW-00002\nCategory: Power\nUnit: pcs"
+    "description": "Lithium-Ion Battery is a rechargeable battery. Designed to deliver stable, reliable power for embedded systems, robotics, and portable IoT deployments.",
+    "specs": "[Power Specifications]\n• Category: Power\n• Material ID: IOT-POW-00002\n• Category: Power\n• Unit: pcs"
   },
   {
     "id": 73,
@@ -1240,8 +1240,8 @@ export const INITIAL_PRODUCTS = [
       "/products/073-esp-c3/3.jpg",
       "/products/073-esp-c3/4.jpg"
     ],
-    "description": "ESP32-C3 Development Board is a low-power microcontroller development board with built-in Wi-Fi and Bluetooth",
-    "specs": "Material ID: IOT-MCU-00001\nCategory: Microcontrollers\nUnit: pcs"
+    "description": "Compact RISC-V based low-power microcontroller development board with integrated Wi-Fi and Bluetooth LE, designed for energy-efficient IoT nodes, smart home devices, and wearable electronics.",
+    "specs": "[Processor & Wireless]\n• Architecture: 32-bit RISC-V single-core @ 160 MHz\n• Wireless: 2.4 GHz Wi-Fi 802.11 b/g/n + Bluetooth 5.0 LE\n• Memory: 400 KB SRAM, 4 MB Flash\n• Interfaces: GPIO, SPI, I2C, UART, PWM, 12-bit ADC\n• Operating Voltage: 3.3 V logic (5 V USB-C/Micro-USB input)\n\n[Inventory Reference]\n• Material ID: IOT-MCU-00001"
   },
   {
     "id": 74,
@@ -1258,8 +1258,8 @@ export const INITIAL_PRODUCTS = [
       "/products/074-lithium-ion-battery-3-7v/3.jpg",
       "/products/074-lithium-ion-battery-3-7v/4.jpg"
     ],
-    "description": "3.7V Lithium-Ion Battery is a rechargeable 3.7V battery used to provide portable power",
-    "specs": "Material ID: IOT-POW-00003\nCategory: Power\nUnit: pcs"
+    "description": "3.7V Lithium-Ion Battery is a rechargeable 3.7V battery used to provide portable power. Designed to deliver stable, reliable power for embedded systems, robotics, and portable IoT deployments.",
+    "specs": "[Power Specifications]\n• Category: Power\n• Material ID: IOT-POW-00003\n• Category: Power\n• Unit: pcs"
   },
   {
     "id": 75,
@@ -1276,8 +1276,8 @@ export const INITIAL_PRODUCTS = [
       "/products/075-gear-motor/3.jpg",
       "/products/075-gear-motor/4.png"
     ],
-    "description": "Gear Motor is an electric motor combined with a gearbox to provide controlled speed",
-    "specs": "Material ID: IOT-ACT-00004\nCategory: Actuators\nUnit: pcs"
+    "description": "Gear Motor is an electric motor combined with a gearbox to provide controlled speed. Built for robotics, automated control systems, and embedded hardware actuation projects.",
+    "specs": "[Actuator Specifications]\n• Category: Actuators\n• Application: Robotics, Automation & Control\n• Material ID: IOT-ACT-00004\n• Category: Actuators\n• Unit: pcs"
   },
   {
     "id": 76,
@@ -1294,8 +1294,8 @@ export const INITIAL_PRODUCTS = [
       "/products/076-raspberry-pi-pico/3.jpg",
       "/products/076-raspberry-pi-pico/4.jpg"
     ],
-    "description": "Raspberry Pi Pico is a compact microcontroller development board designed for embedded systems",
-    "specs": "Material ID: IOT-MCU-00002\nCategory: Microcontrollers\nUnit: pcs"
+    "description": "The Raspberry Pi Pico is a compact, low-cost microcontroller board built around the RP2040 dual-core Arm Cortex-M0+ chip, featuring Programmable I/O (PIO) state machines for custom hardware interfacing.",
+    "specs": "[RP2040 Specifications]\n• Core: Dual-core Arm Cortex-M0+ @ up to 133 MHz\n• Memory: 264 KB SRAM, 2 MB QSPI Flash\n• I/O: 26 multi-function GPIO pins, 2× SPI, 2× I2C, 2× UART, 3× 12-bit ADC, 16× PWM\n• Power: 1.8 V – 5.5 V DC via Micro-USB or VSYS\n\n[Inventory Reference]\n• Material ID: IOT-MCU-00002"
   },
   {
     "id": 77,
@@ -1312,8 +1312,8 @@ export const INITIAL_PRODUCTS = [
       "/products/077-bldc-motor/3.png",
       "/products/077-bldc-motor/4.jpg"
     ],
-    "description": "BLDC Motor is a brushless DC motor",
-    "specs": "Material ID: IOT-ACT-00005\nCategory: Actuators\nUnit: pcs"
+    "description": "BLDC Motor is a brushless DC motor. Built for robotics, automated control systems, and embedded hardware actuation projects.",
+    "specs": "[Actuator Specifications]\n• Category: Actuators\n• Application: Robotics, Automation & Control\n• Material ID: IOT-ACT-00005\n• Category: Actuators\n• Unit: pcs"
   },
   {
     "id": 78,
@@ -1330,8 +1330,8 @@ export const INITIAL_PRODUCTS = [
       "/products/078-esc/3.png",
       "/products/078-esc/4.jpg"
     ],
-    "description": "Electronic Speed Controller (ESC) is a motor control module",
-    "specs": "Material ID: IOT-ACT-00006\nCategory: Actuators\nUnit: pcs"
+    "description": "Electronic Speed Controller (ESC) is a motor control module. Built for robotics, automated control systems, and embedded hardware actuation projects.",
+    "specs": "[Actuator Specifications]\n• Category: Actuators\n• Application: Robotics, Automation & Control\n• Material ID: IOT-ACT-00006\n• Category: Actuators\n• Unit: pcs"
   },
   {
     "id": 79,
@@ -1348,8 +1348,8 @@ export const INITIAL_PRODUCTS = [
       "/products/079-solder-flux/3.jpg",
       "/products/079-solder-flux/4.jpg"
     ],
-    "description": "Solder Flux is a chemical compound used during soldering to clean metal surfaces",
-    "specs": "Material ID: IOT-TOO-00002\nCategory: Tools\nUnit: pcs"
+    "description": "Solder Flux is a chemical compound used during soldering to clean metal surfaces. Essential workbench tool for electronics assembly, PCB prototyping, testing, and hardware maintenance.",
+    "specs": "[Workbench Specifications]\n• Category: Tools\n• Material ID: IOT-TOO-00002\n• Category: Tools\n• Unit: pcs"
   },
   {
     "id": 80,
@@ -1366,8 +1366,8 @@ export const INITIAL_PRODUCTS = [
       "/products/080-laser-module/3.jpg",
       "/products/080-laser-module/4.jpg"
     ],
-    "description": "Laser Module is an electronic module that emits a focused laser beam for sensing",
-    "specs": "Material ID: IOT-SEN-00023\nCategory: Sensors\nUnit: pcs"
+    "description": "Laser Module is an electronic module that emits a focused laser beam for sensing. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00023\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 81,
@@ -1384,8 +1384,8 @@ export const INITIAL_PRODUCTS = [
       "/products/081-buzzer/3.jpg",
       "/products/081-buzzer/4.jpg"
     ],
-    "description": "Buzzer is an electronic sound-producing device used to generate alerts",
-    "specs": "Material ID: EWS-SE-003\nCategory: Sensors\nUnit: pcs"
+    "description": "Buzzer is an electronic sound-producing device used to generate alerts. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: EWS-SE-003\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 82,
@@ -1402,8 +1402,8 @@ export const INITIAL_PRODUCTS = [
       "/products/082-lora-module/3.jpg",
       "/products/082-lora-module/4.jpg"
     ],
-    "description": "LoRa Module is a wireless communication module used for long-range, low-power data transmission",
-    "specs": "Material ID: IOT-SEN-00025\nCategory: Sensors\nUnit: pcs"
+    "description": "Long-range, low-power LoRa wireless transceiver module operating in license-free sub-GHz ISM bands for multi-kilometer IoT telemetry.",
+    "specs": "[RF Specifications]\n• Modulation: LoRa Spread Spectrum\n• Interface: SPI\n• Operating Voltage: 3.3 V DC\n• Frequency Band: 433 / 868 / 915 MHz (865–867 MHz India)\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00025"
   },
   {
     "id": 83,
@@ -1420,8 +1420,8 @@ export const INITIAL_PRODUCTS = [
       "/products/083-resistor-box-set/3.jpg",
       "/products/083-resistor-box-set/4.jpg"
     ],
-    "description": "Resistor Box Set is an electronic component kit containing multiple resistor values used for circuit design",
-    "specs": "Material ID: IOT-ACC-00005\nCategory: Accessories\nUnit: pcs"
+    "description": "Resistor Box Set is an electronic component kit containing multiple resistor values used for circuit design. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00005\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 84,
@@ -1438,8 +1438,8 @@ export const INITIAL_PRODUCTS = [
       "/products/084-soldering-bit/3.jpg",
       "/products/084-soldering-bit/4.jpg"
     ],
-    "description": "Soldering Bit is a replaceable metal tip used in a soldering iron for transferring heat to solder electronic components",
-    "specs": "Material ID: IOT-TOO-00003\nCategory: Tools\nUnit: pcs"
+    "description": "Soldering Bit is a replaceable metal tip used in a soldering iron for transferring heat to solder electronic components. Essential workbench tool for electronics assembly, PCB prototyping, testing, and hardware maintenance.",
+    "specs": "[Workbench Specifications]\n• Category: Tools\n• Material ID: IOT-TOO-00003\n• Category: Tools\n• Unit: pcs"
   },
   {
     "id": 85,
@@ -1456,8 +1456,8 @@ export const INITIAL_PRODUCTS = [
       "/products/085-esp32/3.jpg",
       "/products/085-esp32/4.jpg"
     ],
-    "description": "ESP32 Development Board is a powerful microcontroller development board with built-in Wi-Fi and Bluetooth",
-    "specs": "Material ID: IOT-MCU-00003\nCategory: Microcontrollers\nUnit: pcs"
+    "description": "The ESP32 Development Board is a versatile dual-core Wi-Fi and Bluetooth microcontroller platform widely used for IoT prototyping, wireless sensor networks, and smart automation.",
+    "specs": "[Controller Specifications]\n• Core: Dual-core Xtensa LX6 @ 240 MHz, 520 KB SRAM, 4 MB Flash\n• Wireless: Wi-Fi 802.11 b/g/n + Bluetooth 4.2 (Classic & BLE)\n• I/O: ~34 GPIOs, 12-bit ADC, DAC, I2C, SPI, UART, PWM, Touch\n• Logic & Power: 3.3 V logic, 5 V input via Micro-USB/VIN\n\n[Inventory Reference]\n• Material ID: IOT-MCU-00003"
   },
   {
     "id": 86,
@@ -1474,8 +1474,8 @@ export const INITIAL_PRODUCTS = [
       "/products/086-raspberry-pi-cover/3.jpg",
       "/products/086-raspberry-pi-cover/4.jpg"
     ],
-    "description": "Protects the raspberry pi from dust & damage",
-    "specs": "Material ID: IOT-ACC-00006\nCategory: Accessories\nUnit: pcs"
+    "description": "Protects the raspberry pi from dust & damage. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00006\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 87,
@@ -1492,8 +1492,8 @@ export const INITIAL_PRODUCTS = [
       "/products/087-esp32-s3/3.jpg",
       "/products/087-esp32-s3/4.jpg"
     ],
-    "description": "A wifi and bluetooth-enabled microcontroller for iot application",
-    "specs": "Material ID: IOT-MCU-00004\nCategory: Microcontrollers\nUnit: pcs"
+    "description": "The ESP32-S3 is a dual-core XTensa LX7 microcontroller with integrated 2.4 GHz Wi-Fi and Bluetooth 5 (LE) connectivity, plus vector instructions for AI acceleration, edge machine learning, and rich I/O.",
+    "specs": "[Processor & Memory]\n• Core: Dual-core Xtensa LX7 @ up to 240 MHz\n• Memory: 512 KB SRAM, 384 KB ROM, up to 8 MB PSRAM / Flash\n• Wireless: Wi-Fi 802.11 b/g/n + Bluetooth 5.0 LE\n• Interfaces: 45 programmable GPIOs, USB OTG, SPI, I2C, I2S, UART, PWM, ADC\n• Operating Voltage: 3.3 V logic (5 V via USB)\n\n[Inventory Reference]\n• Material ID: IOT-MCU-00004"
   },
   {
     "id": 88,
@@ -1510,8 +1510,8 @@ export const INITIAL_PRODUCTS = [
       "/products/088-raspberry-pi-zero/3.jpg",
       "/products/088-raspberry-pi-zero/4.jpg"
     ],
-    "description": "A compact,low-cost single-board computer for embedded and iot projects",
-    "specs": "Material ID: IOT-MCU-00005\nCategory: Microcontrollers\nUnit: pcs"
+    "description": "The Raspberry Pi Zero is an ultra-compact single-board computer designed for embedded Linux projects, portable devices, and space-constrained IoT applications.",
+    "specs": "[Board Specifications]\n• Form Factor: 65 mm × 30 mm\n• Interfaces: Mini HDMI, Micro-USB OTG, 40-pin GPIO header, CSI camera connector\n• Storage: MicroSD card slot\n• Power: 5 V DC via Micro-USB\n\n[Inventory Reference]\n• Material ID: IOT-MCU-00005"
   },
   {
     "id": 89,
@@ -1528,8 +1528,8 @@ export const INITIAL_PRODUCTS = [
       "/products/089-lidar-camera-pi1/3.jpg",
       "/products/089-lidar-camera-pi1/4.png"
     ],
-    "description": "A laser-based sensor for 3D distance measurement and mapping.",
-    "specs": "Material ID: IOT-SEN-00026\nCategory: Sensors\nUnit: pcs"
+    "description": "Laser-based Time-of-Flight (ToF) LiDAR distance measurement and 3D mapping sensor for autonomous navigation, obstacle avoidance, and precision ranging.",
+    "specs": "[Optical Specifications]\n• Technology: Laser Time-of-Flight (ToF)\n• Interface: UART / I2C\n• Supply Voltage: 5 V DC\n• Applications: SLAM, robotics, drone altitude hold\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00026"
   },
   {
     "id": 90,
@@ -1546,8 +1546,8 @@ export const INITIAL_PRODUCTS = [
       "/products/090-raspberry-pi-pico/3.jpg",
       "/products/090-raspberry-pi-pico/4.jpg"
     ],
-    "description": "A low-cost microcontroller board designed for embedded systems and IoT applications.",
-    "specs": "Material ID: IOT-MCU-00006\nCategory: Microcontrollers\nUnit: pcs"
+    "description": "The Raspberry Pi Pico is a compact, low-cost microcontroller board built around the RP2040 dual-core Arm Cortex-M0+ chip, featuring Programmable I/O (PIO) state machines for custom hardware interfacing.",
+    "specs": "[RP2040 Specifications]\n• Core: Dual-core Arm Cortex-M0+ @ up to 133 MHz\n• Memory: 264 KB SRAM, 2 MB QSPI Flash\n• I/O: 26 multi-function GPIO pins, 2× SPI, 2× I2C, 2× UART, 3× 12-bit ADC, 16× PWM\n• Power: 1.8 V – 5.5 V DC via Micro-USB or VSYS\n\n[Inventory Reference]\n• Material ID: IOT-MCU-00006"
   },
   {
     "id": 91,
@@ -1564,8 +1564,8 @@ export const INITIAL_PRODUCTS = [
       "/products/091-raspberry-pi-adapter/3.jpg",
       "/products/091-raspberry-pi-adapter/4.jpg"
     ],
-    "description": "A power supply unit that provides stable voltage and current to operate a Raspberry Pi.",
-    "specs": "Material ID: IOT-POW-00004\nCategory: Power\nUnit: pcs"
+    "description": "A power supply unit that provides stable voltage and current to operate a Raspberry Pi.. Designed to deliver stable, reliable power for embedded systems, robotics, and portable IoT deployments.",
+    "specs": "[Power Specifications]\n• Category: Power\n• Material ID: IOT-POW-00004\n• Category: Power\n• Unit: pcs"
   },
   {
     "id": 92,
@@ -1582,8 +1582,8 @@ export const INITIAL_PRODUCTS = [
       "/products/092-accident-detection-module/3.jpg",
       "/products/092-accident-detection-module/4.png"
     ],
-    "description": "A sensor-based system that detects vehicle collisions and triggers alerts automatically.",
-    "specs": "Material ID: IOT-PRO-00001\nCategory: IoT Kits\nUnit: pcs"
+    "description": "A sensor-based system that detects vehicle collisions and triggers alerts automatically.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: IoT Kits\n• Material ID: IOT-PRO-00001\n• Category: IoT Kits\n• Unit: pcs"
   },
   {
     "id": 93,
@@ -1600,8 +1600,8 @@ export const INITIAL_PRODUCTS = [
       "/products/093-sd-card-reader/3.jpg",
       "/products/093-sd-card-reader/4.jpg"
     ],
-    "description": "A device used to read and transfer data from an SD memory card.",
-    "specs": "Material ID: IOT-PRO-00002\nCategory: IoT Kits\nUnit: pcs"
+    "description": "SPI MicroSD/SD card reader and writer module with onboard 3.3 V level shifter for high-capacity data logging in IoT and sensor projects.",
+    "specs": "[Module Specifications]\n• Interface: SPI (MOSI, MISO, SCK, CS)\n• Supply Voltage: 4.5 V – 5.5 V DC (onboard 3.3 V regulator)\n• File System: FAT16 / FAT32\n\n[Inventory Reference]\n• Material ID: IOT-PRO-00002"
   },
   {
     "id": 94,
@@ -1618,8 +1618,8 @@ export const INITIAL_PRODUCTS = [
       "/products/094-esp32/3.jpg",
       "/products/094-esp32/4.jpg"
     ],
-    "description": "IoT Kit ESP-32 PCB",
-    "specs": "Material ID: IOT-KIT-00004\nCategory: IoT Kits\nUnit: pcs"
+    "description": "The ESP32 Development Board is a versatile dual-core Wi-Fi and Bluetooth microcontroller platform widely used for IoT prototyping, wireless sensor networks, and smart automation.",
+    "specs": "[Controller Specifications]\n• Core: Dual-core Xtensa LX6 @ 240 MHz, 520 KB SRAM, 4 MB Flash\n• Wireless: Wi-Fi 802.11 b/g/n + Bluetooth 4.2 (Classic & BLE)\n• I/O: ~34 GPIOs, 12-bit ADC, DAC, I2C, SPI, UART, PWM, Touch\n• Logic & Power: 3.3 V logic, 5 V input via Micro-USB/VIN\n\n[Inventory Reference]\n• Material ID: IOT-KIT-00004"
   },
   {
     "id": 95,
@@ -1636,8 +1636,8 @@ export const INITIAL_PRODUCTS = [
       "/products/095-mega-kit/3.jpg",
       "/products/095-mega-kit/4.jpg"
     ],
-    "description": "Arduino Mega kit",
-    "specs": "Material ID: IOT-KIT-00005\nCategory: IoT Kits\nUnit: pcs"
+    "description": "Arduino Mega kit. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: IoT Kits\n• Material ID: IOT-KIT-00005\n• Category: IoT Kits\n• Unit: pcs"
   },
   {
     "id": 96,
@@ -1654,8 +1654,8 @@ export const INITIAL_PRODUCTS = [
       "/products/096-pi-kit/3.jpg",
       "/products/096-pi-kit/4.jpg"
     ],
-    "description": "Raspberry pi kit",
-    "specs": "Material ID: IOT-KIT-00006\nCategory: IoT Kits\nUnit: pcs"
+    "description": "Raspberry pi kit. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: IoT Kits\n• Material ID: IOT-KIT-00006\n• Category: IoT Kits\n• Unit: pcs"
   },
   {
     "id": 97,
@@ -1672,8 +1672,8 @@ export const INITIAL_PRODUCTS = [
       "/products/097-glue-gun/3.jpg",
       "/products/097-glue-gun/4.png"
     ],
-    "description": "A handheld tool that melts and dispenses hot adhesive for quick bonding.",
-    "specs": "Material ID: IOT-TOO-00004\nCategory: Tools\nUnit: pcs"
+    "description": "A handheld tool that melts and dispenses hot adhesive for quick bonding.. Essential workbench tool for electronics assembly, PCB prototyping, testing, and hardware maintenance.",
+    "specs": "[Workbench Specifications]\n• Category: Tools\n• Material ID: IOT-TOO-00004\n• Category: Tools\n• Unit: pcs"
   },
   {
     "id": 98,
@@ -1690,8 +1690,8 @@ export const INITIAL_PRODUCTS = [
       "/products/098-ph-sensor-module/3.jpg",
       "/products/098-ph-sensor-module/4.jpg"
     ],
-    "description": "A device used to measure the acidity or alkalinity of a liquid.",
-    "specs": "Material ID: EWS-SE-010\nCategory: Sensors\nUnit: pcs"
+    "description": "A device used to measure the acidity or alkalinity of a liquid.. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: EWS-SE-010\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 99,
@@ -1708,8 +1708,8 @@ export const INITIAL_PRODUCTS = [
       "/products/099-gps-antenna/3.jpg",
       "/products/099-gps-antenna/4.png"
     ],
-    "description": "A device that receives satellite signals for accurate location and navigation tracking.",
-    "specs": "Material ID: IOT-SEN-00028\nCategory: Sensors\nUnit: pcs"
+    "description": "Active external ceramic patch GPS antenna with low-noise amplifier (LNA) and coaxial cable for strong satellite signal reception in indoor or enclosed installations.",
+    "specs": "[RF Specifications]\n• Center Frequency: 1575.42 MHz (GPS L1)\n• Gain: ~28 dBi (with LNA)\n• Supply Voltage: 3.0 V – 5.0 V DC\n• Connector: SMA / U.FL (IPEX)\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00028"
   },
   {
     "id": 100,
@@ -1726,8 +1726,8 @@ export const INITIAL_PRODUCTS = [
       "/products/100-brown-veroboard/3.png",
       "/products/100-brown-veroboard/4.png"
     ],
-    "description": "A perforated prototyping board used for assembling and testing electronic circuits.",
-    "specs": "Material ID: IOT-PCB-00001\nCategory: PCB\nUnit: pcs"
+    "description": "A perforated prototyping board used for assembling and testing electronic circuits.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: PCB\n• Material ID: IOT-PCB-00001\n• Category: PCB\n• Unit: pcs"
   },
   {
     "id": 101,
@@ -1744,8 +1744,8 @@ export const INITIAL_PRODUCTS = [
       "/products/101-bread-board/3.png",
       "/products/101-bread-board/4.jpg"
     ],
-    "description": "A perforated prototyping board used for assembling and testing electronic circuits.",
-    "specs": "Material ID: IOT-PCB-00002\nCategory: PCB\nUnit: pcs"
+    "description": "A perforated prototyping board used for assembling and testing electronic circuits.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: PCB\n• Material ID: IOT-PCB-00002\n• Category: PCB\n• Unit: pcs"
   },
   {
     "id": 102,
@@ -1762,8 +1762,8 @@ export const INITIAL_PRODUCTS = [
       "/products/102-esp32-cable/3.png",
       "/products/102-esp32-cable/4.jpg"
     ],
-    "description": "A USB cable used for powering and programming an ESP32 development board.",
-    "specs": "Material ID: IOT-ACC-00007\nCategory: Accessories\nUnit: pcs"
+    "description": "A USB cable used for powering and programming an ESP32 development board.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00007\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 103,
@@ -1780,8 +1780,8 @@ export const INITIAL_PRODUCTS = [
       "/products/103-12v-adapter/3.jpg",
       "/products/103-12v-adapter/4.jpg"
     ],
-    "description": "Converts AC power to regulated 12V DC power.",
-    "specs": "Material ID: IOT-POW-00005\nCategory: Power\nUnit: pcs"
+    "description": "Converts AC power to regulated 12V DC power.. Designed to deliver stable, reliable power for embedded systems, robotics, and portable IoT deployments.",
+    "specs": "[Power Specifications]\n• Category: Power\n• Material ID: IOT-POW-00005\n• Category: Power\n• Unit: pcs"
   },
   {
     "id": 104,
@@ -1798,8 +1798,8 @@ export const INITIAL_PRODUCTS = [
       "/products/104-raspberry-pi5/3.jpg",
       "/products/104-raspberry-pi5/4.jpg"
     ],
-    "description": "A powerful single-board computer for IoT and AI applications.",
-    "specs": "Material ID: IOT-MCU-00007\nCategory: Microcontrollers\nUnit: pcs"
+    "description": "The Raspberry Pi 5 is a high-performance 64-bit single-board computer powered by the Broadcom BCM2712 quad-core Arm Cortex-A76 processor, delivering desktop-class speed for AI, edge computing, and robotics.",
+    "specs": "[Compute & Connectivity]\n• SoC: Broadcom BCM2712 Quad-core Arm Cortex-A76 @ 2.4 GHz\n• Display: Dual 4Kp60 HDMI with HDR\n• USB & PCIe: 2× USB 3.0, 2× USB 2.0, PCIe 2.0 x1\n• Networking: Gigabit Ethernet, Dual-band 802.11ac Wi-Fi, BT 5.0\n• Power: 5 V / 5 A DC via USB-C PD\n\n[Inventory Reference]\n• Material ID: IOT-MCU-00007"
   },
   {
     "id": 105,
@@ -1816,8 +1816,8 @@ export const INITIAL_PRODUCTS = [
       "/products/105-drone/3.jpg",
       "/products/105-drone/4.jpg"
     ],
-    "description": "Drone project use for development & learning",
-    "specs": "Material ID: IOT-PRO-00003\nCategory: IoT Kits\nUnit: pcs"
+    "description": "Drone project use for development & learning. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: IoT Kits\n• Material ID: IOT-PRO-00003\n• Category: IoT Kits\n• Unit: pcs"
   },
   {
     "id": 106,
@@ -1834,8 +1834,8 @@ export const INITIAL_PRODUCTS = [
       "/products/106-obd-converter/3.jpg",
       "/products/106-obd-converter/4.jpg"
     ],
-    "description": "Interface for reading vehicle diagnostic data.",
-    "specs": "Material ID: IOT-ACC-00008\nCategory: Accessories\nUnit: pcs"
+    "description": "Interface for reading vehicle diagnostic data.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00008\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 107,
@@ -1852,8 +1852,8 @@ export const INITIAL_PRODUCTS = [
       "/products/107-fpga-board/3.png",
       "/products/107-fpga-board/4.png"
     ],
-    "description": "Reconfigurable hardware development platform.",
-    "specs": "Material ID: IOT-MCU-00008\nCategory: Microcontrollers\nUnit: pcs"
+    "description": "Reconfigurable FPGA hardware development platform for digital logic design, HDL (Verilog/VHDL) synthesis, high-speed signal processing, and custom hardware accelerators.",
+    "specs": "[Platform Specifications]\n• Architecture: Programmable Logic Array (LUTs, Flip-Flops, Block RAM)\n• Programming: JTAG / USB-Blaster\n• I/O: High-speed GPIO headers, onboard clock oscillator, status LEDs\n\n[Inventory Reference]\n• Material ID: IOT-MCU-00008"
   },
   {
     "id": 108,
@@ -1870,8 +1870,8 @@ export const INITIAL_PRODUCTS = [
       "/products/108-soldring-iron/3.jpg",
       "/products/108-soldring-iron/4.jpg"
     ],
-    "description": "Tool for joining electronic components.",
-    "specs": "Material ID: IOT-TOO-00005\nCategory: Tools\nUnit: pcs"
+    "description": "Tool for joining electronic components.. Essential workbench tool for electronics assembly, PCB prototyping, testing, and hardware maintenance.",
+    "specs": "[Workbench Specifications]\n• Category: Tools\n• Material ID: IOT-TOO-00005\n• Category: Tools\n• Unit: pcs"
   },
   {
     "id": 109,
@@ -1888,8 +1888,8 @@ export const INITIAL_PRODUCTS = [
       "/products/109-lipo-battery-3-7v/3.jpg",
       "/products/109-lipo-battery-3-7v/4.jpg"
     ],
-    "description": "Rechargeable 3.7V power source.",
-    "specs": "Material ID: IOT-POW-00006\nCategory: Power\nUnit: pcs"
+    "description": "Rechargeable 3.7V power source.. Designed to deliver stable, reliable power for embedded systems, robotics, and portable IoT deployments.",
+    "specs": "[Power Specifications]\n• Category: Power\n• Material ID: IOT-POW-00006\n• Category: Power\n• Unit: pcs"
   },
   {
     "id": 110,
@@ -1906,8 +1906,8 @@ export const INITIAL_PRODUCTS = [
       "/products/110-lipo-battery-14-8v/3.jpg",
       "/products/110-lipo-battery-14-8v/4.jpg"
     ],
-    "description": "Rechargeable 14.8V power source.",
-    "specs": "Material ID: IOT-POW-00007\nCategory: Power\nUnit: pcs"
+    "description": "Rechargeable 14.8V power source.. Designed to deliver stable, reliable power for embedded systems, robotics, and portable IoT deployments.",
+    "specs": "[Power Specifications]\n• Category: Power\n• Material ID: IOT-POW-00007\n• Category: Power\n• Unit: pcs"
   },
   {
     "id": 111,
@@ -1924,8 +1924,8 @@ export const INITIAL_PRODUCTS = [
       "/products/111-lipo-battery-7-4v/3.jpg",
       "/products/111-lipo-battery-7-4v/4.jpg"
     ],
-    "description": "Rechargeable 7.4V power source.",
-    "specs": "Material ID: IOT-POW-00008\nCategory: Power\nUnit: pcs"
+    "description": "Rechargeable 7.4V power source.. Designed to deliver stable, reliable power for embedded systems, robotics, and portable IoT deployments.",
+    "specs": "[Power Specifications]\n• Category: Power\n• Material ID: IOT-POW-00008\n• Category: Power\n• Unit: pcs"
   },
   {
     "id": 112,
@@ -1942,8 +1942,8 @@ export const INITIAL_PRODUCTS = [
       "/products/112-slicon-wire/3.png",
       "/products/112-slicon-wire/4.jpg"
     ],
-    "description": "Flexible wire for electrical connections.",
-    "specs": "Material ID: IOT-ACC-00009\nCategory: Accessories\nUnit: pcs"
+    "description": "Flexible wire for electrical connections.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00009\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 113,
@@ -1960,8 +1960,8 @@ export const INITIAL_PRODUCTS = [
       "/products/113-inverter-12v/3.jpg",
       "/products/113-inverter-12v/4.jpg"
     ],
-    "description": "Converts DC power to AC power.",
-    "specs": "Material ID: IOT-DEV-00009\nCategory: Devices\nUnit: pcs"
+    "description": "Converts DC power to AC power.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Devices\n• Material ID: IOT-DEV-00009\n• Category: Devices\n• Unit: pcs"
   },
   {
     "id": 114,
@@ -1978,8 +1978,8 @@ export const INITIAL_PRODUCTS = [
       "/products/114-wire-bundle/3.jpg",
       "/products/114-wire-bundle/4.png"
     ],
-    "description": "Collection of wires for connections.",
-    "specs": "Material ID: IOT-ACC-00010\nCategory: Accessories\nUnit: pcs"
+    "description": "Collection of wires for connections.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00010\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 115,
@@ -1996,8 +1996,8 @@ export const INITIAL_PRODUCTS = [
       "/products/115-bldc-motor/3.png",
       "/products/115-bldc-motor/4.jpg"
     ],
-    "description": "High-efficiency brushless DC motor.",
-    "specs": "Material ID: IOT-ACT-00007\nCategory: Actuators\nUnit: pcs"
+    "description": "High-efficiency brushless DC motor.. Built for robotics, automated control systems, and embedded hardware actuation projects.",
+    "specs": "[Actuator Specifications]\n• Category: Actuators\n• Application: Robotics, Automation & Control\n• Material ID: IOT-ACT-00007\n• Category: Actuators\n• Unit: pcs"
   },
   {
     "id": 116,
@@ -2014,8 +2014,8 @@ export const INITIAL_PRODUCTS = [
       "/products/116-stm32/3.jpg",
       "/products/116-stm32/4.jpg"
     ],
-    "description": "ARM-based microcontroller for embedded systems.",
-    "specs": "Material ID: IOT-MCU-00009\nCategory: Microcontrollers\nUnit: pcs"
+    "description": "ARM Cortex-M based STM32 microcontroller development board offering high-speed real-time processing, low power consumption, and rich industrial peripherals.",
+    "specs": "[Controller Specifications]\n• Core: 32-bit Arm Cortex-M3/M4\n• Logic Voltage: 3.3 V (5 V tolerant I/Os on select pins)\n• Interfaces: SPI, I2C, USART, CAN, USB, 12-bit ADC, PWM\n• Debugging: SWD interface\n\n[Inventory Reference]\n• Material ID: IOT-MCU-00009"
   },
   {
     "id": 117,
@@ -2032,8 +2032,8 @@ export const INITIAL_PRODUCTS = [
       "/products/117-antenna/3.jpg",
       "/products/117-antenna/4.png"
     ],
-    "description": "Device for transmitting and receiving signals.",
-    "specs": "Material ID: IOT-ACC-00011\nCategory: Accessories\nUnit: pcs"
+    "description": "Device for transmitting and receiving signals.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00011\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 118,
@@ -2050,8 +2050,8 @@ export const INITIAL_PRODUCTS = [
       "/products/118-lora-speed-studio/3.jpg",
       "/products/118-lora-speed-studio/4.jpg"
     ],
-    "description": "Tool for LoRa device configuration.",
-    "specs": "Material ID: IOT-SEN-00029\nCategory: Sensors\nUnit: pcs"
+    "description": "Long-range, low-power LoRa wireless transceiver module operating in license-free sub-GHz ISM bands for multi-kilometer IoT telemetry.",
+    "specs": "[RF Specifications]\n• Modulation: LoRa Spread Spectrum\n• Interface: SPI\n• Operating Voltage: 3.3 V DC\n• Frequency Band: 433 / 868 / 915 MHz (865–867 MHz India)\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00029"
   },
   {
     "id": 119,
@@ -2068,8 +2068,8 @@ export const INITIAL_PRODUCTS = [
       "/products/119-esc-4-in-1/3.jpg",
       "/products/119-esc-4-in-1/4.jpg"
     ],
-    "description": "Four-channel motor speed controller.",
-    "specs": "Material ID: IOT-SEN-00030\nCategory: Sensors\nUnit: pcs"
+    "description": "Four-channel motor speed controller.. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00030\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 120,
@@ -2086,8 +2086,8 @@ export const INITIAL_PRODUCTS = [
       "/products/120-df-robot-pressure-sensor/3.jpg",
       "/products/120-df-robot-pressure-sensor/4.jpg"
     ],
-    "description": "Sensor for pressure measurement.",
-    "specs": "Material ID: IOT-SEN-00031\nCategory: Sensors\nUnit: pcs"
+    "description": "Sensor for pressure measurement.. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00031\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 121,
@@ -2104,8 +2104,8 @@ export const INITIAL_PRODUCTS = [
       "/products/121-extension-code/3.jpg",
       "/products/121-extension-code/4.jpg"
     ],
-    "description": "Cable for extending power or signals.",
-    "specs": "Material ID: IOT-POW-00009\nCategory: Power\nUnit: pcs"
+    "description": "Cable for extending power or signals.. Designed to deliver stable, reliable power for embedded systems, robotics, and portable IoT deployments.",
+    "specs": "[Power Specifications]\n• Category: Power\n• Material ID: IOT-POW-00009\n• Category: Power\n• Unit: pcs"
   },
   {
     "id": 122,
@@ -2122,8 +2122,8 @@ export const INITIAL_PRODUCTS = [
       "/products/122-multicolour-wire/3.png",
       "/products/122-multicolour-wire/4.png"
     ],
-    "description": "Colored wires for circuit connections.",
-    "specs": "Material ID: IOT-ACC-00012\nCategory: Accessories\nUnit: pcs"
+    "description": "Colored wires for circuit connections.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00012\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 123,
@@ -2140,8 +2140,8 @@ export const INITIAL_PRODUCTS = [
       "/products/123-nex-robotics-development-board/3.jpg",
       "/products/123-nex-robotics-development-board/4.jpg"
     ],
-    "description": "Robotics prototyping board.",
-    "specs": "Material ID: IOT-MCU-00010\nCategory: Microcontrollers\nUnit: pcs"
+    "description": "Robotics prototyping board.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Microcontrollers\n• Material ID: IOT-MCU-00010\n• Category: Microcontrollers\n• Unit: pcs"
   },
   {
     "id": 124,
@@ -2158,8 +2158,8 @@ export const INITIAL_PRODUCTS = [
       "/products/124-8051-development-board/3.jpg",
       "/products/124-8051-development-board/4.png"
     ],
-    "description": "Platform for 8051 microcontroller development.",
-    "specs": "Material ID: IOT-MCU-00011\nCategory: Microcontrollers\nUnit: pcs"
+    "description": "Classic 8051 microcontroller development board equipped with onboard programmer interface, crystal oscillator, and I/O port headers for academic and embedded learning.",
+    "specs": "[Controller Specifications]\n• Architecture: 8-bit 8051 MCU @ 11.0592 MHz\n• Operating Voltage: 5 V DC\n• I/O Ports: 4× 8-bit bidirectional ports (P0–P3)\n• Peripherals: UART, Timers/Counters, External Interrupts\n\n[Inventory Reference]\n• Material ID: IOT-MCU-00011"
   },
   {
     "id": 125,
@@ -2173,8 +2173,8 @@ export const INITIAL_PRODUCTS = [
     "images": [
       "/products/125-vernier-calliper-set/1.jpg"
     ],
-    "description": "Precision measurement tool.",
-    "specs": "Material ID: IOT-TOO-00006\nCategory: Tools\nUnit: pcs"
+    "description": "Precision measurement tool.. Essential workbench tool for electronics assembly, PCB prototyping, testing, and hardware maintenance.",
+    "specs": "[Workbench Specifications]\n• Category: Tools\n• Material ID: IOT-TOO-00006\n• Category: Tools\n• Unit: pcs"
   },
   {
     "id": 126,
@@ -2191,8 +2191,8 @@ export const INITIAL_PRODUCTS = [
       "/products/126-wix-heat-sleeve/3.jpg",
       "/products/126-wix-heat-sleeve/4.jpg"
     ],
-    "description": "Protective insulation for wires.",
-    "specs": "Material ID: IOT-ACC-00013\nCategory: Accessories\nUnit: pcs"
+    "description": "Protective insulation for wires.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00013\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 127,
@@ -2209,8 +2209,8 @@ export const INITIAL_PRODUCTS = [
       "/products/127-solder-wire/3.jpg",
       "/products/127-solder-wire/4.jpg"
     ],
-    "description": "Wire used for soldering connections.",
-    "specs": "Material ID: IOT-ACC-00014\nCategory: Accessories\nUnit: pcs"
+    "description": "Wire used for soldering connections.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00014\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 128,
@@ -2227,8 +2227,8 @@ export const INITIAL_PRODUCTS = [
       "/products/128-jlcpcb-drone-rx-pcb/3.png",
       "/products/128-jlcpcb-drone-rx-pcb/4.jpg"
     ],
-    "description": "Drone receiver circuit board.",
-    "specs": "Material ID: IOT-PCB-00004\nCategory: PCB\nUnit: pcs"
+    "description": "Drone receiver circuit board.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: PCB\n• Material ID: IOT-PCB-00004\n• Category: PCB\n• Unit: pcs"
   },
   {
     "id": 129,
@@ -2245,8 +2245,8 @@ export const INITIAL_PRODUCTS = [
       "/products/129-jlcpcb-drone-tx-pcb/3.jpg",
       "/products/129-jlcpcb-drone-tx-pcb/4.jpg"
     ],
-    "description": "Drone transmitter circuit board.",
-    "specs": "Material ID: IOT-PCB-00005\nCategory: PCB\nUnit: pcs"
+    "description": "Drone transmitter circuit board.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: PCB\n• Material ID: IOT-PCB-00005\n• Category: PCB\n• Unit: pcs"
   },
   {
     "id": 130,
@@ -2263,8 +2263,8 @@ export const INITIAL_PRODUCTS = [
       "/products/130-jlcpcb-grove-module-pcb/3.png",
       "/products/130-jlcpcb-grove-module-pcb/4.jpg"
     ],
-    "description": "PCB for Grove sensor modules.",
-    "specs": "Material ID: IOT-PCB-00006\nCategory: PCB\nUnit: pcs"
+    "description": "PCB for Grove sensor modules.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: PCB\n• Material ID: IOT-PCB-00006\n• Category: PCB\n• Unit: pcs"
   },
   {
     "id": 131,
@@ -2281,8 +2281,8 @@ export const INITIAL_PRODUCTS = [
       "/products/131-drone-propeller/3.jpg",
       "/products/131-drone-propeller/4.jpg"
     ],
-    "description": "Rotating blade for drone thrust.",
-    "specs": "Material ID: IOT-ACC-00015\nCategory: Accessories\nUnit: pcs"
+    "description": "Rotating blade for drone thrust.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00015\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 132,
@@ -2299,8 +2299,8 @@ export const INITIAL_PRODUCTS = [
       "/products/132-landing-stand/3.jpg",
       "/products/132-landing-stand/4.jpg"
     ],
-    "description": "Support structure for drone landing.",
-    "specs": "Material ID: IOT-ACC-00016\nCategory: Accessories\nUnit: pcs"
+    "description": "Support structure for drone landing.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00016\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 133,
@@ -2317,8 +2317,8 @@ export const INITIAL_PRODUCTS = [
       "/products/133-arduino-cable/3.jpg",
       "/products/133-arduino-cable/4.jpg"
     ],
-    "description": "Cable for Arduino programming and power.",
-    "specs": "Material ID: IOT-ACC-00017\nCategory: Accessories\nUnit: pcs"
+    "description": "Cable for Arduino programming and power.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00017\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 134,
@@ -2335,8 +2335,8 @@ export const INITIAL_PRODUCTS = [
       "/products/134-electrostatic-band/3.jpg",
       "/products/134-electrostatic-band/4.png"
     ],
-    "description": "Anti-static wrist strap for protection.",
-    "specs": "Material ID: IOT-TOO-00007\nCategory: Tools\nUnit: pcs"
+    "description": "Anti-static wrist strap for protection.. Essential workbench tool for electronics assembly, PCB prototyping, testing, and hardware maintenance.",
+    "specs": "[Workbench Specifications]\n• Category: Tools\n• Material ID: IOT-TOO-00007\n• Category: Tools\n• Unit: pcs"
   },
   {
     "id": 135,
@@ -2353,8 +2353,8 @@ export const INITIAL_PRODUCTS = [
       "/products/135-defective-raspberry-pi5/3.jpg",
       "/products/135-defective-raspberry-pi5/4.jpg"
     ],
-    "description": "Faulty single-board computer.",
-    "specs": "Material ID: IOT-MCU-00012\nCategory: Microcontrollers\nUnit: pcs"
+    "description": "The Raspberry Pi 5 is a high-performance 64-bit single-board computer powered by the Broadcom BCM2712 quad-core Arm Cortex-A76 processor, delivering desktop-class speed for AI, edge computing, and robotics.",
+    "specs": "[Compute & Connectivity]\n• SoC: Broadcom BCM2712 Quad-core Arm Cortex-A76 @ 2.4 GHz\n• Display: Dual 4Kp60 HDMI with HDR\n• USB & PCIe: 2× USB 3.0, 2× USB 2.0, PCIe 2.0 x1\n• Networking: Gigabit Ethernet, Dual-band 802.11ac Wi-Fi, BT 5.0\n• Power: 5 V / 5 A DC via USB-C PD\n\n[Inventory Reference]\n• Material ID: IOT-MCU-00012"
   },
   {
     "id": 136,
@@ -2371,8 +2371,8 @@ export const INITIAL_PRODUCTS = [
       "/products/136-5v-adapter/3.jpg",
       "/products/136-5v-adapter/4.jpg"
     ],
-    "description": "Provides regulated 5V DC power.",
-    "specs": "Material ID: IOT-POW-00010\nCategory: Power\nUnit: pcs"
+    "description": "Provides regulated 5V DC power.. Designed to deliver stable, reliable power for embedded systems, robotics, and portable IoT deployments.",
+    "specs": "[Power Specifications]\n• Category: Power\n• Material ID: IOT-POW-00010\n• Category: Power\n• Unit: pcs"
   },
   {
     "id": 137,
@@ -2389,8 +2389,8 @@ export const INITIAL_PRODUCTS = [
       "/products/137-ph-sensor-module/3.jpg",
       "/products/137-ph-sensor-module/4.jpg"
     ],
-    "description": "Measures acidity or alkalinity.",
-    "specs": "Material ID: IOT-SEN-00032\nCategory: Sensors\nUnit: pcs"
+    "description": "Measures acidity or alkalinity.. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00032\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 138,
@@ -2407,8 +2407,8 @@ export const INITIAL_PRODUCTS = [
       "/products/138-bod-sensor/3.jpg",
       "/products/138-bod-sensor/4.jpg"
     ],
-    "description": "Measures biological oxygen demand.",
-    "specs": "Material ID: IOT-SEN-00033\nCategory: Sensors\nUnit: pcs"
+    "description": "Measures biological oxygen demand.. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00033\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 139,
@@ -2425,8 +2425,8 @@ export const INITIAL_PRODUCTS = [
       "/products/139-ir-sensor/3.png",
       "/products/139-ir-sensor/4.jpg"
     ],
-    "description": "Detects infrared signals or objects.",
-    "specs": "Material ID: IOT-SEN-00034\nCategory: Sensors\nUnit: pcs"
+    "description": "Detects infrared signals or objects.. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00034\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 140,
@@ -2443,8 +2443,8 @@ export const INITIAL_PRODUCTS = [
       "/products/140-imu9250-sensor/3.jpg",
       "/products/140-imu9250-sensor/4.jpg"
     ],
-    "description": "9-axis motion tracking sensor.",
-    "specs": "Material ID: IOT-SEN-00035\nCategory: Sensors\nUnit: pcs"
+    "description": "9-axis MotionTracking IMU module integrating a 3-axis gyroscope, 3-axis accelerometer, and 3-axis magnetometer (compass) for drone flight controllers and orientation tracking.",
+    "specs": "[9-DOF Specifications]\n• Supply Voltage: 3.3 V – 5 V\n• Interface: I2C / SPI\n• Axes: 3-axis Gyro + 3-axis Accel + 3-axis Magnetometer (AK8963)\n• Resolution: 16-bit ADC\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00035"
   },
   {
     "id": 141,
@@ -2461,8 +2461,8 @@ export const INITIAL_PRODUCTS = [
       "/products/141-ecg-sensor/3.jpg",
       "/products/141-ecg-sensor/4.jpg"
     ],
-    "description": "Measures heart electrical activity.",
-    "specs": "Material ID: EWS-SE-007\nCategory: Sensors\nUnit: pcs"
+    "description": "Measures heart electrical activity.. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: EWS-SE-007\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 142,
@@ -2479,8 +2479,8 @@ export const INITIAL_PRODUCTS = [
       "/products/142-stepper-motor-driver/3.jpg",
       "/products/142-stepper-motor-driver/4.png"
     ],
-    "description": "Controls stepper motor operation.",
-    "specs": "Material ID: IOT-ACT-00008\nCategory: Actuators\nUnit: pcs"
+    "description": "Controls stepper motor operation.. Built for robotics, automated control systems, and embedded hardware actuation projects.",
+    "specs": "[Actuator Specifications]\n• Category: Actuators\n• Application: Robotics, Automation & Control\n• Material ID: IOT-ACT-00008\n• Category: Actuators\n• Unit: pcs"
   },
   {
     "id": 143,
@@ -2497,8 +2497,8 @@ export const INITIAL_PRODUCTS = [
       "/products/143-ultrasonic-sensor/3.png",
       "/products/143-ultrasonic-sensor/4.jpg"
     ],
-    "description": "Measures distance using sound waves.",
-    "specs": "Material ID: EWS-SE-002\nCategory: Sensors\nUnit: pcs"
+    "description": "Measures distance using sound waves.. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: EWS-SE-002\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 144,
@@ -2515,8 +2515,8 @@ export const INITIAL_PRODUCTS = [
       "/products/144-mq2-sensor/3.jpg",
       "/products/144-mq2-sensor/4.png"
     ],
-    "description": "Detects smoke and combustible gases.",
-    "specs": "Material ID: IOT-SEN-00038\nCategory: Sensors\nUnit: pcs"
+    "description": "Detects smoke and combustible gases.. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00038\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 145,
@@ -2533,8 +2533,8 @@ export const INITIAL_PRODUCTS = [
       "/products/145-industrial-animometer/3.jpg",
       "/products/145-industrial-animometer/4.jpg"
     ],
-    "description": "Measures wind speed.",
-    "specs": "Material ID: IOT-SEN-00039\nCategory: Sensors\nUnit: pcs"
+    "description": "Industrial 3-cup wind speed anemometer sensor engineered for weather stations, renewable energy monitoring, and environmental telemetry.",
+    "specs": "[Sensor Specifications]\n• Measurement: Wind speed (m/s, km/h)\n• Construction: Weather-resistant ABS / Aluminum cups\n• Output: Analog voltage / Pulse / RS485 (model dependent)\n• Supply Voltage: 5 V – 24 V DC\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00039"
   },
   {
     "id": 146,
@@ -2551,8 +2551,8 @@ export const INITIAL_PRODUCTS = [
       "/products/146-lan/3.jpg",
       "/products/146-lan/4.jpg"
     ],
-    "description": "Cable for network communication.",
-    "specs": "Material ID: IOT-SEN-00040\nCategory: Sensors\nUnit: pcs"
+    "description": "Cable for network communication.. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00040\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 147,
@@ -2569,8 +2569,8 @@ export const INITIAL_PRODUCTS = [
       "/products/147-mq7-sensor/3.jpg",
       "/products/147-mq7-sensor/4.jpg"
     ],
-    "description": "Detects carbon monoxide gas.",
-    "specs": "Material ID: EWS-SE-020\nCategory: Sensors\nUnit: pcs"
+    "description": "Detects carbon monoxide gas.. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: EWS-SE-020\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 148,
@@ -2587,8 +2587,8 @@ export const INITIAL_PRODUCTS = [
       "/products/148-relay/3.jpg",
       "/products/148-relay/4.jpg"
     ],
-    "description": "Electrically controlled switch.",
-    "specs": "Material ID: EWS-SE-016\nCategory: Actuators\nUnit: pcs"
+    "description": "Optocoupler-isolated 5 V relay switching module designed to safely control high-voltage AC or DC appliances from 3.3 V/5 V microcontrollers.",
+    "specs": "[Relay Specifications]\n• Coil Voltage: 5 V DC\n• Contact Rating: 10 A @ 250 VAC / 30 VDC\n• Terminals: COM, NO, NC screw terminals\n• Isolation: Optocoupler with status LED\n\n[Inventory Reference]\n• Material ID: EWS-SE-016"
   },
   {
     "id": 149,
@@ -2605,8 +2605,8 @@ export const INITIAL_PRODUCTS = [
       "/products/149-buzzer/3.jpg",
       "/products/149-buzzer/4.jpg"
     ],
-    "description": "Audio alert device.",
-    "specs": "Material ID: IOT-ACT-00010\nCategory: Actuators\nUnit: pcs"
+    "description": "Audio alert device.. Built for robotics, automated control systems, and embedded hardware actuation projects.",
+    "specs": "[Actuator Specifications]\n• Category: Actuators\n• Application: Robotics, Automation & Control\n• Material ID: IOT-ACT-00010\n• Category: Actuators\n• Unit: pcs"
   },
   {
     "id": 150,
@@ -2623,8 +2623,8 @@ export const INITIAL_PRODUCTS = [
       "/products/150-tds-sensor/3.jpg",
       "/products/150-tds-sensor/4.jpg"
     ],
-    "description": "Measures dissolved solids in water.",
-    "specs": "Material ID: IOT-SEN-00042\nCategory: Sensors\nUnit: pcs"
+    "description": "Measures dissolved solids in water.. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00042\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 151,
@@ -2641,8 +2641,8 @@ export const INITIAL_PRODUCTS = [
       "/products/151-wire-stripper/3.jpg",
       "/products/151-wire-stripper/4.jpg"
     ],
-    "description": "Tool for removing wire insulation.",
-    "specs": "Material ID: IOT-TOO-00008\nCategory: Tools\nUnit: pcs"
+    "description": "Tool for removing wire insulation.. Essential workbench tool for electronics assembly, PCB prototyping, testing, and hardware maintenance.",
+    "specs": "[Workbench Specifications]\n• Category: Tools\n• Material ID: IOT-TOO-00008\n• Category: Tools\n• Unit: pcs"
   },
   {
     "id": 152,
@@ -2659,8 +2659,8 @@ export const INITIAL_PRODUCTS = [
       "/products/152-plair/3.png",
       "/products/152-plair/4.jpg"
     ],
-    "description": "Tool for gripping and cutting wires.",
-    "specs": "Material ID: IOT-TOO-00009\nCategory: Tools\nUnit: pcs"
+    "description": "Tool for gripping and cutting wires.. Essential workbench tool for electronics assembly, PCB prototyping, testing, and hardware maintenance.",
+    "specs": "[Workbench Specifications]\n• Category: Tools\n• Material ID: IOT-TOO-00009\n• Category: Tools\n• Unit: pcs"
   },
   {
     "id": 153,
@@ -2677,8 +2677,8 @@ export const INITIAL_PRODUCTS = [
       "/products/153-screwdriver-set/3.png",
       "/products/153-screwdriver-set/4.jpg"
     ],
-    "description": "Tools for fastening screws.",
-    "specs": "Material ID: IOT-TOO-00010\nCategory: Tools\nUnit: pcs"
+    "description": "Tools for fastening screws.. Essential workbench tool for electronics assembly, PCB prototyping, testing, and hardware maintenance.",
+    "specs": "[Workbench Specifications]\n• Category: Tools\n• Material ID: IOT-TOO-00010\n• Category: Tools\n• Unit: pcs"
   },
   {
     "id": 154,
@@ -2695,8 +2695,8 @@ export const INITIAL_PRODUCTS = [
       "/products/154-soldring-stand/3.jpg",
       "/products/154-soldring-stand/4.jpg"
     ],
-    "description": "Holder for soldering iron.",
-    "specs": "Material ID: IOT-TOO-00011\nCategory: Tools\nUnit: pcs"
+    "description": "Holder for soldering iron.. Essential workbench tool for electronics assembly, PCB prototyping, testing, and hardware maintenance.",
+    "specs": "[Workbench Specifications]\n• Category: Tools\n• Material ID: IOT-TOO-00011\n• Category: Tools\n• Unit: pcs"
   },
   {
     "id": 155,
@@ -2713,8 +2713,8 @@ export const INITIAL_PRODUCTS = [
       "/products/155-glue-stick/3.jpg",
       "/products/155-glue-stick/4.png"
     ],
-    "description": "Adhesive stick for glue gun.",
-    "specs": "Material ID: IOT-TOO-00012\nCategory: Tools\nUnit: pcs"
+    "description": "Adhesive stick for glue gun.. Essential workbench tool for electronics assembly, PCB prototyping, testing, and hardware maintenance.",
+    "specs": "[Workbench Specifications]\n• Category: Tools\n• Material ID: IOT-TOO-00012\n• Category: Tools\n• Unit: pcs"
   },
   {
     "id": 156,
@@ -2731,8 +2731,8 @@ export const INITIAL_PRODUCTS = [
       "/products/156-wire-cutter/3.png",
       "/products/156-wire-cutter/4.jpg"
     ],
-    "description": "Tool for cutting wires.",
-    "specs": "Material ID: IOT-TOO-00013\nCategory: Tools\nUnit: pcs"
+    "description": "Tool for cutting wires.. Essential workbench tool for electronics assembly, PCB prototyping, testing, and hardware maintenance.",
+    "specs": "[Workbench Specifications]\n• Category: Tools\n• Material ID: IOT-TOO-00013\n• Category: Tools\n• Unit: pcs"
   },
   {
     "id": 157,
@@ -2749,8 +2749,8 @@ export const INITIAL_PRODUCTS = [
       "/products/157-weight-meter/3.jpg",
       "/products/157-weight-meter/4.jpg"
     ],
-    "description": "Device for measuring weight.",
-    "specs": "Material ID: IOT-TOO-00014\nCategory: Tools\nUnit: pcs"
+    "description": "Device for measuring weight.. Essential workbench tool for electronics assembly, PCB prototyping, testing, and hardware maintenance.",
+    "specs": "[Workbench Specifications]\n• Category: Tools\n• Material ID: IOT-TOO-00014\n• Category: Tools\n• Unit: pcs"
   },
   {
     "id": 158,
@@ -2767,8 +2767,8 @@ export const INITIAL_PRODUCTS = [
       "/products/158-gps-antenna/3.jpg",
       "/products/158-gps-antenna/4.png"
     ],
-    "description": "Antenna for GPS signal reception.",
-    "specs": "Material ID: IOT-ACC-00018\nCategory: Accessories\nUnit: pcs"
+    "description": "Active external ceramic patch GPS antenna with low-noise amplifier (LNA) and coaxial cable for strong satellite signal reception in indoor or enclosed installations.",
+    "specs": "[RF Specifications]\n• Center Frequency: 1575.42 MHz (GPS L1)\n• Gain: ~28 dBi (with LNA)\n• Supply Voltage: 3.0 V – 5.0 V DC\n• Connector: SMA / U.FL (IPEX)\n\n[Inventory Reference]\n• Material ID: IOT-ACC-00018"
   },
   {
     "id": 159,
@@ -2785,8 +2785,8 @@ export const INITIAL_PRODUCTS = [
       "/products/159-desolder-wire/3.jpg",
       "/products/159-desolder-wire/4.png"
     ],
-    "description": "Removes excess solder from circuits.",
-    "specs": "Material ID: IOT-TOO-00015\nCategory: Tools\nUnit: pcs"
+    "description": "Removes excess solder from circuits.. Essential workbench tool for electronics assembly, PCB prototyping, testing, and hardware maintenance.",
+    "specs": "[Workbench Specifications]\n• Category: Tools\n• Material ID: IOT-TOO-00015\n• Category: Tools\n• Unit: pcs"
   },
   {
     "id": 160,
@@ -2803,8 +2803,8 @@ export const INITIAL_PRODUCTS = [
       "/products/160-raspberry-pi-ad-da-extension-board/3.jpg",
       "/products/160-raspberry-pi-ad-da-extension-board/4.jpg"
     ],
-    "description": "Analog input/output expansion board.",
-    "specs": "Material ID: IOT-ACC-00019\nCategory: Accessories\nUnit: pcs"
+    "description": "Analog input/output expansion board.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00019\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 161,
@@ -2821,8 +2821,8 @@ export const INITIAL_PRODUCTS = [
       "/products/161-raspberry-pi3-camera/3.png",
       "/products/161-raspberry-pi3-camera/4.png"
     ],
-    "description": "Camera module for Raspberry Pi.",
-    "specs": "Material ID: IOT-ACC-00020\nCategory: Accessories\nUnit: pcs"
+    "description": "Camera module for Raspberry Pi.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00020\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 162,
@@ -2839,8 +2839,8 @@ export const INITIAL_PRODUCTS = [
       "/products/162-ip67-box/3.jpg",
       "/products/162-ip67-box/4.jpg"
     ],
-    "description": "Waterproof and dustproof enclosure.",
-    "specs": "Material ID: IOT-ACC-00021\nCategory: Accessories\nUnit: pcs"
+    "description": "Waterproof and dustproof enclosure.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00021\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 163,
@@ -2857,8 +2857,8 @@ export const INITIAL_PRODUCTS = [
       "/products/163-male-header/3.jpg",
       "/products/163-male-header/4.jpg"
     ],
-    "description": "Pin connector for PCBs.",
-    "specs": "Material ID: IOT-ACC-00022\nCategory: Accessories\nUnit: pcs"
+    "description": "Pin connector for PCBs.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00022\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 164,
@@ -2875,8 +2875,8 @@ export const INITIAL_PRODUCTS = [
       "/products/164-female-header/3.jpg",
       "/products/164-female-header/4.jpg"
     ],
-    "description": "Socket connector for PCBs.",
-    "specs": "Material ID: IOT-ACC-00023\nCategory: Accessories\nUnit: pcs"
+    "description": "Socket connector for PCBs.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00023\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 165,
@@ -2893,8 +2893,8 @@ export const INITIAL_PRODUCTS = [
       "/products/165-arduino-uno/3.jpg",
       "/products/165-arduino-uno/4.jpg"
     ],
-    "description": "Popular microcontroller development board.",
-    "specs": "Material ID: IOT-MCU-00013\nCategory: Microcontrollers\nUnit: pcs"
+    "description": "The Arduino Uno is the classic ATmega328P-based microcontroller development board, ideal for learning embedded programming, rapid prototyping, and controlling sensors and actuators.",
+    "specs": "[ATmega328P Specifications]\n• Operating Voltage: 5 V (7–12 V recommended input)\n• Digital I/O: 14 pins (6 PWM)\n• Analog Inputs: 6 pins (10-bit ADC)\n• Memory: 32 KB Flash, 2 KB SRAM, 1 KB EEPROM\n• Clock Speed: 16 MHz\n\n[Inventory Reference]\n• Material ID: IOT-MCU-00013"
   },
   {
     "id": 166,
@@ -2911,8 +2911,8 @@ export const INITIAL_PRODUCTS = [
       "/products/166-4-channel-relay/3.jpg",
       "/products/166-4-channel-relay/4.jpg"
     ],
-    "description": "Four-channel switching module.",
-    "specs": "Material ID: IOT-ACT-00011\nCategory: Actuators\nUnit: pcs"
+    "description": "Optocoupler-isolated 5 V relay switching module designed to safely control high-voltage AC or DC appliances from 3.3 V/5 V microcontrollers.",
+    "specs": "[Relay Specifications]\n• Coil Voltage: 5 V DC\n• Contact Rating: 10 A @ 250 VAC / 30 VDC\n• Terminals: COM, NO, NC screw terminals\n• Isolation: Optocoupler with status LED\n\n[Inventory Reference]\n• Material ID: IOT-ACT-00011"
   },
   {
     "id": 167,
@@ -2929,8 +2929,8 @@ export const INITIAL_PRODUCTS = [
       "/products/167-servo-motor/3.jpg",
       "/products/167-servo-motor/4.jpg"
     ],
-    "description": "Motor with precise position control.",
-    "specs": "Material ID: IOT-ACT-00012\nCategory: Actuators\nUnit: pcs"
+    "description": "Motor with precise position control.. Built for robotics, automated control systems, and embedded hardware actuation projects.",
+    "specs": "[Actuator Specifications]\n• Category: Actuators\n• Application: Robotics, Automation & Control\n• Material ID: IOT-ACT-00012\n• Category: Actuators\n• Unit: pcs"
   },
   {
     "id": 168,
@@ -2947,8 +2947,8 @@ export const INITIAL_PRODUCTS = [
       "/products/168-dc-pump/3.jpg",
       "/products/168-dc-pump/4.jpg"
     ],
-    "description": "Pump powered by DC voltage.",
-    "specs": "Material ID: IOT-ACT-00013\nCategory: Actuators\nUnit: pcs"
+    "description": "Pump powered by DC voltage.. Built for robotics, automated control systems, and embedded hardware actuation projects.",
+    "specs": "[Actuator Specifications]\n• Category: Actuators\n• Application: Robotics, Automation & Control\n• Material ID: IOT-ACT-00013\n• Category: Actuators\n• Unit: pcs"
   },
   {
     "id": 169,
@@ -2965,8 +2965,8 @@ export const INITIAL_PRODUCTS = [
       "/products/169-dc-motor/3.jpg",
       "/products/169-dc-motor/4.jpg"
     ],
-    "description": "Electric motor powered by DC supply.",
-    "specs": "Material ID: IOT-ACT-00014\nCategory: Actuators\nUnit: pcs"
+    "description": "Electric motor powered by DC supply.. Built for robotics, automated control systems, and embedded hardware actuation projects.",
+    "specs": "[Actuator Specifications]\n• Category: Actuators\n• Application: Robotics, Automation & Control\n• Material ID: IOT-ACT-00014\n• Category: Actuators\n• Unit: pcs"
   },
   {
     "id": 170,
@@ -2983,8 +2983,8 @@ export const INITIAL_PRODUCTS = [
       "/products/170-bo-gear-motor/3.jpg",
       "/products/170-bo-gear-motor/4.jpg"
     ],
-    "description": "DC motor with gearbox.",
-    "specs": "Material ID: IOT-ACT-00015\nCategory: Actuators\nUnit: pcs"
+    "description": "DC motor with gearbox.. Built for robotics, automated control systems, and embedded hardware actuation projects.",
+    "specs": "[Actuator Specifications]\n• Category: Actuators\n• Application: Robotics, Automation & Control\n• Material ID: IOT-ACT-00015\n• Category: Actuators\n• Unit: pcs"
   },
   {
     "id": 171,
@@ -3001,8 +3001,8 @@ export const INITIAL_PRODUCTS = [
       "/products/171-stepper-motor/3.png",
       "/products/171-stepper-motor/4.jpg"
     ],
-    "description": "Motor with precise step movement.",
-    "specs": "Material ID: EWS-SE-009\nCategory: Actuators\nUnit: pcs"
+    "description": "Motor with precise step movement.. Built for robotics, automated control systems, and embedded hardware actuation projects.",
+    "specs": "[Actuator Specifications]\n• Category: Actuators\n• Application: Robotics, Automation & Control\n• Material ID: EWS-SE-009\n• Category: Actuators\n• Unit: pcs"
   },
   {
     "id": 172,
@@ -3019,8 +3019,8 @@ export const INITIAL_PRODUCTS = [
       "/products/172-zmpt-voltage-sensor/3.jpg",
       "/products/172-zmpt-voltage-sensor/4.jpg"
     ],
-    "description": "AC voltage measurement sensor.",
-    "specs": "Material ID: IOT-SEN-00043\nCategory: Sensors\nUnit: pcs"
+    "description": "ZMPT101B single-phase AC voltage sensor module with onboard precision voltage transformer and op-amp conditioning for safe mains voltage measurement.",
+    "specs": "[Sensor Specifications]\n• Input Range: Up to 250 V AC\n• Supply Voltage: 5 V DC\n• Output: Analog sine wave centered at VCC/2\n• Isolation: High-dielectric voltage transformer\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00043"
   },
   {
     "id": 173,
@@ -3037,8 +3037,8 @@ export const INITIAL_PRODUCTS = [
       "/products/173-current-sensor/3.jpg",
       "/products/173-current-sensor/4.jpg"
     ],
-    "description": "Measures electrical current.",
-    "specs": "Material ID: IOT-SEN-00044\nCategory: Sensors\nUnit: pcs"
+    "description": "Hall-effect linear current sensor module for non-invasive AC and DC current measurement in power monitoring, motor protection, and solar telemetry.",
+    "specs": "[Sensor Specifications]\n• Supply Voltage: 5 V DC\n• Sensing Principle: Hall-effect isolated current path\n• Output: Analog voltage proportional to current\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00044"
   },
   {
     "id": 174,
@@ -3055,8 +3055,8 @@ export const INITIAL_PRODUCTS = [
       "/products/174-flame-sensor/3.jpg",
       "/products/174-flame-sensor/4.jpg"
     ],
-    "description": "Detects fire or flames.",
-    "specs": "Material ID: IOT-SEN-00045\nCategory: Sensors\nUnit: pcs"
+    "description": "Detects fire or flames.. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00045\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 175,
@@ -3073,8 +3073,8 @@ export const INITIAL_PRODUCTS = [
       "/products/175-ir-sensor/3.png",
       "/products/175-ir-sensor/4.jpg"
     ],
-    "description": "Detects objects using infrared light.",
-    "specs": "Material ID: IOT-SEN-00046\nCategory: Sensors\nUnit: pcs"
+    "description": "Detects objects using infrared light.. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00046\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 176,
@@ -3091,8 +3091,8 @@ export const INITIAL_PRODUCTS = [
       "/products/176-lm2596-module/3.jpg",
       "/products/176-lm2596-module/4.jpg"
     ],
-    "description": "Adjustable DC voltage regulator.",
-    "specs": "Material ID: IOT-SEN-00047\nCategory: Sensors\nUnit: pcs"
+    "description": "The LM2596 DC-DC Buck Converter is a high-efficiency step-down voltage regulator module capable of driving up to 3 A loads with an onboard multi-turn potentiometer for precise output adjustment.",
+    "specs": "[Power Specifications]\n• Input Voltage: 4.5 V – 40 V DC\n• Output Voltage: 1.25 V – 37 V DC (Adjustable)\n• Max Output Current: 3 A (heatsink recommended above 2 A)\n• Switching Frequency: 150 kHz | Efficiency: up to 92%\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00047"
   },
   {
     "id": 177,
@@ -3109,8 +3109,8 @@ export const INITIAL_PRODUCTS = [
       "/products/177-esp32/3.jpg",
       "/products/177-esp32/4.jpg"
     ],
-    "description": "Wi-Fi and Bluetooth microcontroller.",
-    "specs": "Material ID: IOT-MCU-00014\nCategory: Microcontrollers\nUnit: pcs"
+    "description": "The ESP32 Development Board is a versatile dual-core Wi-Fi and Bluetooth microcontroller platform widely used for IoT prototyping, wireless sensor networks, and smart automation.",
+    "specs": "[Controller Specifications]\n• Core: Dual-core Xtensa LX6 @ 240 MHz, 520 KB SRAM, 4 MB Flash\n• Wireless: Wi-Fi 802.11 b/g/n + Bluetooth 4.2 (Classic & BLE)\n• I/O: ~34 GPIOs, 12-bit ADC, DAC, I2C, SPI, UART, PWM, Touch\n• Logic & Power: 3.3 V logic, 5 V input via Micro-USB/VIN\n\n[Inventory Reference]\n• Material ID: IOT-MCU-00014"
   },
   {
     "id": 178,
@@ -3127,8 +3127,8 @@ export const INITIAL_PRODUCTS = [
       "/products/178-mpu6050/3.jpg",
       "/products/178-mpu6050/4.jpg"
     ],
-    "description": "6-axis motion sensing module.",
-    "specs": "Material ID: IOT-SEN-00048\nCategory: Sensors\nUnit: pcs"
+    "description": "The MPU-6050 is a 6-axis MotionTracking device combining a 3-axis gyroscope and a 3-axis accelerometer on a single silicon die with an onboard Digital Motion Processor (DMP).",
+    "specs": "[IMU Specifications]\n• Supply Voltage: 3.3 V – 5 V (onboard regulator)\n• Interface: I2C (Default address 0x68)\n• Gyroscope Range: ±250, ±500, ±1000, ±2000 °/s\n• Accelerometer Range: ±2g, ±4g, ±8g, ±16g\n• Resolution: 16-bit ADC per axis\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00048"
   },
   {
     "id": 179,
@@ -3145,8 +3145,8 @@ export const INITIAL_PRODUCTS = [
       "/products/179-esp8266/3.jpg",
       "/products/179-esp8266/4.png"
     ],
-    "description": "Wi-Fi enabled microcontroller module.",
-    "specs": "Material ID: IOT-MCU-00015\nCategory: Microcontrollers\nUnit: pcs"
+    "description": "The ESP8266 is a cost-effective Wi-Fi enabled microcontroller module with full TCP/IP stack support, ideal for connected IoT sensors, smart switches, and wireless telemetry.",
+    "specs": "[Controller Specifications]\n• Core: Tensilica L106 32-bit RISC @ 80/160 MHz\n• Wireless: Wi-Fi 802.11 b/g/n (2.4 GHz)\n• Operating Voltage: 3.0 V – 3.6 V (5 V on NodeMCU breakout)\n• Interfaces: UART, SPI, I2C, PWM, 10-bit ADC\n\n[Inventory Reference]\n• Material ID: IOT-MCU-00015"
   },
   {
     "id": 180,
@@ -3163,8 +3163,8 @@ export const INITIAL_PRODUCTS = [
       "/products/180-mq2-sensor/3.jpg",
       "/products/180-mq2-sensor/4.png"
     ],
-    "description": "Smoke and gas detection sensor.",
-    "specs": "Material ID: IOT-SEN-00049\nCategory: Sensors\nUnit: pcs"
+    "description": "Smoke and gas detection sensor.. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00049\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 181,
@@ -3181,8 +3181,8 @@ export const INITIAL_PRODUCTS = [
       "/products/181-mq3-sensor/3.jpg",
       "/products/181-mq3-sensor/4.jpg"
     ],
-    "description": "Alcohol detection sensor.",
-    "specs": "Material ID: IOT-SEN-00050\nCategory: Sensors\nUnit: pcs"
+    "description": "Alcohol detection sensor.. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00050\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 182,
@@ -3199,8 +3199,8 @@ export const INITIAL_PRODUCTS = [
       "/products/182-mq7-sensor/3.jpg",
       "/products/182-mq7-sensor/4.jpg"
     ],
-    "description": "Carbon monoxide detection sensor.",
-    "specs": "Material ID: IOT-SEN-00051\nCategory: Sensors\nUnit: pcs"
+    "description": "Carbon monoxide detection sensor.. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00051\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 183,
@@ -3217,8 +3217,8 @@ export const INITIAL_PRODUCTS = [
       "/products/183-touch-sensor/3.png",
       "/products/183-touch-sensor/4.jpg"
     ],
-    "description": "Detects touch input.",
-    "specs": "Material ID: IOT-SEN-00052\nCategory: Sensors\nUnit: pcs"
+    "description": "Capacitive touch sensor switch module based on the TTP223 IC, providing a reliable solid-state replacement for mechanical push buttons.",
+    "specs": "[Sensor Specifications]\n• Supply Voltage: 2.0 V – 5.5 V DC\n• Output: Digital HIGH/LOW toggle or momentary\n• Response Time: ~60 ms (fast mode)\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00052"
   },
   {
     "id": 184,
@@ -3235,8 +3235,8 @@ export const INITIAL_PRODUCTS = [
       "/products/184-buzzer-module/3.jpg",
       "/products/184-buzzer-module/4.jpg"
     ],
-    "description": "Ready-to-use sound alert module.",
-    "specs": "Material ID: IOT-ACT-00017\nCategory: Actuators\nUnit: pcs"
+    "description": "Ready-to-use sound alert module.. Built for robotics, automated control systems, and embedded hardware actuation projects.",
+    "specs": "[Actuator Specifications]\n• Category: Actuators\n• Application: Robotics, Automation & Control\n• Material ID: IOT-ACT-00017\n• Category: Actuators\n• Unit: pcs"
   },
   {
     "id": 185,
@@ -3253,8 +3253,8 @@ export const INITIAL_PRODUCTS = [
       "/products/185-buzzer-bare/3.jpg",
       "/products/185-buzzer-bare/4.jpg"
     ],
-    "description": "Basic sound generating component.",
-    "specs": "Material ID: IOT-ACT-00018\nCategory: Actuators\nUnit: pcs"
+    "description": "Basic sound generating component.. Built for robotics, automated control systems, and embedded hardware actuation projects.",
+    "specs": "[Actuator Specifications]\n• Category: Actuators\n• Application: Robotics, Automation & Control\n• Material ID: IOT-ACT-00018\n• Category: Actuators\n• Unit: pcs"
   },
   {
     "id": 186,
@@ -3271,8 +3271,8 @@ export const INITIAL_PRODUCTS = [
       "/products/186-soil-sensor/3.jpg",
       "/products/186-soil-sensor/4.jpg"
     ],
-    "description": "Measures soil moisture level.",
-    "specs": "Material ID: IOT-SEN-00053\nCategory: Sensors\nUnit: pcs"
+    "description": "Measures soil moisture level.. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00053\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 187,
@@ -3289,8 +3289,8 @@ export const INITIAL_PRODUCTS = [
       "/products/187-pir-sensor/3.jpg",
       "/products/187-pir-sensor/4.jpg"
     ],
-    "description": "Detects human motion.",
-    "specs": "Material ID: IOT-SEN-00054\nCategory: Sensors\nUnit: pcs"
+    "description": "Detects human motion.. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00054\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 188,
@@ -3307,8 +3307,8 @@ export const INITIAL_PRODUCTS = [
       "/products/188-5v-relay-module/3.png",
       "/products/188-5v-relay-module/4.jpg"
     ],
-    "description": "Relay module operating at 5V.",
-    "specs": "Material ID: IOT-ACT-00019\nCategory: Actuators\nUnit: pcs"
+    "description": "Optocoupler-isolated 5 V relay switching module designed to safely control high-voltage AC or DC appliances from 3.3 V/5 V microcontrollers.",
+    "specs": "[Relay Specifications]\n• Coil Voltage: 5 V DC\n• Contact Rating: 10 A @ 250 VAC / 30 VDC\n• Terminals: COM, NO, NC screw terminals\n• Isolation: Optocoupler with status LED\n\n[Inventory Reference]\n• Material ID: IOT-ACT-00019"
   },
   {
     "id": 189,
@@ -3325,8 +3325,8 @@ export const INITIAL_PRODUCTS = [
       "/products/189-l298n-motor-driver/3.jpg",
       "/products/189-l298n-motor-driver/4.jpg"
     ],
-    "description": "Dual DC motor driver module.",
-    "specs": "Material ID: IOT-ACT-00020\nCategory: Actuators\nUnit: pcs"
+    "description": "The L298N Dual H-Bridge Motor Driver Module allows independent speed and direction control of two DC motors or one bipolar stepper motor using PWM and digital logic signals.",
+    "specs": "[Driver Specifications]\n• Driver IC: L298N Dual Full-Bridge\n• Motor Supply: 5 V – 35 V DC\n• Peak Current: 2 A per channel\n• Logic Voltage: 5 V DC (onboard 5 V regulator)\n\n[Inventory Reference]\n• Material ID: IOT-ACT-00020"
   },
   {
     "id": 190,
@@ -3343,8 +3343,8 @@ export const INITIAL_PRODUCTS = [
       "/products/190-dht11-sensor/3.jpg",
       "/products/190-dht11-sensor/4.jpg"
     ],
-    "description": "Temperature and humidity sensor.",
-    "specs": "Material ID: IOT-SEN-00055\nCategory: Sensors\nUnit: pcs"
+    "description": "Temperature and humidity sensor.. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00055\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 191,
@@ -3361,8 +3361,8 @@ export const INITIAL_PRODUCTS = [
       "/products/191-ultrasonic-sensor/3.png",
       "/products/191-ultrasonic-sensor/4.jpg"
     ],
-    "description": "Distance measurement sensor.",
-    "specs": "Material ID: IOT-SEN-00056\nCategory: Sensors\nUnit: pcs"
+    "description": "Distance measurement sensor.. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00056\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 192,
@@ -3379,8 +3379,8 @@ export const INITIAL_PRODUCTS = [
       "/products/192-sd-card-module/3.jpg",
       "/products/192-sd-card-module/4.jpg"
     ],
-    "description": "Interface for SD card storage.",
-    "specs": "Material ID: IOT-SEN-00057\nCategory: Sensors\nUnit: pcs"
+    "description": "SPI MicroSD/SD card reader and writer module with onboard 3.3 V level shifter for high-capacity data logging in IoT and sensor projects.",
+    "specs": "[Module Specifications]\n• Interface: SPI (MOSI, MISO, SCK, CS)\n• Supply Voltage: 4.5 V – 5.5 V DC (onboard 3.3 V regulator)\n• File System: FAT16 / FAT32\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00057"
   },
   {
     "id": 193,
@@ -3397,8 +3397,8 @@ export const INITIAL_PRODUCTS = [
       "/products/193-ldr-module/3.jpg",
       "/products/193-ldr-module/4.jpg"
     ],
-    "description": "Light intensity sensing module.",
-    "specs": "Material ID: IOT-SEN-00058\nCategory: Sensors\nUnit: pcs"
+    "description": "Light intensity sensing module.. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00058\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 194,
@@ -3415,8 +3415,8 @@ export const INITIAL_PRODUCTS = [
       "/products/194-keypad-4x4/3.png",
       "/products/194-keypad-4x4/4.jpg"
     ],
-    "description": "16-key matrix keypad.",
-    "specs": "Material ID: IOT-SEN-00059\nCategory: Sensors\nUnit: pcs"
+    "description": "16-key matrix keypad.. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00059\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 195,
@@ -3433,8 +3433,8 @@ export const INITIAL_PRODUCTS = [
       "/products/195-lidar-mini-speed-studio/3.jpg",
       "/products/195-lidar-mini-speed-studio/4.jpg"
     ],
-    "description": "Compact LiDAR development unit.",
-    "specs": "Material ID: IOT-SEN-00060\nCategory: Sensors\nUnit: pcs"
+    "description": "Laser-based Time-of-Flight (ToF) LiDAR distance measurement and 3D mapping sensor for autonomous navigation, obstacle avoidance, and precision ranging.",
+    "specs": "[Optical Specifications]\n• Technology: Laser Time-of-Flight (ToF)\n• Interface: UART / I2C\n• Supply Voltage: 5 V DC\n• Applications: SLAM, robotics, drone altitude hold\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00060"
   },
   {
     "id": 196,
@@ -3451,8 +3451,8 @@ export const INITIAL_PRODUCTS = [
       "/products/196-rtc8231-module/3.jpg",
       "/products/196-rtc8231-module/4.jpg"
     ],
-    "description": "Real-time clock module.",
-    "specs": "Material ID: IOT-SEN-00061\nCategory: Sensors\nUnit: pcs"
+    "description": "High-precision Real-Time Clock (RTC) module with temperature-compensated crystal oscillator and battery backup for accurate timekeeping.",
+    "specs": "[RTC Specifications]\n• Interface: I2C (Address 0x68)\n• Supply Voltage: 2.3 V – 5.5 V DC\n• Backup: CR2032 coin cell holder\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00061"
   },
   {
     "id": 197,
@@ -3467,8 +3467,8 @@ export const INITIAL_PRODUCTS = [
       "/products/197-big-lidar-v3hp/1.jpg",
       "/products/197-big-lidar-v3hp/2.png"
     ],
-    "description": "Long-range laser distance sensor.",
-    "specs": "Material ID: IOT-SEN-00062\nCategory: Sensors\nUnit: pcs"
+    "description": "Laser-based Time-of-Flight (ToF) LiDAR distance measurement and 3D mapping sensor for autonomous navigation, obstacle avoidance, and precision ranging.",
+    "specs": "[Optical Specifications]\n• Technology: Laser Time-of-Flight (ToF)\n• Interface: UART / I2C\n• Supply Voltage: 5 V DC\n• Applications: SLAM, robotics, drone altitude hold\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00062"
   },
   {
     "id": 198,
@@ -3485,8 +3485,8 @@ export const INITIAL_PRODUCTS = [
       "/products/198-bluetooth-module/3.jpg",
       "/products/198-bluetooth-module/4.jpg"
     ],
-    "description": "Wireless Bluetooth communication module.",
-    "specs": "Material ID: IOT-SEN-00063\nCategory: Sensors\nUnit: pcs"
+    "description": "Wireless Bluetooth serial transceiver module (SPP) enabling seamless wireless UART communication between microcontrollers, smartphones, and PCs.",
+    "specs": "[Wireless Specifications]\n• Protocol: Bluetooth v2.0+EDR / BLE\n• Interface: UART (TX/RX, default 9600 bps)\n• Supply Voltage: 3.6 V – 6 V DC (3.3 V logic)\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00063"
   },
   {
     "id": 199,
@@ -3503,8 +3503,8 @@ export const INITIAL_PRODUCTS = [
       "/products/199-arduino-mega/3.jpg",
       "/products/199-arduino-mega/4.jpg"
     ],
-    "description": "Microcontroller board with many I/O pins.",
-    "specs": "Material ID: IOT-MCU-00016\nCategory: Microcontrollers\nUnit: pcs"
+    "description": "The Arduino Mega 2560 is a high-pin-count microcontroller board designed for complex robotics, 3D printers, and multi-sensor automation systems requiring extensive I/O.",
+    "specs": "[ATmega2560 Specifications]\n• Operating Voltage: 5 V (7–12 V recommended input)\n• Digital I/O: 54 pins (15 PWM) | Analog Inputs: 16 pins\n• Memory: 256 KB Flash, 8 KB SRAM, 4 KB EEPROM\n• Clock Speed: 16 MHz\n\n[Inventory Reference]\n• Material ID: IOT-MCU-00016"
   },
   {
     "id": 200,
@@ -3521,8 +3521,8 @@ export const INITIAL_PRODUCTS = [
       "/products/200-bmp180-sensor/3.jpg",
       "/products/200-bmp180-sensor/4.png"
     ],
-    "description": "Pressure and altitude sensor.",
-    "specs": "Material ID: IOT-SEN-00064\nCategory: Sensors\nUnit: pcs"
+    "description": "The BMP180 is a high-precision, ultra-low-power digital barometric pressure and temperature sensor for weather stations, altitude tracking, and indoor navigation.",
+    "specs": "[Sensor Specifications]\n• Supply Voltage: 1.8 V – 3.6 V (5 V tolerant on breakout)\n• Pressure Range: 300 – 1100 hPa (+9000 m to -500 m)\n• Interface: I2C (Address 0x77)\n• Accuracy: ±0.12 hPa (~1 m altitude)\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00064"
   },
   {
     "id": 201,
@@ -3539,8 +3539,8 @@ export const INITIAL_PRODUCTS = [
       "/products/201-esp-programmer/3.jpg",
       "/products/201-esp-programmer/4.png"
     ],
-    "description": "Tool for programming ESP devices.",
-    "specs": "Material ID: IOT-ACC-00024\nCategory: Accessories\nUnit: pcs"
+    "description": "Tool for programming ESP devices.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00024\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 202,
@@ -3557,8 +3557,8 @@ export const INITIAL_PRODUCTS = [
       "/products/202-high-current-sensor/3.jpg",
       "/products/202-high-current-sensor/4.jpg"
     ],
-    "description": "Measures high electrical currents.",
-    "specs": "Material ID: IOT-SEN-00065\nCategory: Sensors\nUnit: pcs"
+    "description": "Hall-effect linear current sensor module for non-invasive AC and DC current measurement in power monitoring, motor protection, and solar telemetry.",
+    "specs": "[Sensor Specifications]\n• Supply Voltage: 5 V DC\n• Sensing Principle: Hall-effect isolated current path\n• Output: Analog voltage proportional to current\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00065"
   },
   {
     "id": 203,
@@ -3575,8 +3575,8 @@ export const INITIAL_PRODUCTS = [
       "/products/203-soil-sensor/3.jpg",
       "/products/203-soil-sensor/4.jpg"
     ],
-    "description": "Soil moisture measurement sensor.",
-    "specs": "Material ID: IOT-SEN-00066\nCategory: Sensors\nUnit: pcs"
+    "description": "Soil moisture measurement sensor.. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00066\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 204,
@@ -3593,8 +3593,8 @@ export const INITIAL_PRODUCTS = [
       "/products/204-load-cell-5kg/3.jpg",
       "/products/204-load-cell-5kg/4.jpg"
     ],
-    "description": "Measures weight up to 5 kg.",
-    "specs": "Material ID: IOT-SEN-00067\nCategory: Sensors\nUnit: pcs"
+    "description": "Measures weight up to 5 kg.. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00067\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 205,
@@ -3611,8 +3611,8 @@ export const INITIAL_PRODUCTS = [
       "/products/205-colour-sensor/3.jpg",
       "/products/205-colour-sensor/4.jpg"
     ],
-    "description": "Detects color information.",
-    "specs": "Material ID: IOT-SEN-00068\nCategory: Sensors\nUnit: pcs"
+    "description": "Detects color information.. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00068\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 206,
@@ -3629,8 +3629,8 @@ export const INITIAL_PRODUCTS = [
       "/products/206-regulator-cable/3.jpg",
       "/products/206-regulator-cable/4.jpg"
     ],
-    "description": "Cable for regulated power supply.",
-    "specs": "Material ID: IOT-ACC-00025\nCategory: Accessories\nUnit: pcs"
+    "description": "Cable for regulated power supply.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00025\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 207,
@@ -3647,8 +3647,8 @@ export const INITIAL_PRODUCTS = [
       "/products/207-max30102/3.jpg",
       "/products/207-max30102/4.jpg"
     ],
-    "description": "Heart rate and SpO2 sensor.",
-    "specs": "Material ID: IOT-SEN-00069\nCategory: Sensors\nUnit: pcs"
+    "description": "The MAX30102 is an integrated pulse oximetry and heart-rate monitor biosensor module combining red and infrared LEDs, photodetectors, and low-noise analog signal processing.",
+    "specs": "[Biosensor Specifications]\n• Supply Voltage: 1.8 V core / 3.3 V–5 V LEDs\n• Interface: I2C (Address 0x57)\n• LEDs: Red (660 nm) & IR (880 nm)\n• Applications: Heart rate & SpO2 wearable prototypes\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00069"
   },
   {
     "id": 208,
@@ -3665,8 +3665,8 @@ export const INITIAL_PRODUCTS = [
       "/products/208-jhd204a-display/3.jpg",
       "/products/208-jhd204a-display/4.jpg"
     ],
-    "description": "20x4 character LCD display.",
-    "specs": "Material ID: IOT-ACT-00021\nCategory: Actuators\nUnit: pcs"
+    "description": "Alphanumeric character LCD module with crisp LED backlight and HD44780-compatible parallel controller for displaying sensor readouts, menus, and system status.",
+    "specs": "[LCD Specifications]\n• Controller: HD44780 compatible\n• Supply Voltage: 5 V DC\n• Interface: 4-bit / 8-bit Parallel (or I2C with backpack)\n• Backlight: Blue/Yellow-Green LED\n\n[Inventory Reference]\n• Material ID: IOT-ACT-00021"
   },
   {
     "id": 209,
@@ -3683,8 +3683,8 @@ export const INITIAL_PRODUCTS = [
       "/products/209-16x2-display/3.png",
       "/products/209-16x2-display/4.png"
     ],
-    "description": "16x2 character LCD display.",
-    "specs": "Material ID: IOT-ACT-00022\nCategory: Actuators\nUnit: pcs"
+    "description": "Alphanumeric character LCD module with crisp LED backlight and HD44780-compatible parallel controller for displaying sensor readouts, menus, and system status.",
+    "specs": "[LCD Specifications]\n• Controller: HD44780 compatible\n• Supply Voltage: 5 V DC\n• Interface: 4-bit / 8-bit Parallel (or I2C with backpack)\n• Backlight: Blue/Yellow-Green LED\n\n[Inventory Reference]\n• Material ID: IOT-ACT-00022"
   },
   {
     "id": 210,
@@ -3701,8 +3701,8 @@ export const INITIAL_PRODUCTS = [
       "/products/210-esp8266-chip/3.jpg",
       "/products/210-esp8266-chip/4.jpg"
     ],
-    "description": "Wi-Fi communication IC.",
-    "specs": "Material ID: IOT-MCU-00017\nCategory: Microcontrollers\nUnit: pcs"
+    "description": "The ESP8266 is a cost-effective Wi-Fi enabled microcontroller module with full TCP/IP stack support, ideal for connected IoT sensors, smart switches, and wireless telemetry.",
+    "specs": "[Controller Specifications]\n• Core: Tensilica L106 32-bit RISC @ 80/160 MHz\n• Wireless: Wi-Fi 802.11 b/g/n (2.4 GHz)\n• Operating Voltage: 3.0 V – 3.6 V (5 V on NodeMCU breakout)\n• Interfaces: UART, SPI, I2C, PWM, 10-bit ADC\n\n[Inventory Reference]\n• Material ID: IOT-MCU-00017"
   },
   {
     "id": 211,
@@ -3719,8 +3719,8 @@ export const INITIAL_PRODUCTS = [
       "/products/211-ethernet-module/3.jpg",
       "/products/211-ethernet-module/4.jpg"
     ],
-    "description": "Enables wired network connectivity.",
-    "specs": "Material ID: IOT-ACC-00026\nCategory: Accessories\nUnit: pcs"
+    "description": "Enables wired network connectivity.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00026\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 212,
@@ -3737,8 +3737,8 @@ export const INITIAL_PRODUCTS = [
       "/products/212-gps-module/3.jpg",
       "/products/212-gps-module/4.png"
     ],
-    "description": "Provides location and navigation data.",
-    "specs": "Material ID: IOT-SEN-00070\nCategory: Sensors\nUnit: pcs"
+    "description": "The NEO-6M GPS Module is a high-sensitivity satellite navigation receiver featuring a ceramic patch antenna and EEPROM for configuration storage, delivering accurate latitude, longitude, altitude, and UTC time.",
+    "specs": "[GPS Specifications]\n• Receiver: u-blox NEO-6M, 50 channels\n• Supply Voltage: 3.3 V – 5 V DC\n• Interface: UART (Default Baud Rate: 9600 bps)\n• Update Rate: 1 Hz (up to 5 Hz)\n• Position Accuracy: ~2.5 m CEP\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00070"
   },
   {
     "id": 213,
@@ -3755,8 +3755,8 @@ export const INITIAL_PRODUCTS = [
       "/products/213-rs232-to-ttl-converter/3.png",
       "/products/213-rs232-to-ttl-converter/4.jpg"
     ],
-    "description": "Converts RS232 signals to TTL levels.",
-    "specs": "Material ID: IOT-ACC-00027\nCategory: Accessories\nUnit: pcs"
+    "description": "Converts RS232 signals to TTL levels.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00027\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 214,
@@ -3773,8 +3773,8 @@ export const INITIAL_PRODUCTS = [
       "/products/214-rfid-module/3.jpg",
       "/products/214-rfid-module/4.jpg"
     ],
-    "description": "Reads and identifies RFID tags.",
-    "specs": "Material ID: IOT-SEN-00071\nCategory: Sensors\nUnit: pcs"
+    "description": "13.56 MHz contactless RFID reader/writer or smart tag for access control, attendance systems, and asset tracking.",
+    "specs": "[RFID Specifications]\n• Frequency: 13.56 MHz (ISO/IEC 14443 A)\n• Interface: SPI / I2C / UART (for reader)\n• Read Range: ~2 – 5 cm\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00071"
   },
   {
     "id": 215,
@@ -3791,8 +3791,8 @@ export const INITIAL_PRODUCTS = [
       "/products/215-arduino-uno-r4/3.png",
       "/products/215-arduino-uno-r4/4.jpg"
     ],
-    "description": "A 32-bit microcontroller board for IoT and embedded applications.",
-    "specs": "Material ID: IOT-MCU-00018\nCategory: Microcontrollers\nUnit: pcs"
+    "description": "The Arduino UNO R4 is a 32-bit Arm Cortex-M4 microcontroller board powered by the Renesas RA4M1, offering 14-bit ADC, 12-bit DAC, CAN bus, and increased memory while preserving classic UNO shield compatibility.",
+    "specs": "[Renesas RA4M1 Specifications]\n• Core: 32-bit Arm Cortex-M4 @ 48 MHz\n• Memory: 256 KB Flash, 32 KB SRAM, 8 KB EEPROM\n• Operating Voltage: 5 V (6–24 V VIN)\n• I/O: 14 Digital I/O, 6 Analog (14-bit ADC), 12-bit DAC, UART, SPI, I2C, CAN\n\n[Inventory Reference]\n• Material ID: IOT-MCU-00018"
   },
   {
     "id": 216,
@@ -3809,8 +3809,8 @@ export const INITIAL_PRODUCTS = [
       "/products/216-touch-screen-tff-display/3.jpg",
       "/products/216-touch-screen-tff-display/4.jpg"
     ],
-    "description": "A color display with touch input for interactive device control and data visualization.",
-    "specs": "Material ID: IOT-DIS-00001\nCategory: Displays\nUnit: pcs"
+    "description": "Color TFT LCD touchscreen display module for interactive graphical user interfaces, real-time sensor dashboards, and embedded control panels.",
+    "specs": "[Display Specifications]\n• Interface: SPI / 8-bit Parallel + Touch (XPT2046/Capacitive)\n• Supply Voltage: 3.3 V – 5 V DC\n• Color Depth: 16-bit RGB (65K colors)\n\n[Inventory Reference]\n• Material ID: IOT-DIS-00001"
   },
   {
     "id": 217,
@@ -3827,8 +3827,8 @@ export const INITIAL_PRODUCTS = [
       "/products/217-nrfl01-rf-antenna-module/3.jpg",
       "/products/217-nrfl01-rf-antenna-module/4.png"
     ],
-    "description": "A 2.4 GHz wireless communication module for short-range data transmission.",
-    "specs": "Material ID: IOT-SEN-00072\nCategory: Sensors\nUnit: pcs"
+    "description": "2.4 GHz RF wireless transceiver module with integrated antenna for low-power, short-range wireless data links between microcontrollers.",
+    "specs": "[RF Specifications]\n• Frequency: 2.4 GHz ISM band\n• Data Rate: 250 kbps, 1 Mbps, 2 Mbps\n• Interface: SPI | Supply Voltage: 1.9 V – 3.6 V (3.3 V nominal)\n\n[Inventory Reference]\n• Material ID: IOT-SEN-00072"
   },
   {
     "id": 218,
@@ -3843,8 +3843,8 @@ export const INITIAL_PRODUCTS = [
       "/products/218-tea5767-stereo-fm-radio-module/1.png",
       "/products/218-tea5767-stereo-fm-radio-module/2.jpg"
     ],
-    "description": "A compact module for receiving stereo FM radio signals.",
-    "specs": "Material ID: IOT-SEN-00073\nCategory: Sensors\nUnit: pcs"
+    "description": "A compact module for receiving stereo FM radio signals.. Engineered for reliable integration with Arduino, ESP32, and Raspberry Pi prototyping platforms in academic, industrial, and smart IoT monitoring applications.",
+    "specs": "[General Specifications]\n• Category: Sensors\n• Compatibility: Arduino, ESP32, Raspberry Pi\n• Operating Voltage: 3.3 V – 5 V DC (typical)\n• Material ID: IOT-SEN-00073\n• Category: Sensors\n• Unit: pcs"
   },
   {
     "id": 219,
@@ -3861,8 +3861,8 @@ export const INITIAL_PRODUCTS = [
       "/products/219-esp-32-c5/3.jpg",
       "/products/219-esp-32-c5/4.jpg"
     ],
-    "description": "A low-power microcontroller with Wi-Fi 6 and Bluetooth 5.2 connectivity for IoT applications.",
-    "specs": "Material ID: IOT-MCU-00019\nCategory: Microcontrollers\nUnit: pcs"
+    "description": "Compact RISC-V based low-power microcontroller development board with integrated Wi-Fi and Bluetooth LE, designed for energy-efficient IoT nodes, smart home devices, and wearable electronics.",
+    "specs": "[Processor & Wireless]\n• Architecture: 32-bit RISC-V single-core @ 160 MHz\n• Wireless: 2.4 GHz Wi-Fi 802.11 b/g/n + Bluetooth 5.0 LE\n• Memory: 400 KB SRAM, 4 MB Flash\n• Interfaces: GPIO, SPI, I2C, UART, PWM, 12-bit ADC\n• Operating Voltage: 3.3 V logic (5 V USB-C/Micro-USB input)\n\n[Inventory Reference]\n• Material ID: IOT-MCU-00019"
   },
   {
     "id": 220,
@@ -3876,8 +3876,8 @@ export const INITIAL_PRODUCTS = [
     "images": [
       "/products/220-4tb-harddisk-ssd/1.jpg"
     ],
-    "description": "A high-capacity solid-state drive for fast and reliable data storage.",
-    "specs": "Material ID: IOT-DEV-00010\nCategory: Devices\nUnit: pcs"
+    "description": "A high-capacity solid-state drive for fast and reliable data storage.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Devices\n• Material ID: IOT-DEV-00010\n• Category: Devices\n• Unit: pcs"
   },
   {
     "id": 221,
@@ -3894,8 +3894,8 @@ export const INITIAL_PRODUCTS = [
       "/products/221-e88-pro-drone/3.jpg",
       "/products/221-e88-pro-drone/4.jpg"
     ],
-    "description": "Compact, foldable drone with an HD camera for easy aerial photography.",
-    "specs": "Material ID: IOT-DEV-00011\nCategory: Devices\nUnit: pcs"
+    "description": "Compact, foldable drone with an HD camera for easy aerial photography.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Devices\n• Material ID: IOT-DEV-00011\n• Category: Devices\n• Unit: pcs"
   },
   {
     "id": 222,
@@ -3912,8 +3912,8 @@ export const INITIAL_PRODUCTS = [
       "/products/222-drone-quadcopter-450-frame/3.png",
       "/products/222-drone-quadcopter-450-frame/4.jpg"
     ],
-    "description": "Lightweight and durable frame for DIY drone builds.",
-    "specs": "Material ID: IOT-DEV-00012\nCategory: Devices\nUnit: pcs"
+    "description": "Lightweight and durable frame for DIY drone builds.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Devices\n• Material ID: IOT-DEV-00012\n• Category: Devices\n• Unit: pcs"
   },
   {
     "id": 223,
@@ -3929,8 +3929,8 @@ export const INITIAL_PRODUCTS = [
       "/products/223-taparia-1408-long-needle-nose-mini-plier/2.jpg",
       "/products/223-taparia-1408-long-needle-nose-mini-plier/3.png"
     ],
-    "description": "The Taparia 1408 Mini Plier is a precision tool for gripping, bending, and cutting small wires.",
-    "specs": "Material ID: IOT-TOO-00016\nCategory: Tools\nUnit: pcs"
+    "description": "The Taparia 1408 Mini Plier is a precision tool for gripping, bending, and cutting small wires.. Essential workbench tool for electronics assembly, PCB prototyping, testing, and hardware maintenance.",
+    "specs": "[Workbench Specifications]\n• Category: Tools\n• Material ID: IOT-TOO-00016\n• Category: Tools\n• Unit: pcs"
   },
   {
     "id": 224,
@@ -3944,8 +3944,8 @@ export const INITIAL_PRODUCTS = [
     "images": [
       "/products/224-esp32-wroom-32u/1.jpg"
     ],
-    "description": "ESP32-WROOM-32U is a Wi-Fi and Bluetooth-enabled microcontroller module with an external antenna connector.",
-    "specs": "Material ID: IOT-MCU-00020\nCategory: Microcontrollers\nUnit: pcs"
+    "description": "The ESP32-WROOM-32U is a powerful generic Wi-Fi + BT + BLE MCU module featuring a U.FL (IPEX) external antenna connector for extended wireless range in metal enclosures or industrial IoT deployments.",
+    "specs": "[Module Specifications]\n• Core: Dual-core Xtensa LX6 @ 240 MHz\n• Antenna: External U.FL / IPEX connector\n• Flash: 4 MB SPI Flash\n• Wireless: Wi-Fi 802.11 b/g/n + Bluetooth 4.2 BR/EDR & BLE\n• Operating Voltage: 3.0 V – 3.6 V DC\n\n[Inventory Reference]\n• Material ID: IOT-MCU-00020"
   },
   {
     "id": 225,
@@ -3959,8 +3959,8 @@ export const INITIAL_PRODUCTS = [
     "images": [
       "/products/225-ams1117-3-3v/1.jpg"
     ],
-    "description": "AMS1117-3.3V is a voltage regulator that provides a stable 3.3V output from a higher input voltage.",
-    "specs": "Material ID: IOT-DEV-00013\nCategory: Devices\nUnit: pcs"
+    "description": "The AMS1117-3.3 is a low-dropout (LDO) linear voltage regulator providing a stable 3.3 V output for microcontrollers, RF modules, and 3.3 V logic circuits.",
+    "specs": "[Regulator Specifications]\n• Output Voltage: 3.3 V Fixed\n• Max Input Voltage: 15 V DC\n• Output Current: Up to 1 A (800 mA continuous)\n\n[Inventory Reference]\n• Material ID: IOT-DEV-00013"
   },
   {
     "id": 226,
@@ -3977,8 +3977,8 @@ export const INITIAL_PRODUCTS = [
       "/products/226-type-c-smd-usb-connectors-rohs/3.jpg",
       "/products/226-type-c-smd-usb-connectors-rohs/4.jpg"
     ],
-    "description": "Type-C SMD USB Connector is a compact, surface-mount USB connector for power supply and data transfer.",
-    "specs": "Material ID: IOT-ACC-00028\nCategory: Accessories\nUnit: pcs"
+    "description": "Type-C SMD USB Connector is a compact, surface-mount USB connector for power supply and data transfer.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00028\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 227,
@@ -3995,8 +3995,8 @@ export const INITIAL_PRODUCTS = [
       "/products/227-ch340g-soic16-usb-to-serial-ttl/3.jpg",
       "/products/227-ch340g-soic16-usb-to-serial-ttl/4.jpg"
     ],
-    "description": "CH340G SOIC16 is a USB-to-Serial communication converter IC.",
-    "specs": "Material ID: IOT-DEV-00014\nCategory: Devices\nUnit: pcs"
+    "description": "The CH340G SOIC-16 is a reliable USB-to-Serial (UART/TTL) bridge IC widely used for programming Arduino, ESP8266, and ESP32 boards.",
+    "specs": "[IC Specifications]\n• Package: SOIC-16\n• Interface: Full-speed USB 2.0 to UART\n• Baud Rate: 50 bps to 2 Mbps\n• Supply Voltage: 3.3 V / 5 V\n\n[Inventory Reference]\n• Material ID: IOT-DEV-00014"
   },
   {
     "id": 228,
@@ -4013,8 +4013,8 @@ export const INITIAL_PRODUCTS = [
       "/products/228-sma-jack-straight-pcb-mount/3.png",
       "/products/228-sma-jack-straight-pcb-mount/4.jpg"
     ],
-    "description": "SMA Jack is a PCB-mounted RF connector for antenna connections.",
-    "specs": "Material ID: IOT-ACC-00029\nCategory: Accessories\nUnit: pcs"
+    "description": "SMA Jack is a PCB-mounted RF connector for antenna connections.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00029\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 229,
@@ -4031,8 +4031,8 @@ export const INITIAL_PRODUCTS = [
       "/products/229-tact-switch-tk-063-4-pin-6-0x3-0-smd/3.jpg",
       "/products/229-tact-switch-tk-063-4-pin-6-0x3-0-smd/4.jpg"
     ],
-    "description": "Tact Switch is a compact 4-pin SMD push-button switch for circuit control.",
-    "specs": "Material ID: IOT-ACC-00030\nCategory: Accessories\nUnit: pcs"
+    "description": "Tact Switch is a compact 4-pin SMD push-button switch for circuit control.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00030\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 230,
@@ -4047,8 +4047,8 @@ export const INITIAL_PRODUCTS = [
       "/products/230-inmp441/1.jpg",
       "/products/230-inmp441/2.jpg"
     ],
-    "description": "INMP441 is a digital MEMS microphone with an I2S audio output.",
-    "specs": "Material ID: IOT-DEV-00015\nCategory: Devices\nUnit: pcs"
+    "description": "The INMP441 is a high-performance, low-power digital output omnidirectional MEMS microphone with a bottom port and standard 24-bit I2S interface.",
+    "specs": "[Audio Specifications]\n• Interface: Digital I2S (SCK, WS, SD)\n• SNR: 61 dBA | Sensitivity: -26 dBFS\n• Supply Voltage: 1.8 V – 3.3 V DC\n\n[Inventory Reference]\n• Material ID: IOT-DEV-00015"
   },
   {
     "id": 231,
@@ -4065,8 +4065,8 @@ export const INITIAL_PRODUCTS = [
       "/products/231-cjmcu-mcp4725-i2c-dac/3.jpg",
       "/products/231-cjmcu-mcp4725-i2c-dac/4.jpg"
     ],
-    "description": "CJMCU MCP4725 is a 12-bit I2C digital-to-analog converter module.",
-    "specs": "Material ID: IOT-DEV-00016\nCategory: Devices\nUnit: pcs"
+    "description": "The CJMCU MCP4725 is a single-channel 12-bit voltage-output Digital-to-Analog Converter (DAC) with integrated EEPROM and I2C interface.",
+    "specs": "[DAC Specifications]\n• Resolution: 12-bit\n• Interface: I2C (Standard, Fast, High-Speed)\n• Supply Voltage: 2.7 V – 5.5 V DC\n\n[Inventory Reference]\n• Material ID: IOT-DEV-00016"
   },
   {
     "id": 232,
@@ -4083,8 +4083,8 @@ export const INITIAL_PRODUCTS = [
       "/products/232-white-led-indication-discrete-3-35v-2-smd/3.jpg",
       "/products/232-white-led-indication-discrete-3-35v-2-smd/4.jpg"
     ],
-    "description": "White LED is a 3.35V surface-mount indicator for visual status indication.",
-    "specs": "Material ID: IOT-ACC-00031\nCategory: Accessories\nUnit: pcs"
+    "description": "White LED is a 3.35V surface-mount indicator for visual status indication.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00031\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 233,
@@ -4098,8 +4098,8 @@ export const INITIAL_PRODUCTS = [
     "images": [
       "/products/233-5-1k-1-125mw/1.jpg"
     ],
-    "description": "5.1kΩ resistor with ±1% tolerance and 125mW power rating.",
-    "specs": "Material ID: IOT-ACC-00032\nCategory: Accessories\nUnit: pcs"
+    "description": "5.1kΩ resistor with ±1% tolerance and 125mW power rating.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00032\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 234,
@@ -4113,8 +4113,8 @@ export const INITIAL_PRODUCTS = [
     "images": [
       "/products/234-330-ohm-1-250-mw/1.jpg"
     ],
-    "description": "330Ω resistor with ±1% tolerance and 250mW power rating.",
-    "specs": "Material ID: IOT-ACC-00033\nCategory: Accessories\nUnit: pcs"
+    "description": "330Ω resistor with ±1% tolerance and 250mW power rating.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00033\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 235,
@@ -4131,8 +4131,8 @@ export const INITIAL_PRODUCTS = [
       "/products/235-10k-ohm-1-0-125w-1-8w/3.jpg",
       "/products/235-10k-ohm-1-0-125w-1-8w/4.jpg"
     ],
-    "description": "10kΩ resistor with ±1% tolerance and 0.125W power rating.",
-    "specs": "Material ID: IOT-ACC-00034\nCategory: Accessories\nUnit: pcs"
+    "description": "10kΩ resistor with ±1% tolerance and 0.125W power rating.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00034\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 236,
@@ -4149,8 +4149,8 @@ export const INITIAL_PRODUCTS = [
       "/products/236-10uf-25v-capacitor-805-smd-package/3.jpg",
       "/products/236-10uf-25v-capacitor-805-smd-package/4.jpg"
     ],
-    "description": "10µF, 25V SMD capacitor in an 0805 package.",
-    "specs": "Material ID: IOT-ACC-00035\nCategory: Accessories\nUnit: pcs"
+    "description": "10µF, 25V SMD capacitor in an 0805 package.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00035\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 237,
@@ -4167,8 +4167,8 @@ export const INITIAL_PRODUCTS = [
       "/products/237-yihua-900m-soldering-iron-tip-3pcs-set-i-b-k/3.jpg",
       "/products/237-yihua-900m-soldering-iron-tip-3pcs-set-i-b-k/4.jpg"
     ],
-    "description": "Set of 3 soldering iron tips (I, B, K) for precision soldering.",
-    "specs": "Material ID: IOT-ACC-00036\nCategory: Accessories\nUnit: pcs"
+    "description": "Set of 3 soldering iron tips (I, B, K) for precision soldering.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00036\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 238,
@@ -4185,8 +4185,8 @@ export const INITIAL_PRODUCTS = [
       "/products/238-large-space-fire-and-water-resistant-lipo-bat/3.jpg",
       "/products/238-large-space-fire-and-water-resistant-lipo-bat/4.jpg"
     ],
-    "description": "Fire- and water-resistant storage bag for safe LiPo battery storage and protection.",
-    "specs": "Material ID: IOT-ACC-00037\nCategory: Accessories\nUnit: pcs"
+    "description": "Fire- and water-resistant storage bag for safe LiPo battery storage and protection.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00037\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 239,
@@ -4203,8 +4203,8 @@ export const INITIAL_PRODUCTS = [
       "/products/239-pro-range-11-1v-8000mah-30c-3s-lithium-polyme/3.jpg",
       "/products/239-pro-range-11-1v-8000mah-30c-3s-lithium-polyme/4.jpg"
     ],
-    "description": "11.1V 8000mAh 3S LiPo battery pack with a 30C discharge rate.",
-    "specs": "Material ID: IOT-POW-00011\nCategory: Power\nUnit: pcs"
+    "description": "11.1V 8000mAh 3S LiPo battery pack with a 30C discharge rate.. Designed to deliver stable, reliable power for embedded systems, robotics, and portable IoT deployments.",
+    "specs": "[Power Specifications]\n• Category: Power\n• Material ID: IOT-POW-00011\n• Category: Power\n• Unit: pcs"
   },
   {
     "id": 240,
@@ -4221,8 +4221,8 @@ export const INITIAL_PRODUCTS = [
       "/products/240-3-pin-jst-xh-2-54mm-pitch-plug-and-socket-wit/3.png",
       "/products/240-3-pin-jst-xh-2-54mm-pitch-plug-and-socket-wit/4.png"
     ],
-    "description": "3-pin JST-XH 2.54mm connector with cable for secure electrical connections.",
-    "specs": "Material ID: IOT-ACC-00038\nCategory: Accessories\nUnit: pcs"
+    "description": "3-pin JST-XH 2.54mm connector with cable for secure electrical connections.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00038\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 241,
@@ -4239,8 +4239,8 @@ export const INITIAL_PRODUCTS = [
       "/products/241-5-pin-jst-xh-2-54mm-pitch-plug-and-socket-wit/3.png",
       "/products/241-5-pin-jst-xh-2-54mm-pitch-plug-and-socket-wit/4.jpg"
     ],
-    "description": "5-pin JST-XH 2.54mm connector with cable for secure electrical connections.",
-    "specs": "Material ID: IOT-ACC-00039\nCategory: Accessories\nUnit: pcs"
+    "description": "5-pin JST-XH 2.54mm connector with cable for secure electrical connections.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00039\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 242,
@@ -4254,8 +4254,8 @@ export const INITIAL_PRODUCTS = [
     "images": [
       "/products/242-uln2003an-xblw-seven-channels-50v-500ma-dip/1.jpg"
     ],
-    "description": "ULN2003AN is a 7-channel Darlington transistor array for driving high-current loads up to 500mA.",
-    "specs": "Material ID: IOT-DEV-00017\nCategory: Devices\nUnit: pcs"
+    "description": "The ULN2003AN is a high-voltage, high-current 7-channel Darlington transistor array ideal for driving relays, stepper motors, and LEDs.",
+    "specs": "[IC Specifications]\n• Channels: 7 Darlington pairs\n• Output Voltage: Up to 50 V\n• Output Current: 500 mA per channel\n• Package: DIP-16\n\n[Inventory Reference]\n• Material ID: IOT-DEV-00017"
   },
   {
     "id": 243,
@@ -4272,8 +4272,8 @@ export const INITIAL_PRODUCTS = [
       "/products/243-5v-passive-buzzer-10-pcs/3.jpg",
       "/products/243-5v-passive-buzzer-10-pcs/4.jpg"
     ],
-    "description": "5V passive buzzer for generating sound signals and alerts.",
-    "specs": "Material ID: IOT-DEV-00018\nCategory: Devices\nUnit: pcs"
+    "description": "5V passive buzzer for generating sound signals and alerts.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Devices\n• Material ID: IOT-DEV-00018\n• Category: Devices\n• Unit: pcs"
   },
   {
     "id": 244,
@@ -4290,8 +4290,8 @@ export const INITIAL_PRODUCTS = [
       "/products/244-xy302-3-pin-screw-terminal-block-connector-3-/3.png",
       "/products/244-xy302-3-pin-screw-terminal-block-connector-3-/4.png"
     ],
-    "description": "3-pin XY302 screw terminal block for secure wire connections with 3.5mm pitch.",
-    "specs": "Material ID: IOT-ACC-00040\nCategory: Accessories\nUnit: pcs"
+    "description": "3-pin XY302 screw terminal block for secure wire connections with 3.5mm pitch.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00040\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 245,
@@ -4308,8 +4308,8 @@ export const INITIAL_PRODUCTS = [
       "/products/245-bc547-npn-dip-transistor/3.jpg",
       "/products/245-bc547-npn-dip-transistor/4.jpg"
     ],
-    "description": "BC547 is a general-purpose NPN transistor for switching and amplification applications.",
-    "specs": "Material ID: IOT-DEV-00019\nCategory: Devices\nUnit: pcs"
+    "description": "The BC547 is a general-purpose NPN bipolar junction transistor (BJT) in a TO-92 package, widely used for low-power switching and signal amplification.",
+    "specs": "[Transistor Specifications]\n• Type: NPN BJT | Package: TO-92\n• Collector-Emitter Voltage (Vceo): 45 V\n• Continuous Collector Current (Ic): 100 mA\n\n[Inventory Reference]\n• Material ID: IOT-DEV-00019"
   },
   {
     "id": 246,
@@ -4326,8 +4326,8 @@ export const INITIAL_PRODUCTS = [
       "/products/246-5mm-green-dip-led/3.jpg",
       "/products/246-5mm-green-dip-led/4.jpg"
     ],
-    "description": "5mm green DIP LED for visual indication and status signaling.",
-    "specs": "Material ID: IOT-ACC-00041\nCategory: Accessories\nUnit: pcs"
+    "description": "5mm green DIP LED for visual indication and status signaling.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00041\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 247,
@@ -4344,8 +4344,8 @@ export const INITIAL_PRODUCTS = [
       "/products/247-rm065-102-1k-bochen-25-100mw-1k-plugin-potent/3.png",
       "/products/247-rm065-102-1k-bochen-25-100mw-1k-plugin-potent/4.png"
     ],
-    "description": "RM065-102 is a 1kΩ adjustable potentiometer for variable resistance control.",
-    "specs": "Material ID: IOT-ACC-00042\nCategory: Accessories\nUnit: pcs"
+    "description": "RM065-102 is a 1kΩ adjustable potentiometer for variable resistance control.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00042\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 248,
@@ -4362,8 +4362,8 @@ export const INITIAL_PRODUCTS = [
       "/products/248-rm065-103-10k-bochen-25-100mw-10k-plugin-pote/3.jpg",
       "/products/248-rm065-103-10k-bochen-25-100mw-10k-plugin-pote/4.png"
     ],
-    "description": "RM065-103 is a 10kΩ adjustable potentiometer for variable resistance control.",
-    "specs": "Material ID: IOT-ACC-00043\nCategory: Accessories\nUnit: pcs"
+    "description": "RM065-103 is a 10kΩ adjustable potentiometer for variable resistance control.. High-reliability electronic component suited for IoT prototyping, PCB assembly, and embedded engineering.",
+    "specs": "[Component Specifications]\n• Category: Accessories\n• Material ID: IOT-ACC-00043\n• Category: Accessories\n• Unit: pcs"
   },
   {
     "id": 249,
@@ -4379,8 +4379,8 @@ export const INITIAL_PRODUCTS = [
       "/products/249-lm358p-pdip-8-high-gain-operational-amplifier/2.jpg",
       "/products/249-lm358p-pdip-8-high-gain-operational-amplifier/3.jpg"
     ],
-    "description": "LM358P is a dual operational amplifier used for signal amplification and processing.",
-    "specs": "Material ID: IOT-DEV-00020\nCategory: Devices\nUnit: pcs"
+    "description": "The LM358P is a general-purpose dual operational amplifier (op-amp) designed for single-supply operation in sensor signal conditioning and active filters.",
+    "specs": "[IC Specifications]\n• Channels: 2 Op-Amps\n• Supply Voltage: 3 V – 32 V DC\n• Package: PDIP-8\n\n[Inventory Reference]\n• Material ID: IOT-DEV-00020"
   },
   {
     "id": 250,
@@ -4397,8 +4397,8 @@ export const INITIAL_PRODUCTS = [
       "/products/250-esp-32-cam/3.png",
       "/products/250-esp-32-cam/4.jpg"
     ],
-    "description": "ESP32-CAM Wi-Fi and Bluetooth camera development module.",
-    "specs": "Material ID: N/A\nCategory: Microcontrollers\nUnit: pcs"
+    "description": "The ESP32-CAM is a compact, low-power Wi-Fi and Bluetooth camera development module based on the ESP32-S chip and OV2640 2MP camera sensor. Ideal for wireless video streaming, smart surveillance, face recognition, and IoT image capture applications, it includes an onboard microSD card slot for local storage.",
+    "specs": "[Core & Wireless]\n• SoC: ESP32-S Dual-Core 32-bit LX6 @ up to 240 MHz\n• Memory: 520 KB SRAM + 4 MB PSRAM, 4 MB SPI Flash\n• Wireless: Wi-Fi 802.11 b/g/n + Bluetooth 4.2 BLE\n[Camera & Storage]\n• Camera Sensor: OV2640 (2 Megapixel, UXGA 1622×1200)\n• Storage: MicroSD card slot (up to 4 GB)\n• Interfaces: UART, SPI, I2C, PWM, 9 GPIOs\n• Operating Voltage: 5 V DC (via 5V pin)\n\n[Inventory Reference]\n• Material ID: N/A"
   }
 ];
 
