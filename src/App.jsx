@@ -35,7 +35,7 @@ function App() {
   // Ensure ONLY the new official 18 products exist across the application
   useEffect(() => {
     const existing = localStorage.getItem('ewarn_products');
-    const CATALOGUE_VERSION = 'v17_channel_relay_photos';
+    const CATALOGUE_VERSION = 'v18_ir_sensor_and_2560px';
     const currentVersion = localStorage.getItem('ewarn_products_version');
     
     // If not matching the new 18-product catalogue version, overwrite immediately

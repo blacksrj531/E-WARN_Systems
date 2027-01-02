@@ -161,9 +161,12 @@ export const INITIAL_PRODUCTS = [
     "mrp": "₹249",
     "badge": "",
     "stock": 50,
-    "image": "https://components101.com/sites/default/files/components/IR-Sensor-Module.jpg",
+    "image": "/products/011-ir-obstacle-sensor/1.jpg",
     "images": [
-      "https://components101.com/sites/default/files/components/IR-Sensor-Module.jpg"
+      "/products/011-ir-obstacle-sensor/1.jpg",
+      "/products/011-ir-obstacle-sensor/2.png",
+      "/products/011-ir-obstacle-sensor/3.png",
+      "/products/011-ir-obstacle-sensor/4.jpg"
     ],
     "description": "Compact infrared reflective proximity and obstacle avoidance sensor. Features an IR emitter and detector pair coupled with an LM393 comparator chip. Detection distance is smoothly tuned with a multi-turn trimmer, triggering an active LOW digital signal and indicator LED upon obstacle encounter.",
     "specs": "Supply Voltage: 3.3–5 V\nDetection Range: About 2–30 cm, adjustable with the potentiometer\nDetection Angle: About 35°\nComparator IC: LM393\nOutput Signal: Digital, active LOW when an obstacle is detected\nCurrent: About 20 mA\nIndicators: Power and output LEDs\nOperational Note: Detection range depends on the reflectivity of the surface. Dark surfaces reduce range, and sunlight causes interference."

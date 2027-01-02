@@ -49,7 +49,7 @@ export const AllProductsPage = () => {
     });
 
   return (
-    <div className="pt-20 md:pt-24 min-h-screen bg-slate-50 max-w-[1400px] mx-auto px-4 md:px-8 pb-20">
+    <div className="pt-20 md:pt-24 min-h-screen bg-slate-50 max-w-[1400px] 2xl:max-w-[2000px] mx-auto px-4 md:px-8 pb-20">
       
       {/* Unified Sticky Top Controls (Smartwatch -> Mobile -> Tablet -> Desktop) */}
       <div className="sticky top-16 md:top-20 z-20 bg-slate-50/95 backdrop-blur-md pt-3 pb-4 -mx-4 px-4 md:-mx-8 md:px-8 border-b border-gray-200/80 mb-6">
@@ -271,7 +271,7 @@ export const AllProductsPage = () => {
       <main className="w-full">
 
         {filtered.length > 0 ? (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5 min-[2200px]:grid-cols-6 gap-6">
             {filtered.map((product, idx) => {
               const priceNumber = parseInt((product.price || '').replace(/[^\d]/g, '') || '0');
               let discountPercent = 0;
