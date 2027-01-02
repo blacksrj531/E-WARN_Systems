@@ -54,8 +54,8 @@ export const Navbar = () => {
       <nav 
         className={`mx-auto flex justify-between items-center transition-all duration-500 ${
           isScrolled 
-            ? 'max-w-full bg-white/95 backdrop-blur-lg border-b border-gray-200 py-3 md:py-4 px-6 md:px-12 lg:px-24 shadow-sm rounded-none' 
-            : 'max-w-7xl bg-slate-900/60 backdrop-blur-2xl border border-white/10 py-3 md:py-4 px-4 md:px-8 shadow-[0_8px_32px_rgba(0,0,0,0.4)] rounded-2xl'
+            ? 'max-w-full bg-white/95 backdrop-blur-lg border-b border-gray-200 py-3 md:py-4 px-4 md:px-6 lg:px-8 xl:px-16 shadow-sm rounded-none' 
+            : 'max-w-7xl bg-slate-900/60 backdrop-blur-2xl border border-white/10 py-3 md:py-4 px-4 md:px-6 shadow-[0_8px_32px_rgba(0,0,0,0.4)] rounded-2xl'
         }`}
       >
         
@@ -69,7 +69,7 @@ export const Navbar = () => {
         </Link>
 
         {/* Desktop Links (Hidden on tablet/mobile) */}
-        <div className={`hidden lg:flex items-center gap-10 text-sm font-bold tracking-wide transition-colors ${isScrolled ? 'text-slate-600' : 'text-slate-200'}`}>
+        <div className={`hidden lg:flex items-center gap-4 xl:gap-8 text-xs xl:text-sm font-bold tracking-wide whitespace-nowrap transition-colors ${isScrolled ? 'text-slate-600' : 'text-slate-200'}`}>
           <Link to="/products" className={`transition-colors ${isScrolled ? 'hover:text-ewarn-dark' : 'hover:text-white drop-shadow-md'}`}>Products</Link>
           <Link to="/about" className={`transition-colors ${isScrolled ? 'hover:text-ewarn-dark' : 'hover:text-white drop-shadow-md'}`}>About Us</Link>
           <Link to="/testimonials" className={`transition-colors ${isScrolled ? 'hover:text-ewarn-dark' : 'hover:text-white drop-shadow-md'}`}>Testimonials</Link>
@@ -85,7 +85,7 @@ export const Navbar = () => {
               aria-label="Select Currency"
               value={currencyCode}
               onChange={(e) => setCurrencyCode(e.target.value)}
-              className={`text-xs font-bold rounded-lg px-2 py-1.5 border outline-none cursor-pointer transition-colors ${isScrolled ? 'bg-slate-50 border-gray-200 text-slate-700 hover:border-cyan-400' : 'bg-white/10 border-white/20 text-white hover:bg-white/20'}`}
+              className={`text-[11px] xl:text-xs font-bold rounded-lg px-1.5 xl:px-2 py-1.5 border outline-none cursor-pointer transition-colors max-w-[78px] xl:max-w-[100px] ${isScrolled ? 'bg-slate-50 border-gray-200 text-slate-700 hover:border-cyan-400' : 'bg-white/10 border-white/20 text-white hover:bg-white/20'}`}
             >
               {CURRENCIES.map(c => (
                 <option key={c.code} value={c.code} className="text-slate-900 bg-white">
@@ -98,7 +98,7 @@ export const Navbar = () => {
               aria-label="Select Language"
               value={languageCode}
               onChange={(e) => setLanguageCode(e.target.value)}
-              className={`text-xs font-bold rounded-lg px-2 py-1.5 border outline-none cursor-pointer transition-colors ${isScrolled ? 'bg-slate-50 border-gray-200 text-slate-700 hover:border-cyan-400' : 'bg-white/10 border-white/20 text-white hover:bg-white/20'}`}
+              className={`text-[11px] xl:text-xs font-bold rounded-lg px-1.5 xl:px-2 py-1.5 border outline-none cursor-pointer transition-colors max-w-[85px] xl:max-w-[115px] ${isScrolled ? 'bg-slate-50 border-gray-200 text-slate-700 hover:border-cyan-400' : 'bg-white/10 border-white/20 text-white hover:bg-white/20'}`}
             >
               {LANGUAGES.map(l => (
                 <option key={l.code} value={l.code} className="text-slate-900 bg-white">
