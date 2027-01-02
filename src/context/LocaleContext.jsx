@@ -267,6 +267,28 @@ export const LocaleProvider = ({ children }) => {
   useEffect(() => {
     localStorage.setItem('ewarn_language', languageCode);
     document.documentElement.lang = languageCode;
+
+    const gtCode = languageCode === 'zh' ? 'zh-CN' : languageCode;
+    const cookieVal = gtCode === 'en' ? '/en/en' : `/en/${gtCode}`;
+    document.cookie = `googtrans=${cookieVal}; path=/`;
+    document.cookie = `googtrans=${cookieVal}; path=/; domain=${window.location.hostname}`;
+
+    const triggerTranslate = () => {
+      const selectEl = document.querySelector('.goog-te-combo');
+      if (selectEl) {
+        selectEl.value = gtCode;
+        selectEl.dispatchEvent(new Event('change'));
+        return true;
+      }
+      return false;
+    };
+
+    if (!triggerTranslate()) {
+      const timer = setInterval(() => {
+        if (triggerTranslate()) clearInterval(timer);
+      }, 300);
+      setTimeout(() => clearInterval(timer), 6000);
+    }
   }, [languageCode]);
 
   const currency = CURRENCIES.find(c => c.code === currencyCode) || CURRENCIES[0];

@@ -17,3 +17,16 @@ a, button, input, [role="button"] {
 .text-balance {
   text-wrap: balance;
 }
+
+/* Hide Google Translate default top banner & widget UI */
+.goog-te-banner-frame.skiptranslate,
+.goog-te-gadget-icon,
+#goog-gt-tt,
+.goog-te-balloon-frame,
+.VIpgJd-ZVi9od-ORHb-OEVmcd,
+.VIpgJd-ZVi9od-aZ2wEe-wOHMyf {
+  display: none !important;
+}
+body {
+  top: 0px !important;
+}
